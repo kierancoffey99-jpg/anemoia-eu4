@@ -1,0 +1,30 @@
+# Anemoia project notes (started 9 Dec 2026)
+
+Working notes for whoever (Coffy or Claude) picks the mod up next. README.md "Current state" describes the mod's
+content; this file describes how the project is run.
+
+## Goal
+Build Anemoia into a full total conversion, using Anbennar (https://github.com/JayBean/Anbennar-PublicFork) as the
+benchmark: its own tags, events, decisions, missions and on_actions, with base-game content removed rather than
+left loading underneath.
+
+## Setup
+- Mod folder: `Documents/Paradox Interactive/Europa Universalis IV/mod/anemoia_eu4` (this git repo).
+- Launcher descriptor: `mod/anemoia.mod`, which is outside the repo. Keep it in step with `descriptor.mod`.
+- Base game: EU4 1.37.5 in the Steam folder. Read only.
+- Backups: `Documents/Anemoia_backups/` (zip per milestone).
+- Branches: `main` = v0.38 baseline. `remove-vanilla` = base-game tags, events, decisions and missions removed.
+  The game loads whatever branch is checked out. Note that `anemoia.mod` is not versioned: it currently has the
+  `replace_path` lines for events, decisions and missions, which belong to `remove-vanilla`.
+
+## Foundation status
+1. Done: backup, git, vanilla audit (`docs/vanilla_audit.md`).
+2. Done on `remove-vanilla`: vanilla country tags, placeholder history files, vanilla events/decisions/missions
+   (generic ones kept), on_actions cleaned of removed events.
+3. Next: test in game (start as Asterreich, 10 years at speed 5, check `error.log`); then replace base-game `common/`
+   files that call removed events or name vanilla tags (disasters, rebel types, government reforms, incidents,
+   imperial incidents, scripted effects), and rewrite the tag-specific parts of on_actions.
+
+## Testing routine
+Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at speed 5, then send
+`Documents/Paradox Interactive/Europa Universalis IV/logs/error.log`.
