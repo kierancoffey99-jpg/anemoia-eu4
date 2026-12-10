@@ -1,0 +1,714 @@
+# This file contains all triggers which are are needed for dynamic effects, but have more than 512 characters in total.
+tur_al_andalus_eyalet_limit_a = {
+	OR = {
+		any_subject_country = {
+			religion = ROOT
+			always = no
+			always = no
+			always = no
+			always = no
+			always = no
+			capital_scope = {
+				always = no
+			}
+		}
+		any_ally = {
+			religion = ROOT
+			always = no
+			always = no
+			always = no
+			always = no
+			always = no
+			capital_scope = {
+				always = no
+			}
+		}
+	}
+}
+
+BYZ_roman_empire_decision_trigger = {
+	OR = {
+		#Core Regions
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		#England
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		#Areas within South Germany
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no #cologne
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no #zeeland
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		#Carthage
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		#Danubia
+		always = no
+	}
+	NOT = { always = no }
+	NOT = { always = no }
+	NOT = { always = no }
+}
+
+BYZ_has_rights_of_man = {
+	has_dlc = "Rights of Man"
+}
+
+BYZ_has_leviathan = {
+	has_dlc = "Leviathan"
+}
+
+BYZ_eligible_province_for_culture_conversion = {
+	OR = {
+		always = no
+		always = no
+		AND = {
+			owner = {
+				mission_completed = BYZ_avenge_1071
+			}
+			always = no
+		}
+	}
+}
+
+BYZ_reached_pronia_slot_limit = {
+	variable_arithmetic_trigger = {
+		export_to_variable = {
+			variable_name = current_amount_of_pronoiars
+			value = modifier:pronoia_amount_check_influence
+		}
+		export_to_variable = {
+			variable_name = max_amount_of_pronoiars
+			value = modifier:num_of_pronoiars
+		}
+		check_variable = {
+			which = current_amount_of_pronoiars
+			which = max_amount_of_pronoiars
+		}
+	}
+}
+
+BYZ_enough_pronoia_slots = {
+	variable_arithmetic_trigger = {
+		export_to_variable = {
+			variable_name = current_amount_of_pronoiars
+			value = modifier:pronoia_amount_check_influence
+		}
+		export_to_variable = {
+			variable_name = max_amount_of_pronoiars
+			value = modifier:num_of_pronoiars
+		}
+		NOT = {
+			check_variable = {
+				which = current_amount_of_pronoiars
+				which = max_amount_of_pronoiars
+			}
+		}
+	}
+}
+
+BYZ_branch_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = BYZ_this_is_a_branching_mission
+		always = no
+	}
+}
+
+byz_is_in_middle_east_or_europe = {
+	capital_scope = {
+		OR = {
+			always = no
+			always = no
+			always = no
+			always = no
+			always = no
+		}
+	}
+}
+
+BYZ_historical_interest_against_ottomans = {
+	OR = {
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+BYZ_is_not_latin_empire = {
+	if = {
+		limit = {
+			always = no
+			religion = catholic
+		}
+		custom_trigger_tooltip = {
+			tooltip = BYZ_may_not_complete_as_catholic_latin_empire
+			always = no
+		}
+	}
+}
+
+ITA_branch_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = ITA_this_is_a_branching_mission
+		always = no
+	}
+}
+
+GER_can_integrate_culture = {
+	NOT = { has_country_flag = GER_integrated_$culture$ }
+	NOT = { has_country_flag = GER_integrating_$culture$ }
+	any_owned_province = {
+		culture = $culture$ 
+	}
+	NOT = { primary_culture = $culture$ }
+}
+
+GER_can_integrate_a_culture = {
+	OR = {
+		GER_can_integrate_culture = { culture = pommeranian }
+		GER_can_integrate_culture = { culture = austrian }
+		GER_can_integrate_culture = { culture = bavarian }
+		GER_can_integrate_culture = { culture = swiss }
+		GER_can_integrate_culture = { culture = swabian }
+		GER_can_integrate_culture = { culture = franconian }
+		GER_can_integrate_culture = { culture = saxon }
+		GER_can_integrate_culture = { culture = hessian }
+		GER_can_integrate_culture = { culture = hannoverian }
+		GER_can_integrate_culture = { culture = lower_saxon }
+		GER_can_integrate_culture = { culture = prussian }
+	}
+}
+
+GER_integrating_a_culture = {
+	OR = {
+		has_country_flag = GER_integrating_pommeranian
+		has_country_flag = GER_integrating_austrian
+		has_country_flag = GER_integrating_bavarian
+		has_country_flag = GER_integrating_swiss
+		has_country_flag = GER_integrating_swabian
+		has_country_flag = GER_integrating_franconian
+		has_country_flag = GER_integrating_saxon
+		has_country_flag = GER_integrating_hessian
+		has_country_flag = GER_integrating_hannoverian
+		has_country_flag = GER_integrating_lower_saxon
+		has_country_flag = GER_integrating_prussian
+	}
+}
+
+GET_integrated_all_cultures = {
+	has_country_flag = GER_integrated_pommeranian
+	has_country_flag = GER_integrated_austrian
+	has_country_flag = GER_integrated_bavarian
+	has_country_flag = GER_integrated_swiss
+	has_country_flag = GER_integrated_swabian
+	has_country_flag = GER_integrated_franconian
+	has_country_flag = GER_integrated_saxon
+	has_country_flag = GER_integrated_hessian
+	has_country_flag = GER_integrated_hannoverian
+	has_country_flag = GER_integrated_lower_saxon
+	has_country_flag = GER_integrated_prussian
+}
+
+GER_num_of_cultures_accepted = {
+	calc_true_if = {
+		amount = $amount$
+		desc = GER_accepted_cultures
+		AND = {
+			OR = {
+				primary_culture = pommeranian
+				has_country_flag = GER_integrated_pommeranian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = lower_saxon
+				has_country_flag = GER_integrated_lower_saxon
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = prussian
+				has_country_flag = GER_integrated_prussian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = hannoverian
+				has_country_flag = GER_integrated_hannoverian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = hessian
+				has_country_flag = GER_integrated_hessian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = saxon
+				has_country_flag = GER_integrated_saxon
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = franconian
+				has_country_flag = GER_integrated_franconian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = swabian
+				has_country_flag = GER_integrated_swabian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = swiss
+				has_country_flag = GER_integrated_swiss
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = bavarian
+				has_country_flag = GER_integrated_bavarian
+			}
+		}
+		AND = {
+			OR = {
+				primary_culture = austrian
+				has_country_flag = GER_integrated_austrian
+			}
+		}
+	}
+}
+
+GER_is_accepting_culture_being_integrated = {
+	OR = {
+		AND = {
+			accepted_culture = pommeranian
+			has_country_flag = GER_integrating_pommeranian
+		}
+		AND = {
+			accepted_culture = prussian
+			has_country_flag = GER_integrating_prussian
+		}
+		AND = {
+			accepted_culture = lower_saxon
+			has_country_flag = GER_integrating_lower_saxon
+		}
+		AND = {
+			accepted_culture = hannoverian
+			has_country_flag = GER_integrating_hannoverian
+		}
+		AND = {
+			accepted_culture = hessian
+			has_country_flag = GER_integrating_hessian
+		}
+		AND = {
+			accepted_culture = saxon
+			has_country_flag = GER_integrating_saxon
+		}
+		AND = {
+			accepted_culture = franconian
+			has_country_flag = GER_integrating_franconian
+		}
+		AND = {
+			accepted_culture = swabian
+			has_country_flag = GER_integrating_swabian
+		}
+		AND = {
+			accepted_culture = swiss
+			has_country_flag = GER_integrating_swiss
+		}
+		AND = {
+			accepted_culture = bavarian
+			has_country_flag = GER_integrating_bavarian
+		}
+		AND = {
+			accepted_culture = austrian
+			has_country_flag = GER_integrating_austrian
+		}
+	}
+}
+
+GER_has_matching_culture = {
+	OR = {
+		AND = {
+			culture = pommeranian
+			owner = { has_country_flag = GER_integrating_pommeranian }
+		}
+		AND = {
+			culture = prussian
+			owner = { has_country_flag = GER_integrating_prussian }
+		}
+		AND = {
+			culture = lower_saxon
+			owner = { has_country_flag = GER_integrating_lower_saxon }
+		}
+		AND = {
+			culture = hannoverian
+			owner = { has_country_flag = GER_integrating_hannoverian }
+		}
+		AND = {
+			culture = hessian
+			owner = { has_country_flag = GER_integrating_hessian }
+		}
+		AND = {
+			culture = saxon
+			owner = { has_country_flag = GER_integrating_saxon }
+		}
+		AND = {
+			culture = franconian
+			owner = { has_country_flag = GER_integrating_franconian }
+		}
+		AND = {
+			culture = swabian
+			owner = { has_country_flag = GER_integrating_swabian }
+		}
+		AND = {
+			culture = swiss
+			owner = { has_country_flag = GER_integrating_swiss }
+		}
+		AND = {
+			culture = bavarian
+			owner = { has_country_flag = GER_integrating_bavarian }
+		}
+		AND = {
+			culture = austrian
+			owner = { has_country_flag = GER_integrating_austrian }
+		}
+	}
+}
+
+surpass_poland_complex_scripted_trigger = {
+	OR = {
+		AND = {
+			always = no
+			always = no
+			valid_for_personal_unions_trigger = yes
+			always = no
+		}
+		AND = {
+			always = no
+			always = no
+			valid_for_personal_unions_trigger = yes
+			always = no
+		}
+	}
+}
+
+TIM_persia_tree_trigger = {
+	has_country_flag = TIM_persian_missions
+}
+
+TIM_nomad_tree_trigger = {
+	has_country_flag = TIM_nomad_missions
+}
+
+TIM_interested_in_persian_matter = {
+	capital_scope = {
+		OR = {
+			always = no
+			always = no
+			always = no
+			always = no
+			always = no
+		}
+	}
+}
+
+TIM_enough_soyurghal_slots = {
+	variable_arithmetic_trigger = {
+		export_to_variable = {
+			variable_name = current_amount_of_soyurghals
+			value = modifier:soyurghals_amount_check_influence
+		}
+		export_to_variable = {
+			variable_name = max_amount_of_soyurghals
+			value = modifier:num_of_soyurghals
+		}
+		NOT = {
+			check_variable = {
+				which = current_amount_of_soyurghals
+				which = max_amount_of_soyurghals
+			}
+		}
+	}
+}
+
+TIM_reached_soyurghal_slot_limit = {
+	variable_arithmetic_trigger = {
+		export_to_variable = {
+			variable_name = current_amount_of_soyurghals
+			value = modifier:soyurghals_amount_check_influence
+		}
+		export_to_variable = {
+			variable_name = max_amount_of_soyurghals
+			value = modifier:num_of_soyurghals
+		}
+		check_variable = {
+			which = current_amount_of_soyurghals
+			which = max_amount_of_soyurghals
+		}
+	}
+}
+
+is_part_of_trunk_road = { 
+	OR = {
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+every_trunk_road_province_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = $tooltip$
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+reform_civil_registration_first_limit = {
+	if = {
+		limit = { has_estate = estate_eunuchs } 
+		has_estate_privilege = estate_eunuchs_land_rights_privilege
+	}
+	if = {
+		limit = { has_estate = estate_burghers } 
+		has_estate_privilege = estate_burghers_land_rights 
+	}
+	if = {
+		limit = { has_estate = estate_nobles } 
+		has_estate_privilege = estate_nobles_land_rights 
+	}
+	if = {
+		limit = { has_estate = estate_church } 
+		has_estate_privilege = estate_church_land_rights 
+	}
+	if = {
+		limit = { has_estate = estate_nomadic_tribes } 
+		has_estate_privilege = estate_nomadic_tribes_land_rights
+	}
+	OR = {
+		has_estate = estate_eunuchs
+		has_estate = estate_burghers
+		has_estate = estate_nobles
+		has_estate = estate_church
+		has_estate = estate_nomadic_tribes
+	}
+}
+
+reform_civil_registration_second_limit = {
+	NOT = {
+		if = {
+			limit = { has_estate = estate_eunuchs } 
+			has_estate_privilege = estate_eunuchs_land_rights_privilege
+		}
+		if = {
+			limit = { has_estate = estate_burghers } 
+			has_estate_privilege = estate_burghers_land_rights 
+		}
+		if = {
+			limit = { has_estate = estate_nobles } 
+			has_estate_privilege = estate_nobles_land_rights 
+		}
+		if = {
+			limit = { has_estate = estate_church } 
+			has_estate_privilege = estate_church_land_rights 
+		}
+		if = {
+			limit = { has_estate = estate_nomadic_tribes } 
+			has_estate_privilege = estate_nomadic_tribes_land_rights
+		}
+		OR = {
+			has_estate = estate_eunuchs
+			has_estate = estate_burghers
+			has_estate = estate_nobles
+			has_estate = estate_church
+			has_estate = estate_nomadic_tribes
+		}
+	}
+}
+
+is_tatar_nation = {
+	OR = {
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+was_tatar_nation = {
+	OR = {
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+is_mongol_nation = {
+	OR = {
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+was_mongol_nation = {
+	OR = {
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
+	}
+}
+
+is_moghulistan_nation = {
+	OR = {
+		always = no
+		always = no
+		always = no #Technically not Moghulistan, but part of Central Asia
+		always = no #Technically not Moghulistan, just an extension of Uzbek
+		always = no
+		always = no
+		always = no
+	}
+}
+
+was_moghulistan_nation = {
+	OR = {
+		always = no
+		always = no
+		always = no #Technically not Moghulistan, but part of Central Asia
+		always = no #Technically not Moghulistan, just an extension of Uzbek
+		always = no
+		always = no
+		always = no
+	}
+}
+
+RUS_has_none_of_the_serfdom_privileges = {
+	custom_trigger_tooltip = {
+		tooltip = RUS_has_none_of_the_serfdom_privileges_tt
+		NOT = { has_estate_privilege = estate_nobles_early_serfdom }
+		NOT = { has_estate_privilege = estate_nobles_legalized_serfdom }
+		NOT = { has_estate_privilege = estate_nobles_total_serfdom }
+		NOT = { has_estate_privilege = estate_nobles_restricted_serfdom }
+		NOT = { has_estate_privilege = estate_nobles_devastating_serfdom }
+		NOT = { has_estate_privilege = estate_nobles_increased_peasant_freedom }
+		NOT = { has_estate_privilege = estate_nobles_peasant_liberation }
+		NOT = { has_estate_privilege = estate_nobles_factionalist_nobility }
+		NOT = { has_estate_privilege = estate_nobles_consolidated_noble_contracts }
+	}
+}
+
+RUS_rus_solidify_serfdom_serfdom = {
+	OR = {
+		has_country_flag = rus_enacted_early_serfdom_flag
+		has_country_flag = enserfed_peasants
+	}
+	NOT = { has_spawned_rebels = anti_tax_rebels }
+}
+RUS_rus_solidify_serfdom_free_peasants = {
+	OR = {
+		has_country_flag = liberated_peasants
+		has_country_flag = rus_enacted_early_disconnection_flag
+	}
+	NOT = { has_spawned_rebels = noble_rebels }
+}
