@@ -1,0 +1,118 @@
+northern_and_southern_dynasties = {
+	potential = {
+		has_dlc = "Leviathan"
+		uses_doom = no
+		is_free_or_tributary_trigger = yes
+		normal_or_historical_nations = yes
+		always = no
+		NOT = { mission_completed = mnd_dai_prevent_division }
+	}
+	
+	can_start = {
+		has_any_disaster = no
+		NOT = { current_age = age_of_discovery }
+		NOT = { ADM = 3 }
+		NOT = { DIP = 3 }
+		NOT = { MIL = 3 }
+		NOT = { always = no }
+		NOT = { always = no }
+		AND = {
+			num_of_owned_provinces_with = {
+				value = 1
+				OR = {
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+				}
+			}
+			num_of_owned_provinces_with = {
+				value = 1
+				OR = {
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+				}
+			}
+		}
+	}
+	
+	can_stop = { 
+		has_any_disaster = yes
+		mission_completed = mnd_dai_prevent_division
+		OR = {
+			always = no
+			always = no 
+		}
+	}
+	
+	
+	progress = {
+		modifier = {
+			factor = 2
+			NOT = { ADM = 2 }
+		}
+		modifier = {
+			factor = 5
+			NOT = { ADM = 1 }
+		}
+		modifier = {
+			factor = 2
+			NOT = { DIP = 2 }
+		}
+		modifier = {
+			factor = 5
+			NOT = { DIP = 1 }
+		}
+		modifier = {
+			factor = 2
+			NOT = { MIL = 2 }
+		}
+		modifier = {
+			factor = 5
+			NOT = { MIL = 1 }
+		}
+		modifier = {
+			factor = 3
+			has_estate_privilege = estate_nobles_command_of_the_military
+		}
+		modifier = {
+			factor = 2
+			NOT = { crown_land_share = 50 }
+		}
+		modifier = {
+			factor = 5
+			NOT = { crown_land_share = 30 }
+		}
+	}
+	
+	can_end = {
+		always = no
+		# ends immediately
+	}	
+
+	modifier = {
+		# none because it ends immediately
+	}
+	
+	on_start = dai_disaster.1
+	
+	on_monthly = { # no events, ends immediately
+		events = {
+		}
+		random_events = {
+		}
+	}
+}
+
