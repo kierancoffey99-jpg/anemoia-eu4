@@ -23,8 +23,16 @@ as it was made, so older notes can be out of date (for example v0.25-v0.26 remov
   permanent claims on the listed provinces they don't own.
 - Main characters with national ideas: Asterreich, Nellindor, Tyeentia, the Hetaireia, Eystrafjell (and Nordveldi),
   Karakent (and Turan), and Akrosmark.
-- Known foundation work still to do: base-game tags, events, missions and decisions still load underneath
-  (`history/countries/` holds about 970 placeholder files for base-game tags so their scripts don't crash).
+- Base-game content removed (remove-vanilla branch, after v0.38), the way Anbennar does it:
+  - Vanilla country tags are gone: `common/country_tags/00_countries.txt` overrides the base game's and keeps only REB,
+    PIR, NAT and PAP. The ~970 placeholder history files for base-game tags were deleted.
+  - Vanilla events, decisions and missions are replaced (`replace_path`). The generic ones, which name no vanilla tag,
+    province or map area, were copied back unchanged: 93 events files, 38 decisions files and
+    `missions/00_Generic_missions.txt`. The list and reasons are in `docs/vanilla_audit.md`.
+  - `common/on_actions/00_on_actions.txt` is the base game's with calls to removed events taken out; it also fires the
+    mod's hidden start-up events on_startup. Its tag-specific script still has to be rewritten.
+  - Still to do: base-game `common/` files (disasters, rebel types, government reforms, incidents and others) call
+    removed events or name vanilla tags; they log errors until they are replaced.
 
 ## Version history
 
@@ -142,8 +150,8 @@ as it was made, so older notes can be out of date (for example v0.25-v0.26 remov
 4. After a crash or odd behaviour, open `Documents/Paradox Interactive/Europa Universalis IV/logs/error.log`.
 
 ## Expect on first launch
-- Anemoia's countries follow the mod's five faiths (the placeholder files for base-game tags stay Catholic). There is no Pope country.
+- Anemoia's countries follow the mod's five faiths There is no Pope country.
 - Asterreich is about 1,000 development and will likely start over governing capacity.
-- Vanilla events and decisions that name vanilla provinces will log errors; those are harmless and get cleaned up as
-  content is replaced.
+- Base-game `common/` scripts that call removed events or name vanilla tags will log errors; those are harmless and
+  get cleaned up as content is replaced (see `docs/vanilla_audit.md`).
 - Trade-node arrow shapes and city/unit positions are auto-placed; tidy them with the in-game Nudge tool (`-nudge`).
