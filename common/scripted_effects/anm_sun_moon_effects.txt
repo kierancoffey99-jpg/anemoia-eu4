@@ -1,0 +1,91 @@
+# The Sun and Moon parties (Anemoia). Called from events/anemoia_sun_moon_events.txt and
+# decisions/anemoia_sun_moon_decisions.txt. Scope: the country joining or leaving (ROOT is the same country).
+
+anm_join_sun_party_effect = {
+	set_country_flag = anm_sun_party
+	add_country_modifier = { name = anm_sun_party_member duration = -1 }
+	every_country = {
+		limit = {
+			has_country_flag = anm_sun_party
+			NOT = { tag = ROOT }
+		}
+		add_opinion = { who = ROOT modifier = anm_party_comrade }
+		reverse_add_opinion = { who = ROOT modifier = anm_party_comrade }
+	}
+	every_country = {
+		limit = { has_country_flag = anm_moon_party }
+		add_opinion = { who = ROOT modifier = anm_party_foe }
+		reverse_add_opinion = { who = ROOT modifier = anm_party_foe }
+	}
+}
+
+anm_join_moon_party_effect = {
+	set_country_flag = anm_moon_party
+	add_country_modifier = { name = anm_moon_party_member duration = -1 }
+	every_country = {
+		limit = {
+			has_country_flag = anm_moon_party
+			NOT = { tag = ROOT }
+		}
+		add_opinion = { who = ROOT modifier = anm_party_comrade }
+		reverse_add_opinion = { who = ROOT modifier = anm_party_comrade }
+	}
+	every_country = {
+		limit = { has_country_flag = anm_sun_party }
+		add_opinion = { who = ROOT modifier = anm_party_foe }
+		reverse_add_opinion = { who = ROOT modifier = anm_party_foe }
+	}
+}
+
+# Takes the country out of whichever party it is in, with all party opinions both ways.
+anm_leave_party_effect = {
+	clr_country_flag = anm_sun_party
+	clr_country_flag = anm_moon_party
+	clr_country_flag = anm_sun_leader
+	clr_country_flag = anm_moon_leader
+	remove_country_modifier = anm_sun_party_member
+	remove_country_modifier = anm_moon_party_member
+	remove_country_modifier = anm_sun_party_leader
+	remove_country_modifier = anm_moon_party_leader
+	every_country = {
+		limit = { NOT = { tag = ROOT } }
+		remove_opinion = { who = ROOT modifier = anm_party_comrade }
+		remove_opinion = { who = ROOT modifier = anm_party_foe }
+		reverse_remove_opinion = { who = ROOT modifier = anm_party_comrade }
+		reverse_remove_opinion = { who = ROOT modifier = anm_party_foe }
+	}
+}
+
+anm_make_sun_leader_effect = {
+	set_country_flag = anm_sun_leader
+	add_country_modifier = { name = anm_sun_party_leader duration = -1 }
+}
+
+anm_make_moon_leader_effect = {
+	set_country_flag = anm_moon_leader
+	add_country_modifier = { name = anm_moon_party_leader duration = -1 }
+}
+
+# on_religion_change: a member that converts to the other celestial faith changes party.
+anm_sun_moon_religion_change_effect = {
+	if = {
+		limit = {
+			has_global_flag = anm_parties_founded
+			NOT = { has_global_flag = anm_parties_ended }
+			has_country_flag = anm_sun_party
+			religion = lunarium
+		}
+		anm_leave_party_effect = yes
+		anm_join_moon_party_effect = yes
+	}
+	else_if = {
+		limit = {
+			has_global_flag = anm_parties_founded
+			NOT = { has_global_flag = anm_parties_ended }
+			has_country_flag = anm_moon_party
+			religion = solarian
+		}
+		anm_leave_party_effect = yes
+		anm_join_sun_party_effect = yes
+	}
+}

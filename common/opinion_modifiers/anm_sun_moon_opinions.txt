@@ -1,0 +1,13 @@
+# The Sun and Moon parties (Anemoia). Membership opinions last until the country leaves its party.
+anm_party_comrade = {
+	opinion = 40
+}
+
+anm_party_foe = {
+	opinion = -40
+}
+
+anm_party_council_honour = {
+	opinion = 30
+	yearly_decay = 3
+}

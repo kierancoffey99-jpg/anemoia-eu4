@@ -1,0 +1,62 @@
+# The Sun and Moon parties (Anemoia)
+anm_sun_party_member = {
+	trade_efficiency = 0.05
+	prestige = 0.5
+}
+
+anm_moon_party_member = {
+	land_morale = 0.05
+	manpower_recovery_speed = 0.05
+}
+
+anm_sun_party_leader = {
+	diplomatic_upkeep = 1
+	diplomatic_reputation = 1
+}
+
+anm_moon_party_leader = {
+	diplomatic_upkeep = 1
+	diplomatic_reputation = 1
+}
+
+anm_between_sun_and_moon = {
+	legitimacy = 0.5
+	diplomatic_reputation = 1
+}
+
+# Celestial omens: a shade of the other world, felt rather than wielded
+anm_omen_sun_rising = {
+	land_morale = 0.05
+	global_unrest = -1
+}
+
+anm_omen_sun_darkened = {
+	global_unrest = 1
+	prestige = -0.5
+}
+
+anm_omen_moon_rising = {
+	land_morale = 0.05
+	global_unrest = -1
+}
+
+anm_omen_moon_bleeding = {
+	global_unrest = 1
+	prestige = -0.5
+}
+
+# How the age of the parties ends
+anm_celestial_victors = {
+	prestige = 1
+	global_unrest = -1
+}
+
+anm_celestial_vanquished = {
+	global_unrest = 1
+	prestige = -0.5
+}
+
+anm_long_twilight = {
+	tolerance_heretic = 1
+	diplomatic_reputation = 1
+}
