@@ -2039,7 +2039,7 @@ merc_mongol_banner = {
 			always = no
 			always = no
 		}
-		mission_completed = mch_khan_of_the_mongols
+		always = no
 	}
 	cost_modifier = 1.1
 	modifier = {
@@ -2055,7 +2055,7 @@ merc_swiss_canton_mercenaries = {
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
 		always = no
-		mission_completed = emp_swi_mercenaries
+		always = no
 	}
 	cost_modifier = 0.75
 	modifier = {
@@ -2073,7 +2073,7 @@ merc_japanese_volunteers = {
 	sprites = { dlc068_jap_sprite_pack jap_base_sprite_pack }
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
-		mission_completed = mnd_siam_japan
+		always = no
 	}
 	modifier = {
 		infantry_power = 0.1
@@ -2393,7 +2393,7 @@ merc_byz_varangian_guard = {
 	sprites = { dlc006_byz_sprite_pack easterngfx_sprite_pack }
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
-		mission_completed = BYZ_varangian_guard
+		always = no
 	}
 	modifier = { 
 		fire_damage_received = -0.33 #very powerful, but very limited numbers.
@@ -2488,7 +2488,7 @@ merc_inc_big_ears = {
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
 		#has_country_flag = INC_big_ears_merc_company
-		mission_completed = INC_big_ears
+		always = no
 	}
 	modifier = { 
 		morale_damage_received = -0.2
@@ -2508,7 +2508,7 @@ merc_inc_chanka = {
 	sprites = { dlc034_inc_sprite_pack southamericagfx_sprite_pack }
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
-		mission_completed = CSU_chanka
+		always = no
 	}
 	modifier = { 
 		morale_damage_received = 0.1
@@ -2526,7 +2526,7 @@ merc_may_chontals = {
 	sprites = { dlc034_inc_sprite_pack southamericagfx_sprite_pack }
     trigger = {
 		is_allowed_to_recruit_mercenaries = yes
-		mission_completed = MAY_hegemonic_ambitions
+		always = no
 	}
 	modifier = { 
 		morale_damage = 0.1

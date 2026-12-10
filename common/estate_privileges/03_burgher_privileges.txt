@@ -495,7 +495,7 @@ estate_burghers_indebted_to_burghers = {
 		if = {
 			limit = {
 				NOT = { has_government_attribute = no_mercantilism_loss_from_privilege } 
-				NOT = { mission_completed = BYZ_economic_independence }
+				NOT = { always = no }
 				NOT = { has_country_flag = no_mercantilism_loss_estate_privilege_flag }
 			}
 			add_mercantilism = -1
@@ -679,7 +679,7 @@ estate_burghers_patronage_of_the_arts = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = BYZ_glass_ware
+			always = no
 			NOT = { has_dlc = "Emperor" }
 			has_dlc = "Leviathan"
 		}
@@ -689,7 +689,7 @@ estate_burghers_patronage_of_the_arts = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = BYZ_glass_ware
+			always = no
 			NOT = { has_dlc = "Emperor" }
 			NOT = { has_dlc = "Leviathan" }
 		}
@@ -1082,7 +1082,7 @@ estate_burghers_monopoly_of_glass = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = BYZ_glass_ware
+			always = no
 			has_dlc = "Leviathan"
 		}
 		modifier = {
@@ -1091,7 +1091,7 @@ estate_burghers_monopoly_of_glass = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = BYZ_glass_ware
+			always = no
 			NOT = { has_dlc = "Leviathan" }
 		}
 		modifier = {
@@ -1586,8 +1586,8 @@ estate_burghers_khmer_irrigation = {
 	can_select = {
 		OR = {
 			has_estate_privilege = estate_vaisyas_khmer_irrigation
-			mission_completed = mnd_khm_irrigation
-			mission_completed = sun_rice_production
+			always = no
+			always = no
 		}
 	}
 	is_valid = {
@@ -2245,7 +2245,7 @@ estate_burghers_polish_merchant_seal = {
 	is_valid = {
 		has_dlc = "Lions of the North"
 		OR = { 
-			mission_completed = pol_support_mercantile_class
+			always = no
 			has_estate_privilege = estate_burghers_the_great_privilege
 		}
 	}
@@ -3402,7 +3402,7 @@ estate_burghers_YEM_coffee_monopoly = {
 	max_absolutism = -10
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
 	is_valid = {
-		mission_completed = YEM_coffee
+		always = no
 		any_owned_province = {
 			trade_goods = coffee
 		}
@@ -3655,7 +3655,7 @@ estate_burghers_livestock_regulations = {
 	max_absolutism = -10
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
 	is_valid = {
-		mission_completed = feo_black_sea_domination
+		always = no
 	}
 	on_granted_province = {
 		if = {
@@ -3799,18 +3799,18 @@ estate_burghers_ITA_promote_latin_merchants = {
 	max_absolutism = -10
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 2 } }
 	is_valid = {
-		mission_completed = ITA_the_trades_to_come
+		always = no
 	}
 	on_granted = {
 		if = {
 			limit = {
-				mission_completed = ITA_italian_discovery
+				always = no
 			}
 			custom_tooltip = ITA_trade_good_benefits
 		}
 		if = {
 			limit = {
-				mission_completed = ITA_journey_to_the_east
+				always = no
 			}
 			custom_tooltip = ITA_scaling_spices
 		}
@@ -3819,8 +3819,8 @@ estate_burghers_ITA_promote_latin_merchants = {
 	conditional_modifier = {
 		trigger = {
 			OR = {
-				mission_completed = ITA_venice_node
-				mission_completed = ITA_genoa_node
+				always = no
+				always = no
 			}
 		}
 		modifier = { max_absolutism = 10 }
@@ -3828,7 +3828,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_venice_node
+			always = no
 			has_dlc = "Dharma"
 		}
 		modifier = { trade_company_investment_cost = -0.15 }
@@ -3836,7 +3836,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_venice_node
+			always = no
 			NOT = { has_dlc = "Dharma" }
 		}
 		modifier = { build_cost = -0.05 }
@@ -3844,7 +3844,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_genoa_node
+			always = no
 		}
 		modifier = { 
 			colonist_placement_chance = 0.05
@@ -3875,7 +3875,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_italian_discovery
+			always = no
 			trading_bonus = {
 				trade_goods = cotton
 				value = yes
@@ -3885,7 +3885,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_italian_discovery
+			always = no
 			trading_bonus = {
 				trade_goods = sugar
 				value = yes
@@ -3895,7 +3895,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_italian_discovery
+			always = no
 			trading_bonus = {
 				trade_goods = tobacco
 				value = yes
@@ -3905,7 +3905,7 @@ estate_burghers_ITA_promote_latin_merchants = {
 	}
 	conditional_modifier = {
 		trigger = {
-			mission_completed = ITA_italian_discovery
+			always = no
 			trading_bonus = {
 				trade_goods = cocoa
 				value = yes
@@ -3915,31 +3915,31 @@ estate_burghers_ITA_promote_latin_merchants = {
 	}
 	
 	#ITA mission for scaling modifier.
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.04 } NOT = { trading_part = { trade_goods = spices value = 0.08 } } } modifier = { trade_steering = 0.01 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.08 } NOT = { trading_part = { trade_goods = spices value = 0.12 } } } modifier = { trade_steering = 0.02 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.12 } NOT = { trading_part = { trade_goods = spices value = 0.16 } } } modifier = { trade_steering = 0.03 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.16 } NOT = { trading_part = { trade_goods = spices value = 0.20 } } } modifier = { trade_steering = 0.04 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.20 } NOT = { trading_part = { trade_goods = spices value = 0.24 } } } modifier = { trade_steering = 0.05 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.24 } NOT = { trading_part = { trade_goods = spices value = 0.28 } } } modifier = { trade_steering = 0.06 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.28 } NOT = { trading_part = { trade_goods = spices value = 0.32 } } } modifier = { trade_steering = 0.07 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.32 } NOT = { trading_part = { trade_goods = spices value = 0.36 } } } modifier = { trade_steering = 0.08 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.36 } NOT = { trading_part = { trade_goods = spices value = 0.40 } } } modifier = { trade_steering = 0.09 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.40 } NOT = { trading_part = { trade_goods = spices value = 0.44 } } } modifier = { trade_steering = 0.10 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.44 } NOT = { trading_part = { trade_goods = spices value = 0.48 } } } modifier = { trade_steering = 0.11 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.48 } NOT = { trading_part = { trade_goods = spices value = 0.52 } } } modifier = { trade_steering = 0.12 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.52 } NOT = { trading_part = { trade_goods = spices value = 0.56 } } } modifier = { trade_steering = 0.13 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.56 } NOT = { trading_part = { trade_goods = spices value = 0.60 } } } modifier = { trade_steering = 0.14 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.60 } NOT = { trading_part = { trade_goods = spices value = 0.64 } } } modifier = { trade_steering = 0.15 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.64 } NOT = { trading_part = { trade_goods = spices value = 0.68 } } } modifier = { trade_steering = 0.16 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.68 } NOT = { trading_part = { trade_goods = spices value = 0.72 } } } modifier = { trade_steering = 0.17 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.72 } NOT = { trading_part = { trade_goods = spices value = 0.76 } } } modifier = { trade_steering = 0.18 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.76 } NOT = { trading_part = { trade_goods = spices value = 0.80 } } } modifier = { trade_steering = 0.19 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.80 } NOT = { trading_part = { trade_goods = spices value = 0.84 } } } modifier = { trade_steering = 0.20 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.84 } NOT = { trading_part = { trade_goods = spices value = 0.88 } } } modifier = { trade_steering = 0.21 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.88 } NOT = { trading_part = { trade_goods = spices value = 0.92 } } } modifier = { trade_steering = 0.22 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.92 } NOT = { trading_part = { trade_goods = spices value = 0.96 } } } modifier = { trade_steering = 0.23 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 0.96 } NOT = { trading_part = { trade_goods = spices value = 0.100 } } } modifier = { trade_steering = 0.24 } }
-	conditional_modifier = { trigger = { mission_completed = ITA_journey_to_the_east trading_part = { trade_goods = spices value = 1 } } modifier = { trade_steering = 0.25 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.04 } NOT = { trading_part = { trade_goods = spices value = 0.08 } } } modifier = { trade_steering = 0.01 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.08 } NOT = { trading_part = { trade_goods = spices value = 0.12 } } } modifier = { trade_steering = 0.02 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.12 } NOT = { trading_part = { trade_goods = spices value = 0.16 } } } modifier = { trade_steering = 0.03 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.16 } NOT = { trading_part = { trade_goods = spices value = 0.20 } } } modifier = { trade_steering = 0.04 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.20 } NOT = { trading_part = { trade_goods = spices value = 0.24 } } } modifier = { trade_steering = 0.05 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.24 } NOT = { trading_part = { trade_goods = spices value = 0.28 } } } modifier = { trade_steering = 0.06 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.28 } NOT = { trading_part = { trade_goods = spices value = 0.32 } } } modifier = { trade_steering = 0.07 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.32 } NOT = { trading_part = { trade_goods = spices value = 0.36 } } } modifier = { trade_steering = 0.08 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.36 } NOT = { trading_part = { trade_goods = spices value = 0.40 } } } modifier = { trade_steering = 0.09 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.40 } NOT = { trading_part = { trade_goods = spices value = 0.44 } } } modifier = { trade_steering = 0.10 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.44 } NOT = { trading_part = { trade_goods = spices value = 0.48 } } } modifier = { trade_steering = 0.11 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.48 } NOT = { trading_part = { trade_goods = spices value = 0.52 } } } modifier = { trade_steering = 0.12 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.52 } NOT = { trading_part = { trade_goods = spices value = 0.56 } } } modifier = { trade_steering = 0.13 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.56 } NOT = { trading_part = { trade_goods = spices value = 0.60 } } } modifier = { trade_steering = 0.14 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.60 } NOT = { trading_part = { trade_goods = spices value = 0.64 } } } modifier = { trade_steering = 0.15 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.64 } NOT = { trading_part = { trade_goods = spices value = 0.68 } } } modifier = { trade_steering = 0.16 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.68 } NOT = { trading_part = { trade_goods = spices value = 0.72 } } } modifier = { trade_steering = 0.17 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.72 } NOT = { trading_part = { trade_goods = spices value = 0.76 } } } modifier = { trade_steering = 0.18 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.76 } NOT = { trading_part = { trade_goods = spices value = 0.80 } } } modifier = { trade_steering = 0.19 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.80 } NOT = { trading_part = { trade_goods = spices value = 0.84 } } } modifier = { trade_steering = 0.20 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.84 } NOT = { trading_part = { trade_goods = spices value = 0.88 } } } modifier = { trade_steering = 0.21 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.88 } NOT = { trading_part = { trade_goods = spices value = 0.92 } } } modifier = { trade_steering = 0.22 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.92 } NOT = { trading_part = { trade_goods = spices value = 0.96 } } } modifier = { trade_steering = 0.23 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 0.96 } NOT = { trading_part = { trade_goods = spices value = 0.100 } } } modifier = { trade_steering = 0.24 } }
+	conditional_modifier = { trigger = { always = no trading_part = { trade_goods = spices value = 1 } } modifier = { trade_steering = 0.25 } }
 	ai_will_do = {
 		factor = 100
 	}
@@ -3986,7 +3986,7 @@ estate_burghers_GER_customs_union = {
 	max_absolutism = -5
 	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
 	is_valid = {
-		mission_completed = GER_zollverein
+		always = no
 	}
 	benefits = {
 		diplomatic_annexation_cost = -0.05

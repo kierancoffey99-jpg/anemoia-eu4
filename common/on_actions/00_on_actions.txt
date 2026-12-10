@@ -347,7 +347,7 @@ on_separate_war_won = {
 		limit = {
 			ROOT = {
 				has_mission = swe_devastate_the_christians
-				NOT = { mission_completed = swe_devastate_the_christians }
+				NOT = { always = no }
 				religion = norse_pagan_reformed
 			}
 			FROM = { religion_group = christian }
@@ -586,8 +586,8 @@ on_battle_won_unit = {
 	if = {
 		limit = {
 			unit_owner = {
-				mission_completed = son_military_expertise
-				NOT = { mission_completed = son_win_battles }
+				always = no
+				NOT = { always = no }
 			}
 		}
 		unit_owner = {
@@ -4285,7 +4285,7 @@ on_create_vassal = {
 			always = no
 			has_dlc = "Winds of Change"
 			not_in_mission_preview_mode = { key = BOH_RELIGION }
-			NOT = { mission_completed = boh_hussite_regency }
+			NOT = { always = no }
 		}
 		enable_branching_mission_review_without_ai  = {
 			key = BOH_RELIGION
@@ -4297,7 +4297,7 @@ on_create_vassal = {
             always = no
             has_dlc = "Winds of Change"
 			always = no
-			NOT = { mission_completed = hsn_fate_of_anatolia }
+			NOT = { always = no }
         }
     }
     if = {
@@ -4306,7 +4306,7 @@ on_create_vassal = {
             always = no
             has_dlc = "Winds of Change"
 			not_in_mission_preview_mode = { key = HSN2 }
-			NOT = { mission_completed = hsn_sultan_shah }
+			NOT = { always = no }
         }
         enable_branching_mission_review_without_ai  = {
             key = HSN2
@@ -4386,7 +4386,7 @@ on_raid_coast = {
 	if = {
 		limit = {
 			has_mission = dan_raid_the_north_sea
-			NOT = { mission_completed = dan_raid_the_north_sea } 
+			NOT = { always = no } 
 		}
 		change_variable = {
 			which = num_of_raided_coasts
@@ -4442,7 +4442,7 @@ on_country_released = {
 			always = no
 			has_dlc = "Winds of Change"
 			not_in_mission_preview_mode = { key = BOH_RELIGION }
-			NOT = { mission_completed = boh_hussite_regency }
+			NOT = { always = no }
 		}
 		enable_branching_mission_review_without_ai  = {
 			key = BOH_RELIGION
@@ -4454,7 +4454,7 @@ on_country_released = {
             always = no
             has_dlc = "Winds of Change"
 			always = no
-			NOT = { mission_completed = hsn_fate_of_anatolia }
+			NOT = { always = no }
         }
     }
     if = {
@@ -4463,7 +4463,7 @@ on_country_released = {
             always = no
             has_dlc = "Winds of Change"
 			not_in_mission_preview_mode = { key = HSN2 }
-			NOT = { mission_completed = hsn_sultan_shah }
+			NOT = { always = no }
         }
         enable_branching_mission_review_without_ai  = {
             key = HSN2
@@ -4613,7 +4613,7 @@ on_post_mil_advisor_fired = {
 on_create_client_state = {
 	if = { 
 		limit = { 
-			FROM = { mission_completed = fra_grande_armee }
+			FROM = { always = no }
 		}
 		FROM = {
 			add_power_projection = {

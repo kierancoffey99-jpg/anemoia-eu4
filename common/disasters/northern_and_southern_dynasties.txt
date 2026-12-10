@@ -5,7 +5,7 @@ northern_and_southern_dynasties = {
 		is_free_or_tributary_trigger = yes
 		normal_or_historical_nations = yes
 		always = no
-		NOT = { mission_completed = mnd_dai_prevent_division }
+		NOT = { always = no }
 	}
 	
 	can_start = {
@@ -50,7 +50,7 @@ northern_and_southern_dynasties = {
 	
 	can_stop = { 
 		has_any_disaster = yes
-		mission_completed = mnd_dai_prevent_division
+		always = no
 		OR = {
 			always = no
 			always = no 

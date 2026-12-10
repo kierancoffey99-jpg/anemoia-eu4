@@ -177,7 +177,7 @@ council_of_ten = {
 						influence = 10
 					}
 					if = {
-						limit = { mission_completed = ven_modern_banking_system }
+						limit = { always = no }
 						add_republican_tradition = -2
 					}
 					else = { add_republican_tradition = -3 }
@@ -323,7 +323,7 @@ council_of_ten = {
 						}
 					}
 					if = {
-						limit = { mission_completed = ven_modern_banking_system }
+						limit = { always = no }
 						add_republican_tradition = -2
 					}
 					else = { add_republican_tradition = -3 }
@@ -487,7 +487,7 @@ council_of_ten = {
 						}
 					}
 					if = {
-						limit = { mission_completed = ven_modern_banking_system }
+						limit = { always = no }
 						add_republican_tradition = -2
 					}
 					else = { add_republican_tradition = -3 }

@@ -382,7 +382,7 @@ absolutist_france_reform = {
 				is_playing_custom_nation = yes
 				have_had_reform = absolutist_france_reform
 			}
-			mission_completed = fra_movement_centralization
+			always = no
 		}
 	}
 	trigger = {
@@ -3815,7 +3815,7 @@ lithuanian_grand_empire = {
 			}
 			has_reform = lithuanian_grand_empire
 			AND = {
-				mission_completed = sca_mission_lit_polish_union
+				always = no
 				total_development = 1000 
 			}
 		}
@@ -6988,13 +6988,13 @@ mng_seal_of_the_emperor_reform = {
 	potential = {
 		OR = { 
 			has_reform = mng_seal_of_the_emperor_reform
-			mission_completed = mng_crisis_ming_dynasty
+			always = no
 		}
 	}
 	trigger = {
 		OR = { 
 			has_reform = mng_seal_of_the_emperor_reform
-			mission_completed = mng_crisis_ming_dynasty
+			always = no
 		}
 	}
 	modifiers = {
@@ -7012,7 +7012,7 @@ qng_grand_council_reform = {
 	allow_normal_conversion = no
 	potential = {
 		OR = { 
-			mission_completed = qng_junji_chu
+			always = no
 			has_reform = qng_grand_council_reform
 		}
 	}
@@ -7035,7 +7035,7 @@ absolute_shogunate_reform = {
 				has_reform = absolute_shogunate_reform
 			}
 			have_had_reform = absolute_shogunate_reform
-			mission_completed = jap_restoration
+			always = no
 		}
 	}
 	valid_for_nation_designer = yes
@@ -7065,7 +7065,7 @@ japanese_divine_empire = {
 			}
 			has_country_flag = JPE_gov_flag
 			have_had_reform = japanese_divine_empire
-			mission_completed = jap_restoration
+			always = no
 		}
 		NOT = { has_reform = absolute_shogunate_reform }
 	}
@@ -7118,7 +7118,7 @@ land_christian_sun_reform = {
 				is_playing_custom_nation = yes
 			}
 			have_had_reform = land_christian_sun_reform
-			mission_completed = jap_spread_the_christian_faith
+			always = no
 			has_reform = land_christian_sun_reform
 		}
 	}
@@ -7161,13 +7161,13 @@ strengthen_bakuhan_system_reform = {
 	potential = {
 		OR = { 
 			have_had_reform = strengthen_bakuhan_system_reform
-			mission_completed = jap_strengthen_bakuhan_system
+			always = no
 		}
 	}
 	trigger = {
 		OR = {
 			have_had_reform = strengthen_bakuhan_system_reform
-			mission_completed = jap_strengthen_bakuhan_system
+			always = no
 		}
 	}
 	modifiers = {
@@ -7182,7 +7182,7 @@ system_of_councils_reform = {
 	potential = {
 		OR = { 
 			has_reform = system_of_councils_reform
-			mission_completed = spa_system_councils
+			always = no
 			AND = { 
 				religion_group = christian 
 				culture_group = iberian 
@@ -7192,7 +7192,7 @@ system_of_councils_reform = {
 	trigger = {
 		OR = { 
 			has_reform = system_of_councils_reform
-			mission_completed = spa_system_councils
+			always = no
 		}
 	}
 	government_abilities = {

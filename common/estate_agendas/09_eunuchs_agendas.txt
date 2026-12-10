@@ -154,7 +154,7 @@ estate_eunuchs_gather_x_gov_reform_agenda = {
 		NOT = { has_reform = examination_system_reform }
 		OR = { 
 			is_emperor_of_china = yes 
-			mission_completed = mng_examination_system
+			always = no
 		}
 	}
 	task_requirements = {

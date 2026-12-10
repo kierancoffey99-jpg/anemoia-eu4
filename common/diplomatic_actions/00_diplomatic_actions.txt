@@ -159,7 +159,7 @@ declarewar = {
 		on_war_declaration_effect = yes
 		if = {
 			limit = { 
-				mission_completed = hun_the_anatolian_threat
+				always = no
 				NOT = {
 					has_country_flag = hun_declared_first_war_against_tur
 				}

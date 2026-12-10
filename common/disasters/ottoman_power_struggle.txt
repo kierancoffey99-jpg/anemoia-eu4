@@ -89,19 +89,19 @@ tur_disaster_ottoman_power_struggle = {
 	can_end = {
 		if = {
 			limit = { has_mission = tur_the_mansure_reforms }
-			mission_completed = tur_the_mansure_reforms
+			always = no
 		}
 		if = {
 			limit = { has_mission = tur_centralize_the_power }
-			mission_completed = tur_centralize_the_power
+			always = no
 		}
 		if = {
 			limit = { has_mission = tur_remove_pashas_from_power }
-			mission_completed = tur_remove_pashas_from_power
+			always = no
 		}
 		if = {
 			limit = { has_mission = tur_the_reign_of_women }
-			mission_completed = tur_the_reign_of_women
+			always = no
 		}
 		NOT = { has_disaster = revolution }
 		hidden_trigger = {
@@ -274,7 +274,7 @@ tur_disaster_eyalet_rebellion = {
 		normal_or_historical_nations = yes
 		has_reform = ottoman_government
 		NOT = { has_country_flag = tur_had_eyalet_rebellion }
-		NOT = { mission_completed = tur_centralize_the_power }
+		NOT = { always = no }
 	}
 	can_start = {
 		OR = {
@@ -392,7 +392,7 @@ tur_disaster_eyalet_rebellion = {
 		OR = {
 			NOT = { has_disaster = tur_disaster_ottoman_power_struggle }
 			NOT = { has_mission = tur_centralize_the_power }
-			mission_completed = tur_centralize_the_power
+			always = no
 		}
 	}
 	modifier = {
@@ -432,7 +432,7 @@ tur_disaster_pasha_decadence = {
 		normal_or_historical_nations = yes
 		has_reform = ottoman_government
 		NOT = { has_country_flag = tur_had_pasha_decadence }
-		NOT = { mission_completed = tur_remove_pashas_from_power }
+		NOT = { always = no }
 	}
 	can_start = {
 		num_of_cities = 50
@@ -485,7 +485,7 @@ tur_disaster_pasha_decadence = {
 		OR = {
 			NOT = { has_disaster = tur_disaster_ottoman_power_struggle }
 			NOT = { has_mission = tur_remove_pashas_from_power }
-			mission_completed = tur_remove_pashas_from_power
+			always = no
 		}
 	}
 	modifier = {
@@ -521,7 +521,7 @@ tur_disaster_plot_of_the_harem = {
 		has_reform = ottoman_government
 		NOT = { has_country_flag = tur_had_plot_of_the_harem }
 		NOT = { has_country_modifier = tur_weakened_the_harem }
-		NOT = { mission_completed = tur_the_reign_of_women }
+		NOT = { always = no }
 	}
 	can_start = {
 		OR = {
@@ -566,7 +566,7 @@ tur_disaster_plot_of_the_harem = {
 		OR = {
 			NOT = { has_disaster = tur_disaster_ottoman_power_struggle }
 			NOT = { has_mission = tur_the_reign_of_women }
-			mission_completed = tur_the_reign_of_women
+			always = no
 		}
 	}
 	modifier = {

@@ -25,7 +25,7 @@ dark_age_of_cambodia = {
 	}
 	
 	can_end = {
-		mission_completed = mnd_khm_resurgence
+		always = no
 	}
 	
 

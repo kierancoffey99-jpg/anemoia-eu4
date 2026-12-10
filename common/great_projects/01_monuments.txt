@@ -4873,7 +4873,7 @@ taj_mahal = {
 		}
 		conditional_modifier = {
 			trigger = { 
-				owner = { mission_completed = MUG_taj_mahal }
+				owner = { always = no }
 			}
 			modifier = {
 				national_focus_years = -5
@@ -5059,7 +5059,7 @@ alhambra = {
 		conditional_modifier = {
 			trigger = {
 				owner = {
-					mission_completed = ARB_across_the_strait
+					always = no
 				}
 			}
 			modifier = {
@@ -9392,7 +9392,7 @@ versailles = {
 		conditional_modifier = {
 			trigger = {
 				owner = { 
-					mission_completed = fra_means_expansion 
+					always = no 
 					is_emperor = yes 
 				}
 			}
@@ -9742,21 +9742,21 @@ potosi = {
 				owner = {
 					OR = {
 						any_ally = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 						overlord = {
 							any_ally = {
-								mission_completed = mng_single_whip_law
+								always = no
 								has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 							}
 						}
 						overlord = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 						AND = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 					}
@@ -9804,21 +9804,21 @@ potosi = {
 				owner = {
 					OR = {
 						any_ally = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 						overlord = {
 							any_ally = {
-								mission_completed = mng_single_whip_law
+								always = no
 								has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 							}
 						}
 						overlord = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 						AND = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 					}
@@ -9866,21 +9866,21 @@ potosi = {
 				owner = {
 					OR = {
 						any_ally = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 						overlord = {
 							any_ally = {
-								mission_completed = mng_single_whip_law
+								always = no
 								has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 							}
 						}
 						overlord = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 						AND = {
-							mission_completed = mng_single_whip_law
+							always = no
 							has_estate_privilege = estate_eunuchs_single_whip_law_privilege 
 						}
 					}
@@ -9894,7 +9894,7 @@ potosi = {
 		conditional_modifier = {
 			trigger = {
 				owner = {
-					mission_completed = INC_mountain_of_gold
+					always = no
 				}
 			}
 			modifier = {
@@ -10055,7 +10055,7 @@ kaaba = {
 		}
 		conditional_modifier = {
 			trigger = {
-				owner = { mission_completed = YEM_islamic_ambitions }
+				owner = { always = no }
 			}
 			modifier = {
 				global_prov_trade_power_modifier = 0.025
@@ -10071,7 +10071,7 @@ kaaba = {
 				}
 			}
 			trigger = {
-				owner = { mission_completed = hsn_custodian }
+				owner = { always = no }
 			}
 			modifier = {
 				tolerance_own = 0.5
@@ -10128,7 +10128,7 @@ kaaba = {
 		}
 		conditional_modifier = {
 			trigger = {
-				owner = { mission_completed = YEM_islamic_ambitions }
+				owner = { always = no }
 			}
 			modifier = {
 				global_prov_trade_power_modifier = 0.05
@@ -10144,7 +10144,7 @@ kaaba = {
 				}
 			}
 			trigger = {
-				owner = { mission_completed = hsn_custodian }
+				owner = { always = no }
 			}
 			modifier = {
 				tolerance_own = 1
@@ -10200,7 +10200,7 @@ kaaba = {
 		}
 		conditional_modifier = {
 			trigger = {
-				owner = { mission_completed = YEM_islamic_ambitions }
+				owner = { always = no }
 			}
 			modifier = {
 				global_prov_trade_power_modifier = 0.1
@@ -10216,7 +10216,7 @@ kaaba = {
 				}
 			}
 			trigger = {
-				owner = { mission_completed = hsn_custodian }
+				owner = { always = no }
 			}
 			modifier = {
 				tolerance_own = 1.5
@@ -11433,7 +11433,7 @@ brandenburg_gate = {
 			monthly_prussian_militarized_society_3 = 0.05
 		}
 		conditional_modifier = {
-			trigger = { owner = { mission_completed = emp_brapru_the_balance_of_power } }
+			trigger = { owner = { always = no } }
 			modifier = {
 				max_absolutism_effect = 0.1
 			}
@@ -12767,7 +12767,7 @@ gomateshwara_statue = {
 		if = {
 			limit = {
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 			OR = {
@@ -12775,7 +12775,7 @@ gomateshwara_statue = {
 					religion_group = dharmic
 				}
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 		}
@@ -12796,7 +12796,7 @@ gomateshwara_statue = {
 		if = {
 			limit = {
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 			OR = {
@@ -12804,7 +12804,7 @@ gomateshwara_statue = {
 					religion_group = dharmic
 				}
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 		}
@@ -12819,7 +12819,7 @@ gomateshwara_statue = {
 		if = {
 			limit = {
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 			OR = {
@@ -12827,7 +12827,7 @@ gomateshwara_statue = {
 					religion_group = dharmic
 				}
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 		}
@@ -13584,7 +13584,7 @@ holy_city_kairouan = {
 		conditional_modifier = {
 			trigger = {
 				owner = {
-					mission_completed = ARB_maghreb
+					always = no
 				}
 			}
 			modifier = {
@@ -14976,7 +14976,7 @@ qhapaq_nam = {
 		conditional_modifier = {
 			trigger = {
 				owner = {
-					mission_completed = INC_qhapaq_nam
+					always = no
 				}
 			}
 			modifier = {
@@ -15905,7 +15905,7 @@ sun_temple_konarak = {
 		if = {
 			limit = {
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 			OR = {
@@ -15913,7 +15913,7 @@ sun_temple_konarak = {
 					religion_group = dharmic
 				}
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 		}
@@ -15934,7 +15934,7 @@ sun_temple_konarak = {
 		if = {
 			limit = {
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 			OR = {
@@ -15942,7 +15942,7 @@ sun_temple_konarak = {
 					religion_group = dharmic
 				}
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 		}
@@ -15957,7 +15957,7 @@ sun_temple_konarak = {
 		if = {
 			limit = {
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 			OR = {
@@ -15965,7 +15965,7 @@ sun_temple_konarak = {
 					religion_group = dharmic
 				}
 				owner = {
-					mission_completed = MUG_mughal_architecture
+					always = no
 				}
 			}
 		}
@@ -20011,7 +20011,7 @@ nizwa_fort = {
 						always = no
 						always = no
 					}
-					mission_completed = hsn_monopolize_gulf_trade
+					always = no
 				}
 			}
 			modifier = { 
@@ -20050,7 +20050,7 @@ nizwa_fort = {
 						always = no
 						always = no
 					}
-					mission_completed = hsn_monopolize_gulf_trade
+					always = no
 				}
 			}
 			modifier = { 
@@ -20095,7 +20095,7 @@ nizwa_fort = {
 						always = no
 						always = no
 					}
-					mission_completed = hsn_monopolize_gulf_trade
+					always = no
 				}
 			}
 			modifier = { 

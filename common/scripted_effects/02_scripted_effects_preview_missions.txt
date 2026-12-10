@@ -236,7 +236,7 @@ select_current_missions_TEU = {
 				if = {
 					limit = {
 						has_mission = teu_crusader_mil_reform_1
-						NOT = { mission_completed = teu_crusader_mil_reform_1 }
+						NOT = { always = no }
 					}
 					set_country_flag = teu_crusader_battle_counter
 				}
@@ -628,32 +628,32 @@ select_current_missions_TIM = {
 			}
 			if = {
 				limit = {
-					mission_completed = TIM_qoyunlu
+					always = no
 				}
 			}
 			if = {
 				limit = {
-					mission_completed = TIM_delhi
+					always = no
 				}
 			}
 			if = {
 				limit = {
-					mission_completed = TIM_caucasia
+					always = no
 				}
 			}
 			if = {
 				limit = {
-					mission_completed = TIM_recover_north
+					always = no
 				}
 			}
 			if = {
 				limit = {
-					mission_completed = TIM_delhi
+					always = no
 				}
 			}
 			if = {
 				limit = {
-					mission_completed = TIM_moghulistan
+					always = no
 				}
 			}
 		}

@@ -213,7 +213,7 @@ polish_noble_rebels = {
 					always = no 
 					always = no 
 				}
-				NOT = { mission_completed = plc_golden_liberty } 
+				NOT = { always = no } 
 				has_dlc = "Lions of the North"
 			}
 			add_government_reform = polish_elective_monarchy 

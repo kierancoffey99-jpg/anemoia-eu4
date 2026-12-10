@@ -2814,8 +2814,8 @@ create_pronoia = {
 			limit = {
 				NOT = {
 					OR = {
-						mission_completed = BYZ_decentralized_pronoia
-						mission_completed = BYZ_centralized_pronoia
+						always = no
+						always = no
 					}
 				}
 			}
@@ -2923,8 +2923,8 @@ make_pronoia_inheritable = {
 			limit = {
 				NOT = {
 					OR = {
-						mission_completed = BYZ_decentralized_pronoia
-						mission_completed = BYZ_centralized_pronoia
+						always = no
+						always = no
 					}
 				}
 			}
@@ -5469,7 +5469,7 @@ recruit_foreign_general = {
 		}
 		if = {
 			limit = {
-				mission_completed = feo_gavras_triumphant
+				always = no
 			}
 			define_advisor = {
 				type = commandant

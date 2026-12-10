@@ -17,7 +17,7 @@ military_hegemon = {
 				custom_trigger_tooltip = {
 					tooltip = fra_complete_mission_tt
 					OR = {
-						mission_completed = fra_declaratio_gallica
+						always = no
 						has_country_flag = fra_enable_mil_hegemony_flag 
 					}
 				}

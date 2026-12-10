@@ -1628,7 +1628,7 @@ cb_vassalize_majapahit = {
 	valid_for_subject = no
 
 	prerequisites_self = {
-		mission_completed = mnd_maj_enforce_loyalty
+		always = no
 	}
 
 	prerequisites = {
@@ -1638,9 +1638,9 @@ cb_vassalize_majapahit = {
 				culture_group = malay
 				AND = {
 					technology_group = chinese
-					ROOT = { mission_completed = mnd_maj_gaja_madas_oath }
+					ROOT = { always = no }
 				}
-				ROOT = { mission_completed = mnd_maj_subjugate_the_mainland }
+				ROOT = { always = no }
 			}
 		}
 	}
@@ -1653,7 +1653,7 @@ cb_vassalize_malacca = {
 	valid_for_subject = no
 
 	prerequisites_self = {
-		mission_completed = mnd_mlc_destroy_majapahit
+		always = no
 	}
 
 	prerequisites = {
@@ -1670,7 +1670,7 @@ cb_sword_of_islam = {
 	valid_for_subject = no
 
 	prerequisites_self = {
-		mission_completed = atj_porch_of_mecca
+		always = no
 		religion = sunni
 	}
 
@@ -1680,21 +1680,21 @@ cb_sword_of_islam = {
 			OR = {
 				primary_culture = sumatran
 				AND = {
-					ROOT = { mission_completed = atj_sumatra_islam }
+					ROOT = { always = no }
 					OR = {
 						primary_culture = javanese
 						primary_culture = sundanese
 					}
 				}
 				AND = {
-					ROOT = { mission_completed = atj_java_islam }
+					ROOT = { always = no }
 					OR = {
 						primary_culture = sulawesi
 						primary_culture = moluccan
 					}
 				}
 				AND = {
-					ROOT = { mission_completed = atj_moluccas_islam }
+					ROOT = { always = no }
 					is_neighbor_of = ROOT
 				}
 			}
@@ -1957,7 +1957,7 @@ cb_spread_islam = {
 	holy_war = yes
 	
 	prerequisites_self = {
-		mission_completed = ARB_caliphal_ambitions
+		always = no
 	}
 	prerequisites = {
 		FROM = {
@@ -1965,7 +1965,7 @@ cb_spread_islam = {
 		}
 		OR = {
 			AND = {
-				mission_completed = ARB_sicily
+				always = no
 				FROM = {
 					capital_scope = {
 						always = no
@@ -1973,7 +1973,7 @@ cb_spread_islam = {
 				}
 			}
 			AND = {
-				mission_completed = ARB_tours
+				always = no
 				FROM = {
 					capital_scope = {
 						OR = {
@@ -1992,7 +1992,7 @@ cb_spread_islam = {
 				}
 			}
 			AND = {
-				mission_completed = ARB_ottomans
+				always = no
 				FROM = {
 					capital_scope = { always = no }
 				}
@@ -2122,7 +2122,7 @@ cb_ita_dismantle_hre = {
 	valid_for_subject = no
 	
 	prerequisites_self = {
-		mission_completed = JHC_ITA_humiliate_austria
+		always = no
 		hre_size = 1
 		NOT = { has_global_flag = flavor_ita_7_fired }
 	}

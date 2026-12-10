@@ -901,7 +901,7 @@ promised_land_modifier = {
 kongo_cardinal_modifier = {
 	potential = {
 		owner = {
-			mission_completed = kon_gain_cardinal
+			always = no
 		}
 	}
 	trigger = {
@@ -922,12 +922,12 @@ kongo_cardinal_modifier = {
 ajuuran_place_of_istunka = {
 	potential = {
 		owner = {
-			mission_completed = aju_invent_istunka
+			always = no
 		}
 	}
 	trigger = {
 		owner = {
-			mission_completed = aju_invent_istunka
+			always = no
 		}
 	}
 	local_development_cost = -0.05
@@ -1250,8 +1250,8 @@ heddal_stave_church_modifier_non_leviathan_reformation = {
 mng_hanlin_academy_modifier = {
 	potential = {
 		OR = {
-			owner = { mission_completed = mng_examination_system }
-			owner = { mission_completed = yua_examination_system }
+			owner = { always = no }
+			owner = { always = no }
 		}
 	}
 	trigger = {
@@ -1289,7 +1289,7 @@ mng_islamic_mosque_of_beijing_modifier = {
 
 fra_roi_palace_triggered_modifier = {
 	potential = {
-		owner = { mission_completed = fra_league_cambrai }
+		owner = { always = no }
 	}
 	trigger = {
 		NOT = {
@@ -1439,7 +1439,7 @@ BYZ_illustrious_court = {
 BYZ_seat_of_a_patriarch = {
 	potential = {
 		owner = {
-			mission_completed = BYZ_pentarchy
+			always = no
 		}
 	}
 
@@ -1594,7 +1594,7 @@ ARB_local_madrasa = {
 
 ARB_mosque_of_kairouan = {
 	potential = {
-		owner = { mission_completed = ARB_maghreb }
+		owner = { always = no }
 	}
 
 	trigger = {
@@ -2080,13 +2080,13 @@ MAY_obsidian_source = {
 MAY_restoration = {
 	potential = {
 		owner = {
-			mission_completed = MAY_restore_lowland_ruins
+			always = no
 		}
 	}
 
 	trigger = {
 		owner = {
-			mission_completed = MAY_restore_lowland_ruins
+			always = no
 		}
 	}
 
@@ -2098,8 +2098,8 @@ SUN_symposium_modifier = {
 	potential = {
 		owner = {
 			OR = {
-				mission_completed = SUN_symposium
-				mission_completed = SUNm_symposium
+				always = no
+				always = no
 			}
 		}
 	}
@@ -2107,8 +2107,8 @@ SUN_symposium_modifier = {
 	trigger = {
 		owner = {
 			OR = {
-				mission_completed = SUN_symposium
-				mission_completed = SUNm_symposium
+				always = no
+				always = no
 			}
 			is_ahead_of_time_in_technology = { tech = adm }
 			is_ahead_of_time_in_technology = { tech = dip }

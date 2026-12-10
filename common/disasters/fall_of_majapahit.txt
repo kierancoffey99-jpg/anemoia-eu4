@@ -26,7 +26,7 @@ fall_of_majapahit = {
 	}
 	
 	can_end = {
-		mission_completed = mnd_maj_end_disaster
+		always = no
 	}
 	
 

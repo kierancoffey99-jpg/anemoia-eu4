@@ -10,7 +10,7 @@ georgian_crisis = {
 		NOT = { has_reform = steppe_horde }		
 		uses_doom = no
 		NOT = {
-			mission_completed = geo_preventing_collapse
+			always = no
 		}
 		NOT = { has_country_flag = geo_crisis_completed }
 		is_subject = no
@@ -24,7 +24,7 @@ georgian_crisis = {
 			always = no
 		}
 		NOT = {
-			mission_completed = geo_preventing_collapse
+			always = no
 		}
 	}
 	
@@ -36,7 +36,7 @@ georgian_crisis = {
 		modifier = {
 			factor = 0.1
 			NOT = {
-				mission_completed = geo_preventing_collapse
+				always = no
 			}
 		}
 		modifier = {

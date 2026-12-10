@@ -1286,7 +1286,7 @@ INC_upgrade_pachakuti = {
 			OR = {
 				has_ruler_flag = CSU_pachakuti_upgrades_flag
 				AND = {
-					NOT = { mission_completed = CSU_ground_shaker }
+					NOT = { always = no }
 					has_mission = CSU_ground_shaker
 				}
 			}

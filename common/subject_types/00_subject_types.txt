@@ -1372,7 +1372,7 @@ hereditary_pronoia_subject_type = {
 		trigger = {
 			army_size = 20
 			overlord = {
-				mission_completed = BYZ_strategoi_realms
+				always = no
 			}
 		}
 	}

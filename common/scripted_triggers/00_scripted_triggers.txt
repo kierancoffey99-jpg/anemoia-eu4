@@ -4322,39 +4322,39 @@ has_unified_islam = {
 has_completed_all_persian_missions = {
 	custom_trigger_tooltip = {
 		tooltip = has_completed_all_persian_missions_tt
-		mission_completed = per_reform_our_defenses
-		mission_completed = per_master_of_india
-		mission_completed = per_create_the_tupchi
+		always = no
+		always = no
+		always = no
 		OR = {
 			AND = {
-				mission_completed = per_a_new_eranshahr
-				mission_completed = per_an_asha_empire
+				always = no
+				always = no
 			}
 			AND = {
 				OR = {
-					mission_completed = per_unify_islam
-					mission_completed = per_great_shia_empire
+					always = no
+					always = no
 				}
-				mission_completed = per_indomitable_lion
-				mission_completed = per_language_of_poetry
+				always = no
+				always = no
 			}
 		}
 		OR = {
 			AND = {
 				has_mission = per_tab_legacy_of_eranshahr
-				mission_completed = per_tab_legacy_of_eranshahr
+				always = no
 			}
 			AND = {
 				has_mission = per_qqq_legacy_of_the_seljuk
-				mission_completed = per_qqq_legacy_of_the_seljuk
+				always = no
 			}
 			AND = {
 				has_mission = per_tim_legacy_of_timur
-				mission_completed = per_tim_legacy_of_timur
+				always = no
 			}
 			AND = {
 				has_mission = per_arl_legacy_of_the_safavid
-				mission_completed = per_arl_legacy_of_the_safavid
+				always = no
 			}
 			AND = {
 				NOT = { has_mission = per_tab_legacy_of_eranshahr }
@@ -4363,11 +4363,11 @@ has_completed_all_persian_missions = {
 				NOT = { has_mission = per_arl_legacy_of_the_safavid }
 			}
 		}
-		mission_completed = per_riches_of_asia
-		mission_completed = per_enlightened_rule
-		mission_completed = per_the_tofangchi
-		mission_completed = per_balance_of_power
-		mission_completed = per_establish_the_qurchi
+		always = no
+		always = no
+		always = no
+		always = no
+		always = no
 	}
 }
 
