@@ -1362,9 +1362,6 @@ gol_the_tatar_yoke = {
 			set_global_flag = end_of_the_tatar_yoke
 		}
 		owner = {
-			country_event = {
-				id = flavor_mos.2
-			}
 		}
 	}
 	global_tax_income = 24
@@ -1623,9 +1620,6 @@ per_persian_embassy = {
 	}
 	on_deactivation = {
 		owner = {
-			country_event = {
-				id = flavor_per.31
-			}
 		}
 	}
 	yearly_innovativeness = 0.2

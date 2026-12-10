@@ -36,19 +36,12 @@ fall_of_majapahit = {
 		reduced_liberty_desire = -15
 	}
 	
-	on_start = majapahit.3 # The Fall of Majapahit
-	on_end = majapahit.4 # Stabilizing an Empire
 	
 	on_monthly = {
 		events = {
-			majapahit.5 # The Rise of Demak
-			majapahit.6 # The rise of Mataram
-			majapahit.9 # Aid from Muslim merchants
 		}
 		random_events = {
 			360 = 0
-			10 = majapahit.7 # Tributary Breaks Away
-			10 = majapahit.10 # Spread of Islam in [province]
 		}
 	}
 }

@@ -114,23 +114,12 @@ bonfire_of_the_vanities_disaster = {
 		stability_cost_modifier = 0.5
 	}
 	
-	on_start = flavor_tus.9
-	on_end = flavor_tus.17
 	
 	on_monthly = {
 		events = {
-			flavor_tus.15 # people turn against savonarola
-			flavor_tus.18 # Savonarola the Prophet
-			flavor_tus.19 # Papal condemnation
 		}
 		random_events = {
 			2000 = 0
-			50 = flavor_tus.14 # reforming the republic
-			50 = flavor_tus.13 # the people follow God
-			50 = flavor_tus.12 # people expect revelations
-			50 = flavor_tus.11 # medici agents
-			50 = flavor_tus.10 # bonfire of the vanities
-			50 = flavor_tus.16 #Savanorola Leaves This World
 		}
 	}
 }

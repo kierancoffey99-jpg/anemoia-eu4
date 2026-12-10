@@ -217,16 +217,13 @@ dutch_revolt_disaster = {
 		stability_cost_modifier = 0.50
 	}
 	
-	on_start = flavor_bur.8
 	on_end = dutch_revolt.1
 	
 	on_monthly = {
 		events = {
-			flavor_bur.10 # netherlands declare independence
 		}
 		random_events = {
 			100 = 0
-			5 = flavor_bur.9 # random rebels spawn
 		}	
 	}
 

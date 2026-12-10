@@ -3382,7 +3382,6 @@ estate_church_MAY_cocoa_monopoly = {
 		}
 	}
 	on_cooldown_expires = {
-		country_event = { id = flavor_may.9 }
 	}
 	ai_will_do = {
 		factor = 1

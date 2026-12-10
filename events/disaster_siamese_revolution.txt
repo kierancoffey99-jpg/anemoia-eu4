@@ -798,10 +798,6 @@ country_event = {
 		hidden_effect = {
 			set_country_flag = can_have_phaulkon_flag
 			set_country_flag = narai_foreign_policy_flag
-			country_event = {
-				id = flavor_ayu.9
-				days = 365
-			}
 		}
 	}
 }

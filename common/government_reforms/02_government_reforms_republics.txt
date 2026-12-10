@@ -3830,9 +3830,6 @@ seize_executive_power_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 		if = {
@@ -3864,9 +3861,6 @@ proclaim_divine_guidance_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}
@@ -4033,9 +4027,6 @@ become_rev_empire_reform = {
 					always = no
 				}
 				hidden_effect = {
-					country_event = {
-						id = flavor_gbr.20
-					}
 				}
 			}
 		}

@@ -120,7 +120,6 @@ incident_burgundy_wants_to_join = {
 }
 
 incident_teutonic_order_wants_to_join = {
-    event = flavor_teu.43
 	default_option = 2
 	
 	can_stop = {
@@ -669,7 +668,6 @@ incident_dutch_revolt = {
 }
 
 incident_hungary_mission = {
-	event = new_flavour_hun.201
 	default_option = 0
 	
 	can_stop = {

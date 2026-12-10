@@ -353,9 +353,6 @@ merchant_theocracy_reform = {
 				}
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_rig.11
-				}
 			}
 		}
 	}
@@ -786,9 +783,6 @@ fifth_monarchists_reform = {
 		}
 	}
 	removed_effect = {
-		country_event = {
-			id = flavor_gbr.120
-		}
 	}
 }
 
@@ -1056,9 +1050,6 @@ kingdom_of_god_reform = {
 	}
 	effect = {
 		hidden_effect = {
-			country_event = {
-				id = flavor_sca.2
-			}
 		}
 	}
 	removed_effect = {
@@ -1095,9 +1086,6 @@ education_of_the_bishop_reform = {
 	}
 	effect = {
 		hidden_effect = {
-			country_event = {
-				id = flavor_sca.2
-			}
 		}
 	}
 	removed_effect = {
@@ -1368,9 +1356,6 @@ hereditary_religious_leadership_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 		add_government_reform = feudal_theocracy
@@ -1402,9 +1387,6 @@ crown_leader_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}
@@ -1429,9 +1411,6 @@ proclaim_republic_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}

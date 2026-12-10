@@ -248,9 +248,6 @@ on_new_monarch_effect = {
 			clr_country_flag = dan_new_elected_ruler
 		}
 		else = {
-			country_event = {
-				id = kalmar_union_events.1	# A new king of the Kalmar Union
-			}
 		}
 	}
 	if = {
@@ -332,9 +329,6 @@ on_new_monarch_effect = {
 		if = {
 			limit = {
 				has_government_attribute = theocratic_monarchy_mechanic
-			}
-			country_event = {
-				id = flavor_sca.2
 			}
 			country_event = {
 				id = theocracy.1
@@ -866,7 +860,6 @@ crimean_succession_effect = {
 			is_subject = no
 			always = no
 		}
-		country_event = { id = flavor_cri.1 } #Death of Haji Giray
 	}
 	if = {
 		limit = {
@@ -937,7 +930,6 @@ ambrosian_republic_effect = {
 		limit = {
 			always = no
 		}
-		country_event = { id = flavor_mlo.1 days = 3 } # The Ambrosian Republic
 	}
 }
 
@@ -1124,7 +1116,6 @@ ladislaus_postumus_union_effect = {
 			has_regency = no
 			always = no
 		}
-		country_event = { id = flavor_hab.21 }
 		clr_country_flag = hab_ladislaus_postumus_heir
 	}
 	if = {
@@ -2121,7 +2112,6 @@ on_battle_won_country_effect = {
 		max_value = 20
 		effect = "
 			country_event = {
-				id = flavor_teu.12
 			}
 		"
 	}
@@ -3391,9 +3381,6 @@ on_colony_finished_effect = {
 			NOT = { has_province_flag = had_trade_good_change_event }
 		}
 		set_province_flag = had_trade_good_change_event
-		province_event = {
-			id = flavor_gbr.200
-		}
 	}
 }
 
@@ -4612,7 +4599,6 @@ on_startup_effect = {
 			}
 		}
 		set_country_flag = new_flavour_bav_13_has_been_triggered
-		country_event = { id = new_flavour_bav.13 days = 90 } #better not to allow almost instant DOWs
 	}
 	if = {
 		limit = {
@@ -4680,7 +4666,6 @@ on_startup_effect = {
 			}
 		}
 		set_country_flag = boh_hussite_aftermath_flag
-		country_event = { id = flavor_boh.15 }
 	}
 	if = {
 		limit = {
@@ -4736,7 +4721,6 @@ on_startup_dlc_cleanup_effect = {
 		}
 		enable_branching_mission_review = {
 			key = BOH_RELIGION
-			ai_event_id = flavor_boh.14
 		}
 	}
     if = {
@@ -4812,9 +4796,6 @@ on_dependency_gained_effect = {
 			}
 		}
 		FROM = {
-			country_event = {
-				id = flavor_gbr.20
-			}
 		}
 	}
 }
@@ -4887,11 +4868,9 @@ on_monarch_death_effect = {
 	}
 	if = {	# Ascension of Trailokanat	
 		limit = { always = no }
-		country_event = { id = flavor_suk.1 }
 	}
 	if = {
 		limit = { always = no }
-		country_event = { id = flavor_got.37 }
 	}
 	if = {
 		limit = { has_government_attribute = no_stability_loss_on_monarch_death }

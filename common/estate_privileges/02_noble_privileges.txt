@@ -2106,9 +2106,6 @@ estate_nobles_tribe_unification = {
 		}
 		hidden_effect = {
 			set_country_flag = centralized_tribes_level_2
-			country_event = {
-				id = flavor_jol.100
-			}
 		}
 	}
 	can_revoke = {
@@ -2160,9 +2157,6 @@ estate_nobles_tribe_centralization = {
 			clr_country_flag = centralized_tribes_level_1
 			clr_country_flag = centralized_tribes_level_2
 			set_country_flag = centralized_tribes_level_3
-			country_event = {
-				id = flavor_jol.101
-			}
 		}
 	}
 	ai_will_do = {
@@ -2468,9 +2462,6 @@ estate_nobles_early_serfdom = {
 		block_estate_removing_reforms = {
 			estate = estate_nobles
 		}
-		country_event = {
-			id = flavor_rus.300
-		}
 		set_country_flag = rus_enacted_early_serfdom_flag
 		set_country_flag = rus_peasant_fate
 		clr_country_flag = rus_enacted_early_disconnection_flag
@@ -2483,9 +2474,6 @@ estate_nobles_early_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	on_invalid = {
@@ -2495,9 +2483,6 @@ estate_nobles_early_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	benefits = {
@@ -2561,9 +2546,6 @@ estate_nobles_legalized_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	on_invalid = {
@@ -2573,9 +2555,6 @@ estate_nobles_legalized_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	benefits = {
@@ -2639,9 +2618,6 @@ estate_nobles_total_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	on_revoked = {
@@ -2651,9 +2627,6 @@ estate_nobles_total_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	benefits = {
@@ -2713,9 +2686,6 @@ estate_nobles_restricted_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	on_invalid = {
@@ -2725,9 +2695,6 @@ estate_nobles_restricted_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	benefits = {
@@ -2787,9 +2754,6 @@ estate_nobles_devastating_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	on_invalid = {
@@ -2799,9 +2763,6 @@ estate_nobles_devastating_serfdom = {
 		clr_country_flag = enserfed_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.398
-			}
 		}
 	}
 	benefits = {
@@ -2855,9 +2816,6 @@ estate_nobles_increased_peasant_freedom = {
 		block_estate_removing_reforms = {
 			estate = estate_nobles
 		}
-		country_event = {
-			id = flavor_rus.303
-		}
 		set_country_flag = rus_enacted_early_disconnection_flag
 		set_country_flag = rus_peasant_fate
 		clr_country_flag = rus_enacted_early_serfdom_flag
@@ -2870,9 +2828,6 @@ estate_nobles_increased_peasant_freedom = {
 		clr_country_flag = liberated_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.399
-			}
 		}
 	}
 	on_invalid = {
@@ -2882,9 +2837,6 @@ estate_nobles_increased_peasant_freedom = {
 		clr_country_flag = liberated_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.399
-			}
 		}
 	}
 	benefits = {
@@ -2943,9 +2895,6 @@ estate_nobles_peasant_liberation = {
 		clr_country_flag = liberated_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.399
-			}
 		}
 	}
 	on_invalid = {
@@ -2955,9 +2904,6 @@ estate_nobles_peasant_liberation = {
 		clr_country_flag = liberated_peasants
 		if = {
 			limit = { is_revolutionary = yes }
-			country_event = {
-				id = flavor_rus.399
-			}
 		}
 	}
 	benefits = {

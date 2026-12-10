@@ -28,3 +28,10 @@ left loading underneath.
 ## Testing routine
 Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at speed 5, then send
 `Documents/Paradox Interactive/Europa Universalis IV/logs/error.log`.
+
+## Log
+- 2026-12-09: first test of remove-vanilla ran without crashing (Asterreich, several autosaves); error.log 150k lines
+  of load-time noise. Cleanup on `remove-vanilla`: max_provinces 723; 123 base-game `common/` files de-vanilla'd
+  (`tools/devanilla/`); achievements emptied; 92 core event files restored de-vanilla'd (idea groups, personalities,
+  republics/elections, colonial nations, institutions, estate disasters, civil war, revolution, HRE/incidents...);
+  on_actions rebuilt; dead mission checks and calls to missing events removed; Anemoia lucky nations.

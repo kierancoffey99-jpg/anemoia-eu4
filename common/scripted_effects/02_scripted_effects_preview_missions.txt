@@ -270,7 +270,6 @@ select_current_missions_TEU_PRU = {
 		}
 		if = {
 			limit = { always = no }
-			country_event = { id = flavor_teu.34 }
 		}
 		if = {
 			limit = { always = no }
@@ -294,7 +293,6 @@ select_current_missions_TEU_PRU = {
 		}
 		if = {
 			limit = { always = no }
-			country_event = { id = flavor_teu.34 }
 		}
 		add_country_modifier = {
 			name = teu_pru_prussian_unification_wars
@@ -582,13 +580,11 @@ select_current_missions_PER = {
 				has_country_flag = per_sunni_missions
 			}
 		}
-		country_event = { id = flavor_per.34 } 
 	}
 	if = {
 		limit = { has_country_flag = per_zoroastrian_missions }
 		if = { 
 			limit = { NOT = { religion_group = zoroastrian_group } } 
-			country_event = { id = flavor_per.35 } 
 		} 
 		else = { 
 			change_estate_land_share = { estate = estate_church share = -5 } 

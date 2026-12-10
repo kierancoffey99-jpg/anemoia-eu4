@@ -742,9 +742,6 @@ tribe_becomes_monarchy_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}
@@ -846,9 +843,6 @@ tribe_becomes_republic_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 		if = {
@@ -976,9 +970,6 @@ tribe_becomes_theocracy_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}

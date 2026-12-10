@@ -477,7 +477,6 @@ BYZ_offer_mosaicists = {
 	custom_tooltip = BYZ_if_they_deny_we_will_still_get_modifier
 	
 	hidden_effect = {
-		country_event = { id = MEE_Byzantine_Events.25 }
 	}
 }
 
@@ -990,7 +989,6 @@ feo_russian_aristocracy_army_size_effect = {
 				save_global_event_target_as = feo_russian_pu
 				set_country_flag = feo_russian_pu
 			}
-			country_event = { id = flavor_feo.8 }
 		}
 	}
 	else = {
@@ -1754,27 +1752,6 @@ austria_king_of_poland_effect_2 = {
 
     custom_tooltip = SEPERATOR_TOOLTIP
 	tooltip = {
-		country_event_with_option_insight = {
-			id = flavor_hab.31
-			option_1 = "
-				262 = {
-					add_base_production = 3
-					add_province_modifier = {
-						name = hab_expansion_of_krakow
-						duration = -1
-					}
-				}
-			"
-			option_2 = "
-				257 = {
-					add_base_manpower = 2
-					add_province_modifier = {
-						name = hab_conscription_in_warsaw
-						duration = -1
-					}
-				}
-			"
-		}
 	}
 }
 
@@ -1792,15 +1769,6 @@ hab_liberate_balkans_effect = {
 }
 
 italian_ambitions_effect_1 = {
-    country_event_with_option_insight = {
-        id = flavor_hab.32
-        option_1 = "
-            custom_tooltip = HAB_GAIN_50_OPINION_WITH_ITALY
-        "
-        option_2 = "
-            custom_tooltip = HAB_GAIN_SUBJECT_CB_ON_ITALY
-        "
-    }
 }
 
 boh_integrate_silesian_subjects = {
@@ -2111,17 +2079,6 @@ reform_civil_registration_effect = {
 }
 
 yua_examination_system_effect = {
-	country_event_with_effect_insight = {
-		id = flavor_mng.30
-		effect = "
-			700 = { add_province_triggered_modifier = mng_hanlin_academy_modifier }
-			if = {
-				limit = { has_dlc = \"Mandate of Heaven\" } 
-				add_splendor = 100 
-			}
-			else = { add_prestige_or_monarch_power = { amount = 25 } }
-		"
-	}
 }
 
 yua_mutual_trade_effect_1 = {

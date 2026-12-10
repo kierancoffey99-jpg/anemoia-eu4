@@ -65,7 +65,6 @@ prussian_confederation_disaster = {
 		stability_cost_modifier = 0.1
 	}
 	
-	on_start = flavor_teu.4
 	
 	on_monthly = {
 		events = {}

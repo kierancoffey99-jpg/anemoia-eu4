@@ -189,10 +189,6 @@ declarewar = {
 				FROM = { is_part_of_hre = yes }
 			}
 			clr_country_flag = teu_joined_the_hre
-			country_event = {
-				id = flavor_teu.33
-				days = 10
-			}
 		}
 		if = {
 			limit = {
@@ -229,7 +225,6 @@ declarewar = {
                     }
                     NOT = { is_emperor = yes }
                 }
-                country_event = { id = flavor_ita.7 }
             }
         }
 	}

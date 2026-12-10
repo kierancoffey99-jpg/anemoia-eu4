@@ -2142,9 +2142,6 @@ eyalet_government = {
 					NOT = { is_subject_of_type = eyalet }
 					NOT = { is_subject_of_type = core_eyalet }
 				}
-				country_event = {
-					id = flavor_tur.1000
-				}
 			}
 		}
 	}
@@ -2193,9 +2190,6 @@ barbary_eyalet_government = {
 				limit = {
 					NOT = { is_subject_of_type = eyalet }
 					NOT = { is_subject_of_type = core_eyalet }
-				}
-				country_event = {
-					id = flavor_tur.1000
 				}
 			}
 		}
@@ -6823,9 +6817,6 @@ become_a_republic_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}
@@ -6861,9 +6852,6 @@ install_theocratic_government_reform = {
 				always = no
 			}
 			hidden_effect = {
-				country_event = {
-					id = flavor_gbr.20
-				}
 			}
 		}
 	}
@@ -6942,9 +6930,6 @@ become_rev_republic_reform = {
 					always = no
 				}
 				hidden_effect = {
-					country_event = {
-						id = flavor_gbr.20
-					}
 				}
 			}
 		}

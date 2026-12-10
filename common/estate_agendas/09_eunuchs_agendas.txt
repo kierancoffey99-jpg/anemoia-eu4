@@ -949,7 +949,6 @@ estate_eunuchs_porcelain_tower_agenda = {
 			limit = { 
 				NOT = { has_country_flag = mng_glory_of_porcelain_tower_flag }
 			}
-			country_event = { id = flavor_mng.41 }
 		}
 		else_if = {
 			limit = { in_golden_age = yes }

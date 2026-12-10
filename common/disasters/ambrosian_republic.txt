@@ -95,7 +95,6 @@ ambrosian_republic_disaster = {
 		stability_cost_modifier = 0.25
 	}
 	
-	on_start = flavor_mlo.1
 	on_end = ambrosian_republic.1
 	
 	on_monthly = {
@@ -108,7 +107,6 @@ ambrosian_republic_disaster = {
 		}
 		random_events = {
 			1000 = 0
-			50 = flavor_mlo.2
 		}
 	}
 }

@@ -253,7 +253,6 @@ revolution = {
 		events = { #Revolution for different nations
 			revolution.10 #Generic
 			revolution.15 #France (non-monarchy)
-			flavor_rus.2000 #Russia
 			revolution.31 #Spain
 			revolution.32 #Scandinavia
 			revolution.33 #UK
