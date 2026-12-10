@@ -53,33 +53,3 @@ anm_jinn_hunger = {
 	}
 	war_name = ANM_JINN_WAR_NAME
 }
-
-# The Pharian Succession: take Pharia, the city of the crown
-anm_pharian_succession = {
-	type = take_province
-	attacker = {
-		badboy_factor = 0.5
-		prestige_factor = 2
-		peace_cost_factor = 0.5
-		allowed_provinces = {
-			province_id = 482
-		}
-		peace_options = {
-			po_demand_provinces
-		}
-		prov_desc = ALL_PROVS
-	}
-	defender = {
-		badboy_factor = 1
-		prestige_factor = 1
-		peace_cost_factor = 1
-		allowed_provinces = {
-			always = yes
-		}
-		peace_options = {
-			po_demand_provinces
-		}
-		prov_desc = ALL_PROVS
-	}
-	war_name = ANM_PHARIAN_SUCCESSION_WAR_NAME
-}

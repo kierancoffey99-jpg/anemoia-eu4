@@ -1,0 +1,15 @@
+# The Pharian Succession: a claimant who pressed its claim may attack the emperor defending Pharia
+anm_cb_pharian_succession = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		has_global_flag = anm_pharian_succession_active
+		has_country_flag = anm_pharian_claimant
+	}
+
+	prerequisites = {
+		FROM = { has_country_flag = anm_pharian_crown_defender }
+	}
+
+	war_goal = anm_pharian_succession
+}
