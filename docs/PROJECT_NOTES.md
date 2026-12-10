@@ -41,3 +41,24 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   4942 (safety), monuments emptied, mercenary home provinces dropped, institution start provinces set to Anemoia
   capitals, replace_path common/province_names, customizable_localization de-vanilla'd. Retry 723 later.
 - 2026-12-10: remove-vanilla merged into main (fast-forward); the folder is on main. The game launches with it.
+- 2026-12-10: four Anbennar-style mechanics built, one branch each off main (small commits), plus
+  `anm-four-mechanics`, which merges all four for a single in-game test. Not merged into main until Coffy tests.
+  - `anm-sun-moon`: Sun and Moon parties. Solarian states start in the Sun party (Hetaireia leads), Lunarium states
+    in the Moon party (Pyraheim leads); Asterreich chooses. Feud casus belli between the parties, omens (eclipse, red
+    moon) at most once a decade, join/leave/council decisions. Ends when one party holds the other's banner city
+    (Pharia 482 / Osaris 508) at peace, or in 1544 ("The Long Twilight").
+  - `anm-elven-rulers`: elven rulers (Nellen, Sidhean) get the immortal personality for a span of 150-300 years,
+    then fade. Vorfahrin rulers of the pure line need an elven consort (triggered modifiers +/- legitimacy, decision
+    "Seek an Elven Consort"); heirs are born blessed (stat bonus, longer life) or mad (the heir can be hidden away).
+    Konrad of Asterreich starts with a Nellen consort and a blessed heir. Unverified in game: that
+    immortal_personality really stops natural death, and the define_consort `name` parameter.
+  - `anm-pharian-succession`: disaster for the emperor in Pharia when the line is weak; Kyrenthos and Asterreich may
+    press claims (casus belli on Pharia). Ends when a claimant holds Pharia at peace (it may take the crown, moving
+    its capital if outside the empire), the emperor holds out ten years, or after twenty. anm_pharia.2 (the crown
+    safety net) now waits for it.
+  - `anm-ruins-of-pharia`: twelve buried great sites across the old empire; excavation decision (100 ducats, 50 adm,
+    two years) ends in a great find (unique permanent modifier), treasure (the site stays buried), or "Echoes Below"
+    (the other side leaks through: fill it in or go deeper). Lesser sites turn up by chance, at most one a decade.
+  - Lore rule from Coffy: magic is limited, passive or a curse, lived out in another dimension; never a controllable
+    system. Mechanics show it only as omens, blessings, madness and echoes.
+  - Branches that add casus belli or war goals keep them in their own files, so the branches merge cleanly.
