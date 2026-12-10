@@ -1,9 +1,0 @@
-# Placeholder: BRZ is a base-game country that does not exist in Anemoia.
-# It needs a government so base-game scripts that look it up don't crash the game.
-government = monarchy
-add_government_reform = feudalism_reform
-government_rank = 1
-primary_culture = anm_pharian
-religion = catholic
-technology_group = western
-capital = 482
