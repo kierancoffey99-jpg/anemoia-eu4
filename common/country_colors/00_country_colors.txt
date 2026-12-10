@@ -1,0 +1,1555 @@
+# Country unit colors.
+
+# example_tag_template = {
+    # color1= { 205 32 26  } #60% of character
+    # color2= { 255 255 255  } #30% of character
+    # color3= { 70 50 40  } #Up to 10% -> try map color here
+# }
+
+# Sweden FIXED
+
+# Aachen
+
+
+# Denmark FIXED
+
+
+# Finland FIXED
+
+
+# Gotland
+
+
+# Norway FIXED
+
+
+# Holstein FIXED
+
+
+# Albania FIXED
+
+
+# Athens FIXED
+
+
+# Bosnia FIXED
+
+
+# Bulgaria
+
+
+# Corfu FIXED
+
+
+# Croatia
+
+
+# Crete
+
+
+# Cyprus FIXED
+
+
+# Dithmarshcen
+
+# East Frisia
+
+#Friesland
+
+# Greece
+
+
+# Knights FIXED
+
+
+# Morea
+
+
+# Moldavia FIXED
+
+
+# Montenegro
+
+
+# Naxos FIXED
+
+# NITRI FIXED
+
+
+# Ragusa FIXED
+
+
+# Serbia FIXED
+
+
+# Transylvania FIXED
+
+# Livonia
+
+
+# Wallachia FIXED
+
+
+# Hungary FIXED
+
+
+# The Ottomans FIXED
+
+
+# Connacht FIXED
+
+
+# Cornwall
+
+
+# England FIXED
+
+
+# East India Company
+
+# Angevin Empire
+
+# Great Britain
+
+
+# Leinster
+
+
+# Ireland
+
+
+# Iceland
+
+
+# Lancaster
+
+
+# Munster
+#MNS = {
+#    color1= { 104 137 140  }
+#    color2= { 107 94 169  }
+#    color3= { 199 175 12  }
+#}
+
+# NASSA
+#NAS = {
+#   color1= { 45 60 110  }
+#   color2= { 170 60 50  }
+#   color3= { 230 190 50  }
+#}
+
+
+# Scotland
+
+
+# Tyrone
+
+
+# Wales
+
+
+# York
+
+
+# Northumberland
+
+
+# Brazil
+
+
+# Canada
+
+
+# Chile
+
+
+# Colombia
+
+
+# LaPlata
+
+
+# Louisiana
+
+
+# Mexico
+
+
+# Peru
+
+
+# Quebec
+
+
+# United States of America
+
+
+# Lithuania
+
+
+# Mazovia
+
+
+# Poland
+
+
+# Prussia
+
+
+# Kurland
+
+
+# Riga
+
+
+# Teutonic Order
+
+
+# Alsace
+#ALS = {
+#    color1= { 246 223 15  }
+#    color2= { 99 137 153  }
+#    color3= { 255 255 255  }
+#}
+
+
+# Armagnac
+#AMG = {
+#    color1= { 252 233 58  }
+#    color2= { 183 176 194  }
+#    color3= { 119 151 122  }
+#}
+
+
+# Auvergne
+
+
+# Avignon
+
+
+# Bourbonnais
+#BOU = {
+#    color1= { 120 148 140  }
+#    color2= { 107 94 169  }
+#    color3= { 166 189 199  }
+#}
+
+
+# Brittany
+
+
+# Burgundy
+
+
+# Champagne
+
+
+# Corsica
+
+
+# Dauphine
+
+
+# Foix
+
+
+# France FIXED
+
+# Frankfurt
+
+
+
+# Guyenne
+
+
+# Nevers
+
+
+# Normandy
+
+
+# Orleans
+#ORL = {
+#   color1= { 61 136 66  }
+#    color2= { 94 117 55  }
+#    color3= { 117 127 174  }
+#}
+
+
+# Provence
+
+
+# Toulouse
+
+
+# Anhalt
+
+
+# Ansbach
+#ANS = {
+#    color1= { 120 77 119  }
+#    color2= { 144 52 53  }
+#    color3= { 135 104 85  }
+#}
+
+
+# Baden
+#BAD = {
+#    color1= { 117 161 67  }
+#    color2= { 219 124 139  }
+#    color3= { 119 151 122  }
+#}
+
+
+# Bavaria
+#BAV = {
+#    color1= { 178 163 143  }
+#    color2= { 124 140 162  }
+#    color3= { 187 79 86  }
+#}
+
+
+# Bohemia
+#BOH = {
+#    color1= { 161 139 40  }
+#    color2= { 194 140 86  }
+#    color3= { 122 179 97  }
+#}
+
+
+# Brandenburg
+
+
+# Bremen
+#BRE = {
+#    color1= { 33 101 137  }
+#    color2= { 195 149 155  }
+#    color3= { 137 183 124  }
+#}
+
+
+# Brunswick
+#BRU = {
+#    color1= { 116 92 39  }
+#    color2= { 197 92 106  }
+#    color3= { 255 255 255  }
+#}
+
+
+# Germany
+
+
+# Austria
+
+
+# Hamburg
+
+
+# Hannover
+
+
+# Hesse
+#HES = {
+#    color1= { 114 171 184  }
+#    color2= { 39 108 140  }
+#    color3= { 195 149 155  }
+#}
+
+
+# Cleves
+#KLE = {
+#    color1= { 173 176 113  }
+#    color2= { 107 94 169  }
+#    color3= { 197 92 106  }
+#}
+
+
+# Cologne
+
+
+# Lorraine
+
+
+# Luneburg
+#LUN = {
+#    color1= { 135 109 147  }
+#    color2= { 161 126 128  }
+#    color3= { 183 176 194  }
+#}
+
+
+# Magdeburg
+
+
+# Mainz
+#MAI = {
+#    color1= { 178 145 87  }
+#    color2= { 126 203 120  }
+#    color3= { 48 164 51  }
+#}
+
+
+# Mecklenburg
+#MKL = {
+#    color1= { 69 130 203  }
+#    color2= { 255 87 127  }
+#    color3= { 112 150 105  }
+#}
+
+
+# Munster
+#MUN = {
+#    color1= { 85 112 167  }
+#    color2= { 129 177 125  }
+#    color3= { 121 162 109  }
+#}
+
+
+# Oldenburg
+
+
+# The Palatinate
+
+
+# Pommerania
+#POM = {
+#    color1= { 111 122 184  }
+#    color2= { 89 140 176  }
+#    color3= { 131 101 85  }
+#}
+
+
+# Saxony
+
+
+# Silesia
+#SIL = {
+#    color1= { 84 166 93  }
+#    color2= { 144 52 53  }
+#    color3= { 107 170 77  }
+#}
+
+
+# Salzburg
+#SLZ = {
+#   color1= { 149 119 9  }
+#    color2= { 219 124 139  }
+#    color3= { 83 149 105  }
+#}
+
+
+# Styria
+
+
+# Switzerland
+
+
+# Thuringia
+#THU = {
+#    color1= { 146 155 156  }
+#    color2= { 194 140 86  }
+#    color3= { 83 149 105  }
+#}
+
+
+# Tirol
+
+
+# Trier
+#TRI = {
+#    color1= { 208 104 44  }
+#    color2= { 154 69 116  }
+#    color3= { 134 166 117  }
+#}
+
+
+# Wurzburg
+#WBG = {
+#    color1= { 147 146 106  }
+#    color2= { 195 149 155  }
+#    color3= { 135 104 85  }
+#}
+
+
+# Wurttemberg
+#WUR = {
+#    color1= { 111 162 128  }
+#    color2= { 197 92 106  }
+#    color3= { 119 151 122  }
+#}
+
+
+# Aragon
+#ARA = {
+#    color1= { 166 68 72  }
+#    color2= { 80 79 88  }
+#    color3= { 122 179 97  }
+#}
+
+
+# Castille
+
+
+# Catalunya
+
+
+# Granada
+#GRA = {
+#    color1= { 194 205 83  }
+#    color2= { 136 157 23  }
+#    color3= { 17 16 203  }
+#}
+
+
+# Navarra
+#NAV = {
+#    color1= { 154 182 242  }
+#    color2= { 39 108 140  }
+#    color3= { 17 16 203  }
+#}
+
+
+# Portugal
+
+
+# Spain
+
+
+# Ferrara
+
+
+# Genoa
+#GEN = {
+#    color1= { 101 162 129  }
+#    color2= { 161 126 128  }
+#    color3= { 197 92 106  }
+#}
+
+
+# Italy
+
+# Mantua
+
+# Bologna
+
+# Milan
+#MLO = {
+#    color1= { 146 108 146  }
+#    color2= { 255 87 127  }
+#    color3= { 183 176 194  }
+#}
+
+
+# Modena
+#MOD = {
+#    color1= { 241 252 151  }
+#    color2= { 129 177 125  }
+#    color3= { 193 26 14  }
+#}
+
+
+#The Papal State  FIXED
+PAP = {
+    color1= { 193 26 14  }
+    color2= { 248 229 12 }
+	color3= { 255 255 255 }
+}
+
+
+# Parma
+
+
+# Pisa
+
+
+# Sardinia
+
+
+# Savoy
+
+
+# Sicily
+
+
+# Siena
+#SIE = {
+#    color1= { 75 111 205  }
+#    color2= { 124 140 162  }
+#    color3= { 117 127 174  }
+#}
+
+
+# Tuscany
+#TUS = {
+#    color1= { 74 126 117  }
+#    color2= { 194 140 86  }
+#    color3= { 107 170 77  }
+#}
+
+
+#Urbino
+
+
+# Venice FIXED
+
+
+# Brabant
+
+
+# Flanders
+
+
+# Friesland
+#FRI = {
+#    color1= { 165 89 27  }
+#    color2= { 197 92 106  }
+#    color3= { 135 104 85  }
+#}
+
+
+# Gelre FIXED
+
+
+# Hainaut
+
+
+# Holland
+
+
+# Liege
+
+
+# Luxembourg
+
+
+# Netherlands
+
+
+# Utrecht
+#UTR = {
+#    color1= { 223 198 64  }
+#    color2= { 202 112 85  }
+#    color3= { 17 16 203  }
+#}
+
+
+# Armenia
+
+
+# Astrakhan
+
+
+# Crimea
+#CRI = {
+#    color1= { 59 158 125  }
+#    color2= { 152 85 92  }
+#    color3= { 193 26 14  }
+#}
+
+
+# Georgia
+#GEO = {
+#    color1= { 36 132 247  }
+#    color2= { 126 203 120  }
+#    color3= { 48 164 51  }
+#}
+
+
+# GoldenHorde
+#GOL = {
+#    color1= { 193 179 127  }
+#    color2= { 255 87 127  }
+#    color3= { 112 150 105  }
+#}
+
+
+
+
+
+# Muscowy
+
+
+# Novgorod
+#NOV = {
+#    color1= { 97 126 37  }
+#    color2= { 236 159 89  }
+#    color3= { 199 175 12  }
+#}
+
+
+# Pskov
+
+
+# QasimKhanate
+
+
+# Russia
+
+
+# Ryazan
+#RYA = {
+#    color1= { 145 72 107  }
+#    color2= { 219 124 139  }
+#    color3= { 83 149 105  }
+#}
+
+
+
+
+
+# Yaroslavl
+
+
+# Zaporozhie
+
+
+# Nogai
+#NOG = {
+#    color1= { 144 181 106  }
+#    color2= { 195 149 155  }
+#    color3= { 187 79 86  }
+#}
+
+
+# Sibir
+
+
+
+# Sharjah
+
+
+
+# Candar
+#CND = {
+#    color1= { 114 70 103  }
+#    color2= { 202 112 85  }
+#    color3= { 197 92 106  }
+#}
+
+
+# Dulkadir
+#DUL = {
+#    color1= { 97 119 31  }
+#    color2= { 166 72 57  }
+#    color3= { 80 79 88  }
+#}
+
+
+# Karaman
+#KAR = {
+#    color1= { 153 141 117  }
+#    color2= { 255 255 255  }
+#    color3= { 99 137 153  }
+#}
+
+# Aydin
+
+# Saruhan
+
+# Trebizond
+#TRE = {
+#    color1= { 40 164 157  }
+#    color2= { 161 126 128  }
+#    color3= { 80 79 88  }
+#}
+
+
+# Algiers
+#ALG = {
+#    color1= { 220 202 96  }
+#    color2= { 152 85 92  }
+#    color3= { 99 137 153  }
+#}
+
+
+# Fez
+
+
+# Burgi
+#MAM = {
+#    color1= { 255 255 0  }
+#    color2= { 255 255 255  }
+#    color3= { 193 255 0  }
+#}
+
+
+# Morocco
+#MOR = {
+#    color1= { 224 146 113  }
+#    color2= { 129 177 125  }
+#    color3= { 48 164 51  }
+#}
+
+
+# Tripoli
+#TRP = {
+#    color1= { 129 204 96  }
+#    color2= { 94 117 55  }
+#    color3= { 112 150 105  }
+#}
+
+
+# Tunisia
+#TUN = {
+#    color1= { 146 106 57  }
+#    color2= { 236 159 89  }
+#    color3= { 121 162 109  }
+#}
+
+
+# Kazakh
+
+
+# Khiva
+
+
+# Shaybanid
+#SHY = {
+#    color1= { 89 134 166  }
+#    color2= { 144 52 53  }
+#    color3= { 131 101 85  }
+#}
+
+
+# Kokkand
+
+
+# Afghanistan
+
+
+# Persia
+#PER = {
+#    color1= { 0 255 0  }
+#    color2= { 255 255 0  }
+#    color3= { 0 255 0  }
+#}
+
+
+# QaraKoyunlu
+#QAR = {
+#    color1= { 116 153 8  }
+#    color2= { 69 157 208  }
+#    color3= { 107 170 77  }
+#}
+
+
+# Timurid
+
+
+# Aztec
+#AZT = {
+#    color1= { 48 149 21  }
+#    color2= { 195 149 155  }
+#    color3= { 131 101 85  }
+#}
+
+
+# Cherokee
+#CHE = {
+#    color1= { 105 145 40  }
+#    color2= { 197 92 106  }
+#    color3= { 199 175 12  }
+#}
+
+
+# Chimu
+#CHM = {
+#    color1= { 39 123 126  }
+#    color2= { 255 255 255  }
+#    color3= { 104 137 140  }
+#}
+
+
+# Creek
+#CRE = {
+#    color1= { 108 139 208  }
+#    color2= { 134 166 117  }
+#    color3= { 121 162 109  }
+#}
+
+
+# Huron
+#HUR = {
+#    color1= { 147 157 76  }
+#    color2= { 219 124 139  }
+#    color3= { 135 104 85  }
+#}
+
+
+# Inca
+#INC = {
+#    color1= { 125 92 110  }
+#    color2= { 195 149 155  }
+#    color3= { 119 151 122  }
+#}
+
+
+# Iroquois
+#IRO = {
+#    color1= { 87 182 80  }
+#    color2= { 69 157 208  }
+#    color3= { 135 104 85  }
+#}
+
+
+# Maya
+#MAY = {
+#    color1= { 94 136 191  }
+#    color2= { 197 92 106  }
+#    color3= { 134 166 117  }
+#}
+
+
+# Shawnee
+#SHA = {
+#    color1= { 212 105 118  }
+#    color2= { 80 79 88  }
+#    color3= { 166 189 199  }
+#}
+
+
+# Zapotec
+#ZAP = {
+#    color1= { 255 255 255  }
+#    color2= { 99 137 153  }
+#    color3= { 255 255 255  }
+#}
+
+
+# Ashanti
+#ASH = {
+#    color1= { 97 98 195  }
+#    color2= { 183 176 194  }
+#    color3= { 112 150 105  }
+#}
+
+
+# Benin
+#BEN = {
+#    color1= { 110 173 129  }
+#    color2= { 136 157 23  }
+#    color3= { 255 255 255  }
+#}
+
+
+# Ethiopia
+#ETH = {
+#    color1= { 56 120 191  }
+#    color2= { 39 108 140  }
+#    color3= { 121 162 109  }
+#}
+
+
+# Kongo
+#KON = {
+#    color1= { 255 255 255  }
+#    color2= { 107 94 169  }
+#    color3= { 193 26 14  }
+#}
+
+
+# Mali
+#MAL = {
+#    color1= { 215 135 125  }
+#    color2= { 202 112 85  }
+#    color3= { 134 166 117  }
+#}
+
+
+# Funj
+#NUB = {
+#    color1= { 48 20 111  }
+#    color2= { 166 72 57  }
+#    color3= { 135 104 85  }
+#}
+
+
+# Songhai
+#SON = {
+#    color1= { 62 175 151  }
+#    color2= { 161 126 128  }
+#    color3= { 119 151 122  }
+#}
+
+
+# Swahili
+#ZAN = {
+#    color1= { 255 255 255  }
+#    color2= { 152 85 92  }
+#    color3= { 187 79 86  }
+#}
+
+
+# Mutapa
+#ZIM = {
+#    color1= { 255 255 255  }
+#    color2= { 126 203 120  }
+#    color3= { 122 179 97  }
+#}
+
+
+# Adal
+##ADA = {
+#    color1= { 180 137 148  }
+#    color2= { 255 87 127  }
+#    color3= { 122 179 97  }
+#}
+
+
+# Hausa
+#HAU = {
+#    color1= { 48 169 96  }
+#    color2= { 129 177 125  }
+#    color3= { 137 183 124  }
+#}
+
+
+# KanemBornu
+#KBO = {
+#    color1= { 30 131 162  }
+#    color2= { 236 159 89  }
+#    color3= { 17 16 203  }
+#}
+
+
+# Loango
+#LOA = {
+#    color1= { 200 202 85  }
+#    color2= { 94 117 55  }
+#    color3= { 17 16 203  }
+#}
+
+
+# Oyo
+#OYO = {
+#    color1= { 211 184 179  }
+#    color2= { 255 255 255  }
+#    color3= { 69 157 208  }
+#}
+
+
+# Segu
+
+
+# Annam
+
+
+# Arakan
+#ARK = {
+#    color1= { 212 211 151  }
+#    color2= { 144 52 53  }
+#    color3= { 197 92 106  }
+#}
+
+
+# Atjeh
+
+
+# Ayutthaya
+
+
+# Bali
+
+
+# Banten
+
+
+# Brunei
+#BEI = {
+#    color1= { 41 89 174  }
+#    color2= { 69 157 208  }
+#    color3= { 112 150 105  }
+#}
+
+
+# Champa
+#CHA = {
+#    color1= { 53 151 151  }
+#    color2= { 154 69 116  }
+#    color3= { 121 162 109  }
+#}
+
+
+# ChagataiKhanate
+#CHG = {
+#    color1= { 87 92 104  }
+#    color2= { 195 149 155  }
+#    color3= { 104 137 140  }
+#}
+
+
+# Champassak
+
+
+# DaiViet
+#DAI = {
+#    color1= { 136 117 90  }
+#    color2= { 80 79 88  }
+#    color3= { 131 101 85  }
+#}
+
+
+# Japan
+
+
+# MongolKhanate
+
+
+# Khmer
+
+
+# LanNa
+
+
+# LuangPrabang
+
+
+# LanXang
+#LXA = {
+#    color1= { 210 46 28  }
+#    color2= { 202 112 85  }
+#    color3= { 112 150 105  }
+#}
+
+
+# Manchu
+
+
+# Makassar
+#MKS = {
+#    color1= { 117 179 128  }
+#    color2= { 152 85 92  }
+#    color3= { 199 175 12  }
+#}
+
+
+# Malacca
+#MLC = {
+#    color1= { 100 146 197  }
+#    color2= { 126 203 120  }
+#    color3= { 131 101 85  }
+#}
+
+
+
+
+
+# Mataram
+
+
+# OiratHorde
+#OIR = {
+#    color1= { 204 184 177  }
+#    color2= { 94 117 55  }
+#    color3= { 83 149 105  }
+#}
+
+
+# Pattani
+
+
+# Pegu
+
+
+# Ryukyu
+
+# Ainu
+
+
+# Shan
+#SST = {
+#    color1= { 189 123 130  }
+#    color2= { 144 52 53  }
+#    color3= { 119 151 122  }
+#}
+
+
+# Sulu
+
+
+# Taungu
+#TAU = {
+#    color1= { 165 151 80  }
+#    color2= { 124 140 162  }
+#    color3= { 122 179 97  }
+#}
+
+
+# Tibet
+#TIB = {
+#    color1= { 177 207 205  }
+#    color2= { 194 140 86  }
+#    color3= { 122 179 97  }
+#}
+
+
+# Tonkin
+
+
+# Vientiane
+
+
+# Bihar
+
+
+# Assam
+
+
+# Deccan
+#BAH = {
+#    color1= { 49 175 191  }
+#    color2= { 80 79 88  }
+#    color3= { 69 157 208  }
+#}
+
+
+# Baluchistan
+#BAL = {
+#    color1= { 175 82 16  }
+#    color2= { 99 137 153  }
+#    color3= { 154 69 116  }
+#}
+
+
+# Bengal
+#BNG = {
+#    color1= { 36 109 194  }
+#    color2= { 255 255 255  }
+#    color3= { 197 92 106  }
+#}
+
+
+# Berar
+
+
+# Bhutan
+
+
+# Bijapur
+
+
+# Bundelkhand
+#BND = {
+#    color1= { 23 114 143  }
+#    color2= { 166 72 57  }
+#    color3= { 48 164 51  }
+#}
+
+# Jangladesh
+
+
+# Delhi
+
+# Multan
+
+# Mewar
+
+
+# Golcanda
+
+
+# Gondwana 
+
+
+# Gujarat
+
+
+# Carnatic
+
+
+# Kashmir
+#KSH = {
+#    color1= { 63 150 30  }
+#    color2= { 101 102 163  }
+#    color3= { 83 149 105  }
+#}
+
+
+# Khandesh
+#KHD = {
+#    color1= { 255 255 255  }
+#    color2= { 144 52 53  }
+#    color3= { 166 189 199  }
+#}
+
+
+# Madurai
+
+
+# Maharasthra
+
+
+# Malwa
+
+
+# Mughal
+
+
+# Mysore
+
+
+# Nepal
+#NPL = {
+#    color1= { 137 183 124  }
+#    color2= { 183 176 194  }
+#    color3= { 69 157 208  }
+#}
+
+
+#Orissa
+
+
+# Oudh
+
+
+# Punjab
+
+
+# Rajputna
+#RAJ = {
+#    color1= { 119 151 122  }
+#    color2= { 202 112 85  }
+#    color3= { 80 79 88  }
+#}
+
+
+# Sind
+#SND = {
+#    color1= { 135 104 85  }
+#    color2= { 166 72 57  }
+#    color3= { 99 137 153  }
+#}
+
+
+# Vijaynagara
+#VIJ = {
+#    color1= { 166 189 199  }
+#    color2= { 255 87 127  }
+#    color3= { 183 176 194  }
+#}
+
+
+# Bar
+#BAR = {
+#    color1= { 168 40 110 }
+#    color2= { 255 255 255 }
+#    color3= { 100 30 154 }
+#}
+
+
+# Berry
+
+
+# Hansa
+
+
+
+
+
+# Malaysia
+
+
+# Hindustan
+
+
+# Livonian Order
+
+# Air
+################################################
+#### Asian Majors		########################
+################################################
+# Korea
+# Ming
+
+# Dali
+
+# Qing
+
+################################################
+#### Hordes		################################
+################################################
+
+# Oirat
+# Chagatai
+
+################################################
+#### Japan		################################
+################################################
+
+#Amago
+
+#Chiba
+
+#Date
+
+#Nanbu
+
+#Shiba
+#Hatakeyama
+#Hosokawa
+#Kikuchi
+#Kono
+#Imagawa
+#Isshiki
+#Ito
+#Ogasawara
+#Otomo
+#Ouchi
+#Satake
+#Shimazu
+
+#Shoni
+#Takeda
+#Toki
+#Tsutsui
+#Uesegi
+#Utsinomiya
+#Yamana
+
+#Wu
+
+################################################
+#### Russian States  ###########################
+################################################
+
+#Odoyev
+
+#Smolensk
+#Kazan
+# Polotsk
+
+#Nizny Novgorod
+# Ukraine
+# Tver
+
+################################################
+#### Arabian States  ###########################
+################################################
+
+# Aden
+
+# Yemen
+
+# Rassids
+
+# Najran
+
+# Oman
+
+# Fadl
+
+# Haasa
+
+
+# Najd
+#NAJ = {
+#    color1= { 175 122 10  }
+#    color2= { 183 176 194  }
+#    color3= { 17 16 203  }
+#}
+
+
+# Hedjaz
+
+
+# AkKoyunlu
+#AKK = {
+#    color1= { 4 144 178  }
+#    color2= { 107 94 169  }
+#    color3= { 195 149 155  }
+#}
+
+
+# Kitabatake
+
+# Offaly
+
+################################################
+#### Burmese  ###########################
+################################################
+
+# Mong Mao
+
+# Mong Kawng
+
+# Mong Pai
+
+# Mong Nai
+
+# Kale
+
+# Hsipaw
+
+# Prome
+
+# Navajo
+
+# Ohkay
+
+# Isleta
+
+# ACO
+
+# Chinook
+
+
+#Glogow
+
+################################################
+#### Pirates! Yarr!  ###########################
+################################################
+
+
+# New Providence
+
+# Port Royal
+
+# Tortuga
+
+# Libertatia
+
+
+
+
+################################################
+#### Africa          ###########################
+################################################
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Latgalia
+
+# Livonia
+
+# Sapmi
+
+# Estonia
+
+# Ainu
+
+
+# Lotharingia
