@@ -1,21 +1,15 @@
 # Order here is the priority for taking them, if trigger is true.
+# Anemoia's lucky nations (used with the "Historical" lucky nations game rule): the mod's main characters.
+# A formable takes over from the country that forms it.
 
+A01 = { always = yes }	# Asterreich
+H01 = { always = yes }	# Hetaireia of Pharia
+I01 = { always = yes }	# Tyeentia
+G01 = { always = yes }	# Nellindor
+A03 = { always = yes }	# Akrosmark
 
+S12 = { always = yes }	# Turan
+S08 = { NOT = { exists = S12 } }	# Karakent, until it forms Turan
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+N05 = { always = yes }	# Nordveldi
+N03 = { NOT = { exists = N05 } }	# Eystrafjell, until it forms Nordveldi
