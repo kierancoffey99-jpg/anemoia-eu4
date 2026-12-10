@@ -1,0 +1,47 @@
+# Ruins of Pharia (Anemoia). See events/anm_ruins_events.txt.
+country_decisions = {
+
+	anm_excavate_pharian_ruins = {
+		major = yes
+		potential = {
+			any_owned_province = {
+				has_province_modifier = anm_buried_ruins
+			}
+		}
+		allow = {
+			treasury = 100
+			adm_power = 50
+			NOT = {
+				any_owned_province = { has_province_modifier = anm_excavation_underway }
+			}
+			any_owned_province = {
+				has_province_modifier = anm_buried_ruins
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			add_treasury = -100
+			add_adm_power = -50
+			random_owned_province = {
+				limit = {
+					has_province_modifier = anm_buried_ruins
+					controlled_by = ROOT
+				}
+				add_province_modifier = { name = anm_excavation_underway duration = 730 }
+				set_province_flag = anm_dig_running
+				province_event = { id = anm_ruins.2 days = 730 }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { treasury = 250 }
+			}
+			modifier = {
+				factor = 0
+				is_at_war = yes
+			}
+		}
+	}
+}
