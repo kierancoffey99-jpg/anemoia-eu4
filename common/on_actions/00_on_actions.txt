@@ -31,6 +31,7 @@ on_startup = {
 		anemoia.6
 		anm_jinn.10
 		anm_pharia.1
+		anm_sunmoon.1 # Sun and Moon parties
 		muslim_school_events.20 #Pick School
 		#flavor_fra.15000 #Make the French Revolution happen if starting in 1789
 	}
@@ -42,6 +43,7 @@ on_startup = {
 # country
 on_religion_change = {
 	on_religion_change_effect = yes
+	anm_sun_moon_religion_change_effect = yes
 	on_religion_change_estate_privileges_effect = yes
 	judaism_on_religion_change_effect = yes
 	events = {

@@ -1,0 +1,150 @@
+# The Sun and Moon parties (Anemoia). See events/anm_sun_moon_events.txt.
+country_decisions = {
+
+	anm_join_sun_party = {
+		major = yes
+		potential = {
+			has_global_flag = anm_parties_founded
+			NOT = { has_global_flag = anm_parties_ended }
+			NOT = { has_country_flag = anm_sun_party }
+			NOT = { has_country_flag = anm_moon_party }
+			is_subject = no
+			NOT = { religion = lunarium }
+			OR = {
+				religion = solarian
+				religion = vorfahrin
+				any_neighbor_country = { has_country_flag = anm_sun_party }
+			}
+		}
+		allow = {
+			prestige = 10
+			NOT = {
+				any_country = {
+					has_country_flag = anm_sun_party
+					war_with = ROOT
+				}
+			}
+		}
+		effect = {
+			add_prestige = -10
+			anm_join_sun_party_effect = yes
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.1
+				NOT = { religion = solarian }
+			}
+		}
+	}
+
+	anm_join_moon_party = {
+		major = yes
+		potential = {
+			has_global_flag = anm_parties_founded
+			NOT = { has_global_flag = anm_parties_ended }
+			NOT = { has_country_flag = anm_sun_party }
+			NOT = { has_country_flag = anm_moon_party }
+			is_subject = no
+			NOT = { religion = solarian }
+			OR = {
+				religion = lunarium
+				religion = vorfahrin
+				any_neighbor_country = { has_country_flag = anm_moon_party }
+			}
+		}
+		allow = {
+			prestige = 10
+			NOT = {
+				any_country = {
+					has_country_flag = anm_moon_party
+					war_with = ROOT
+				}
+			}
+		}
+		effect = {
+			add_prestige = -10
+			anm_join_moon_party_effect = yes
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.1
+				NOT = { religion = lunarium }
+			}
+		}
+	}
+
+	anm_leave_celestial_party = {
+		potential = {
+			has_global_flag = anm_parties_founded
+			NOT = { has_global_flag = anm_parties_ended }
+			OR = {
+				has_country_flag = anm_sun_party
+				has_country_flag = anm_moon_party
+			}
+			NOT = { has_country_flag = anm_sun_leader }
+			NOT = { has_country_flag = anm_moon_leader }
+		}
+		allow = {
+			is_at_war = no
+			stability = 0
+		}
+		effect = {
+			add_stability = -1
+			add_prestige = -15
+			anm_leave_party_effect = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	anm_convene_party_council = {
+		major = yes
+		potential = {
+			has_global_flag = anm_parties_founded
+			NOT = { has_global_flag = anm_parties_ended }
+			OR = {
+				has_country_flag = anm_sun_leader
+				has_country_flag = anm_moon_leader
+			}
+		}
+		allow = {
+			dip_power = 100
+			is_at_war = no
+			OR = {
+				NOT = { has_country_flag = anm_party_council_held }
+				had_country_flag = { flag = anm_party_council_held days = 3650 }
+			}
+		}
+		effect = {
+			add_dip_power = -100
+			add_prestige = 10
+			clr_country_flag = anm_party_council_held
+			set_country_flag = anm_party_council_held
+			if = {
+				limit = { has_country_flag = anm_sun_leader }
+				every_country = {
+					limit = {
+						has_country_flag = anm_sun_party
+						NOT = { tag = ROOT }
+					}
+					add_opinion = { who = ROOT modifier = anm_party_council_honour }
+				}
+			}
+			else = {
+				every_country = {
+					limit = {
+						has_country_flag = anm_moon_party
+						NOT = { tag = ROOT }
+					}
+					add_opinion = { who = ROOT modifier = anm_party_council_honour }
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

@@ -1,0 +1,425 @@
+# The Sun and Moon parties (Anemoia), after Anbennar's Lilac Wars.
+# Every Solarian state starts in the Sun party (led by the Hetaireia of Pharia), every Lunarium state in the
+# Moon party (led by Pyraheim, head of the league that broke from Asterreich). Members of the two parties hold a
+# casus belli on each other. The age of the parties ends when one party takes the other's banner city
+# (Pharia for the Sun, Osaris for the Moon), or in 1544 in a long twilight.
+namespace = anm_sunmoon
+
+# Start-up (on_startup, every country): join the party of one's faith.
+country_event = {
+	id = anm_sunmoon.1
+	title = anm_sunmoon.1.t
+	desc = anm_sunmoon.1.d
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_flag = anm_sunmoon_setup_done }
+		NOT = { has_global_flag = anm_parties_ended }
+		NOT = { is_year = 1450 }
+	}
+
+	option = {
+		name = anm_sunmoon.1.a
+		set_country_flag = anm_sunmoon_setup_done
+		set_global_flag = anm_parties_founded
+		if = {
+			limit = { religion = solarian }
+			anm_join_sun_party_effect = yes
+			if = {
+				limit = { tag = H01 }
+				anm_make_sun_leader_effect = yes
+			}
+			if = {
+				limit = { ai = no }
+				country_event = { id = anm_sunmoon.2 days = 3 }
+			}
+		}
+		else_if = {
+			limit = { religion = lunarium }
+			anm_join_moon_party_effect = yes
+			if = {
+				limit = { tag = A02 }
+				anm_make_moon_leader_effect = yes
+			}
+			if = {
+				limit = { ai = no }
+				country_event = { id = anm_sunmoon.4 days = 3 }
+			}
+		}
+		else_if = {
+			limit = { tag = A01 }
+			country_event = { id = anm_sunmoon.3 days = 7 }
+		}
+	}
+}
+
+# Notice for a player in the Sun party
+country_event = {
+	id = anm_sunmoon.2
+	title = anm_sunmoon.2.t
+	desc = anm_sunmoon.2.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.2.a
+		tooltip = {
+			add_country_modifier = { name = anm_sun_party_member duration = -1 }
+		}
+	}
+}
+
+# Asterreich, heir of the empire and keeper of the Forebear, stands between the two parties
+country_event = {
+	id = anm_sunmoon.3
+	title = anm_sunmoon.3.t
+	desc = anm_sunmoon.3.d
+	picture = COURT_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_flag = anm_sun_party }
+		NOT = { has_country_flag = anm_moon_party }
+	}
+
+	option = {
+		name = anm_sunmoon.3.a
+		ai_chance = { factor = 40 }
+		anm_join_sun_party_effect = yes
+	}
+	option = {
+		name = anm_sunmoon.3.b
+		ai_chance = { factor = 60 }
+		add_country_modifier = { name = anm_between_sun_and_moon duration = 3650 }
+		add_legitimacy = 10
+	}
+}
+
+# Notice for a player in the Moon party
+country_event = {
+	id = anm_sunmoon.4
+	title = anm_sunmoon.4.t
+	desc = anm_sunmoon.4.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.4.a
+		tooltip = {
+			add_country_modifier = { name = anm_moon_party_member duration = -1 }
+		}
+	}
+}
+
+# Celestial omens, at most once a decade. Magic in Anemoia is felt, not wielded: the sky simply turns.
+country_event = {
+	id = anm_sunmoon.5
+	title = anm_sunmoon.5.t
+	desc = anm_sunmoon.5.d
+	hidden = yes
+
+	trigger = {
+		has_global_flag = anm_parties_founded
+		NOT = { has_global_flag = anm_parties_ended }
+		OR = {
+			has_country_flag = anm_sun_party
+			has_country_flag = anm_moon_party
+		}
+		OR = {
+			NOT = { has_global_flag = anm_celestial_omen }
+			had_global_flag = { flag = anm_celestial_omen days = 3650 }
+		}
+	}
+
+	mean_time_to_happen = { months = 120 }
+
+	option = {
+		name = anm_sunmoon.5.a
+		clr_global_flag = anm_celestial_omen
+		set_global_flag = anm_celestial_omen
+		random_list = {
+			50 = {
+				every_country = {
+					limit = {
+						OR = {
+							has_country_flag = anm_sun_party
+							has_country_flag = anm_moon_party
+						}
+					}
+					country_event = { id = anm_sunmoon.6 }
+				}
+			}
+			50 = {
+				every_country = {
+					limit = {
+						OR = {
+							has_country_flag = anm_sun_party
+							has_country_flag = anm_moon_party
+						}
+					}
+					country_event = { id = anm_sunmoon.7 }
+				}
+			}
+		}
+	}
+}
+
+# The Sun eclipsed: the Moon party takes heart
+country_event = {
+	id = anm_sunmoon.6
+	title = anm_sunmoon.6.t
+	desc = anm_sunmoon.6.d
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.6.a
+		if = {
+			limit = { has_country_flag = anm_moon_party }
+			add_country_modifier = { name = anm_omen_moon_rising duration = 730 }
+		}
+		else = {
+			add_country_modifier = { name = anm_omen_sun_darkened duration = 730 }
+		}
+	}
+}
+
+# The Moon rises red: the Sun party takes heart
+country_event = {
+	id = anm_sunmoon.7
+	title = anm_sunmoon.7.t
+	desc = anm_sunmoon.7.d
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.7.a
+		if = {
+			limit = { has_country_flag = anm_sun_party }
+			add_country_modifier = { name = anm_omen_sun_rising duration = 730 }
+		}
+		else = {
+			add_country_modifier = { name = anm_omen_moon_bleeding duration = 730 }
+		}
+	}
+}
+
+# A party without a leader chooses one. Whoever holds the party's banner city is chosen first.
+country_event = {
+	id = anm_sunmoon.8
+	title = anm_sunmoon.8.t
+	desc = anm_sunmoon.8.d
+	hidden = yes
+
+	trigger = {
+		has_global_flag = anm_parties_founded
+		NOT = { has_global_flag = anm_parties_ended }
+		is_subject = no
+		OR = {
+			AND = {
+				has_country_flag = anm_sun_party
+				NOT = { any_country = { has_country_flag = anm_sun_leader } }
+			}
+			AND = {
+				has_country_flag = anm_moon_party
+				NOT = { any_country = { has_country_flag = anm_moon_leader } }
+			}
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 12
+		modifier = {
+			factor = 0.1
+			OR = {
+				owns = 482
+				owns = 508
+			}
+		}
+		modifier = {
+			factor = 0.5
+			num_of_cities = 10
+		}
+	}
+
+	option = {
+		name = anm_sunmoon.8.a
+		if = {
+			limit = { has_country_flag = anm_sun_party }
+			anm_make_sun_leader_effect = yes
+		}
+		else = {
+			anm_make_moon_leader_effect = yes
+		}
+	}
+}
+
+# Victory of the Sun: a Sun party member holds Osaris, the Moon's banner city
+country_event = {
+	id = anm_sunmoon.10
+	title = anm_sunmoon.10.t
+	desc = anm_sunmoon.10.d
+	picture = BATTLE_eventPicture
+
+	trigger = {
+		has_global_flag = anm_parties_founded
+		NOT = { has_global_flag = anm_parties_ended }
+		has_country_flag = anm_sun_party
+		owns = 508
+		is_at_war = no
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = anm_parties_ended
+			set_global_flag = anm_sun_victory
+		}
+	}
+
+	option = {
+		name = anm_sunmoon.10.a
+		add_prestige = 25
+		hidden_effect = {
+			every_country = {
+				limit = { has_country_flag = anm_moon_party }
+				country_event = { id = anm_sunmoon.13 }
+			}
+			every_country = {
+				limit = { has_country_flag = anm_sun_party }
+				country_event = { id = anm_sunmoon.12 }
+			}
+		}
+	}
+}
+
+# Victory of the Moon: a Moon party member holds Pharia, the Sun's banner city
+country_event = {
+	id = anm_sunmoon.11
+	title = anm_sunmoon.11.t
+	desc = anm_sunmoon.11.d
+	picture = BATTLE_eventPicture
+
+	trigger = {
+		has_global_flag = anm_parties_founded
+		NOT = { has_global_flag = anm_parties_ended }
+		has_country_flag = anm_moon_party
+		owns = 482
+		is_at_war = no
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = anm_parties_ended
+			set_global_flag = anm_moon_victory
+		}
+	}
+
+	option = {
+		name = anm_sunmoon.11.a
+		add_prestige = 25
+		hidden_effect = {
+			every_country = {
+				limit = { has_country_flag = anm_sun_party }
+				country_event = { id = anm_sunmoon.13 }
+			}
+			every_country = {
+				limit = { has_country_flag = anm_moon_party }
+				country_event = { id = anm_sunmoon.12 }
+			}
+		}
+	}
+}
+
+# For every member of the winning party
+country_event = {
+	id = anm_sunmoon.12
+	title = anm_sunmoon.12.t
+	desc = anm_sunmoon.12.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.12.a
+		add_country_modifier = { name = anm_celestial_victors duration = 9125 }
+		anm_leave_party_effect = yes
+	}
+}
+
+# For every member of the losing party
+country_event = {
+	id = anm_sunmoon.13
+	title = anm_sunmoon.13.t
+	desc = anm_sunmoon.13.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.13.a
+		add_country_modifier = { name = anm_celestial_vanquished duration = 3650 }
+		anm_leave_party_effect = yes
+	}
+}
+
+# The long twilight: in 1544 the age of the parties fades without a victor
+country_event = {
+	id = anm_sunmoon.14
+	title = anm_sunmoon.14.t
+	desc = anm_sunmoon.14.d
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		has_global_flag = anm_parties_founded
+		NOT = { has_global_flag = anm_parties_ended }
+		is_year = 1544
+		OR = {
+			has_country_flag = anm_sun_party
+			has_country_flag = anm_moon_party
+		}
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = anm_parties_ended
+		}
+	}
+
+	option = {
+		name = anm_sunmoon.14.a
+		hidden_effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = ROOT }
+					OR = {
+						has_country_flag = anm_sun_party
+						has_country_flag = anm_moon_party
+					}
+				}
+				country_event = { id = anm_sunmoon.15 }
+			}
+		}
+		add_country_modifier = { name = anm_long_twilight duration = 3650 }
+		anm_leave_party_effect = yes
+	}
+}
+
+# The long twilight, for the other members
+country_event = {
+	id = anm_sunmoon.15
+	title = anm_sunmoon.14.t
+	desc = anm_sunmoon.14.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_sunmoon.14.a
+		add_country_modifier = { name = anm_long_twilight duration = 3650 }
+		anm_leave_party_effect = yes
+	}
+}
