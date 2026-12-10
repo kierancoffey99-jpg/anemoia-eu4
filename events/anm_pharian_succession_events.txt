@@ -1,0 +1,349 @@
+# The Pharian Succession (Anemoia). Disaster: common/disasters/anm_pharian_succession.txt.
+namespace = anm_succession
+
+# The crisis begins (on_start of the disaster, for the emperor in Pharia)
+country_event = {
+	id = anm_succession.1
+	title = anm_succession.1.t
+	desc = anm_succession.1.d
+	picture = HRE_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = anm_pharian_succession_active
+			set_country_flag = anm_pharian_crown_defender
+			save_global_event_target_as = anm_pharian_emperor
+			every_country = {
+				limit = {
+					OR = {
+						tag = H02
+						tag = A01
+					}
+					NOT = { tag = ROOT }
+					is_subject = no
+				}
+				country_event = { id = anm_succession.2 days = 1 }
+			}
+			every_country = {
+				limit = {
+					ai = no
+					NOT = { tag = ROOT }
+					NOT = { tag = H02 }
+					NOT = { tag = A01 }
+				}
+				country_event = { id = anm_succession.3 days = 1 }
+			}
+		}
+	}
+
+	option = {
+		name = anm_succession.1.a
+		add_country_modifier = { name = anm_pharian_loyalists duration = 7300 }
+	}
+}
+
+# A claimant decides whether to press its claim
+country_event = {
+	id = anm_succession.2
+	title = anm_succession.2.t
+	desc = anm_succession.2.d
+	picture = HRE_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		has_global_flag = anm_pharian_succession_active
+	}
+
+	option = {
+		name = anm_succession.2.a
+		ai_chance = { factor = 85 }
+		set_country_flag = anm_pharian_claimant
+		add_country_modifier = { name = anm_pharian_claimant duration = -1 }
+		482 = { add_claim = ROOT }
+		custom_tooltip = anm_succession.2.a.tt
+	}
+	option = {
+		name = anm_succession.2.b
+		ai_chance = { factor = 15 }
+		add_prestige = -10
+	}
+}
+
+# Notice for other players
+country_event = {
+	id = anm_succession.3
+	title = anm_succession.1.t
+	desc = anm_succession.3.d
+	picture = HRE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_succession.3.a
+	}
+}
+
+# A claimant holds Pharia at peace: the succession is decided in its favour
+country_event = {
+	id = anm_succession.5
+	title = anm_succession.5.t
+	desc = anm_succession.5.d
+	picture = HRE_eventPicture
+
+	trigger = {
+		has_global_flag = anm_pharian_succession_active
+		has_country_flag = anm_pharian_claimant
+		owns = 482
+		is_at_war = no
+		is_subject = no
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	immediate = {
+		hidden_effect = {
+			every_country = {
+				limit = {
+					has_country_flag = anm_pharian_crown_defender
+					NOT = { tag = ROOT }
+				}
+				country_event = { id = anm_succession.7 }
+			}
+			every_country = {
+				limit = {
+					has_country_flag = anm_pharian_claimant
+					NOT = { tag = ROOT }
+				}
+				country_event = { id = anm_succession.8 }
+			}
+			anm_pharian_succession_resolve_effect = yes
+			set_global_flag = anm_pharian_crown_passed
+		}
+	}
+
+	# Already a prince of the empire: take the crown
+	option = {
+		name = anm_succession.5.a
+		trigger = { is_part_of_hre = yes }
+		ai_chance = { factor = 100 }
+		set_emperor = yes
+		add_prestige = 50
+		add_country_modifier = { name = anm_restorer_of_pharia duration = 9125 }
+	}
+	# Outside the empire: move the court to Pharia and take the crown
+	option = {
+		name = anm_succession.5.b
+		trigger = { is_part_of_hre = no }
+		ai_chance = { factor = 70 }
+		set_capital = 482
+		set_emperor = yes
+		add_prestige = 50
+		add_country_modifier = { name = anm_restorer_of_pharia duration = 9125 }
+	}
+	# Keep the city, leave the crown to the electors
+	option = {
+		name = anm_succession.5.c
+		ai_chance = { factor = 30 }
+		add_prestige = 25
+		add_legitimacy = 10
+		add_country_modifier = { name = anm_restorer_of_pharia duration = 9125 }
+	}
+}
+
+# The emperor holds out: ten years with Pharia, the crown and a secure line
+country_event = {
+	id = anm_succession.6
+	title = anm_succession.6.t
+	desc = anm_succession.6.d
+	picture = HRE_eventPicture
+
+	trigger = {
+		has_global_flag = anm_pharian_succession_active
+		had_global_flag = { flag = anm_pharian_succession_active days = 3650 }
+		has_country_flag = anm_pharian_crown_defender
+		is_emperor = yes
+		owns = 482
+		is_at_war = no
+		has_heir = yes
+		has_regency = no
+		legitimacy = 50
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	immediate = {
+		hidden_effect = {
+			every_country = {
+				limit = {
+					has_country_flag = anm_pharian_claimant
+				}
+				country_event = { id = anm_succession.8 }
+			}
+			anm_pharian_succession_resolve_effect = yes
+		}
+	}
+
+	option = {
+		name = anm_succession.6.a
+		add_country_modifier = { name = anm_succession_secured duration = 9125 }
+		add_prestige = 25
+	}
+}
+
+# For the former emperor: Pharia is lost
+country_event = {
+	id = anm_succession.7
+	title = anm_succession.7.t
+	desc = anm_succession.7.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_succession.7.a
+		add_prestige = -25
+	}
+}
+
+# For a claimant who did not win
+country_event = {
+	id = anm_succession.8
+	title = anm_succession.8.t
+	desc = anm_succession.8.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_succession.8.a
+		add_country_modifier = { name = anm_claim_withered duration = 3650 }
+	}
+}
+
+# on_end of the disaster
+country_event = {
+	id = anm_succession.9
+	title = anm_succession.9.t
+	desc = anm_succession.9.d
+	picture = HRE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_succession.9.a
+	}
+}
+
+# Riots for a pretender in Pharia
+country_event = {
+	id = anm_succession.10
+	title = anm_succession.10.t
+	desc = anm_succession.10.d
+	picture = ANGRY_MOB_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		owns = 482
+	}
+
+	option = {
+		name = anm_succession.10.a
+		ai_chance = { factor = 50 }
+		482 = {
+			spawn_rebels = {
+				type = pretender_rebels
+				size = 1
+			}
+		}
+	}
+	option = {
+		name = anm_succession.10.b
+		ai_chance = { factor = 50 }
+		add_years_of_income = -0.5
+		add_country_modifier = { name = anm_pharian_factions duration = 1825 }
+	}
+}
+
+# The electors waver
+country_event = {
+	id = anm_succession.11
+	title = anm_succession.11.t
+	desc = anm_succession.11.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+
+	trigger = {
+		is_emperor = yes
+	}
+
+	option = {
+		name = anm_succession.11.a
+		ai_chance = { factor = 60 }
+		trigger = { dip_power = 50 }
+		add_dip_power = -50
+	}
+	option = {
+		name = anm_succession.11.b
+		ai_chance = { factor = 40 }
+		every_elector = {
+			limit = { NOT = { tag = ROOT } }
+			add_opinion = { who = ROOT modifier = anm_wavering_elector }
+		}
+	}
+}
+
+# Twenty years without a decision: the crisis burns out
+country_event = {
+	id = anm_succession.12
+	title = anm_succession.12.t
+	desc = anm_succession.12.d
+	picture = HRE_eventPicture
+
+	trigger = {
+		has_global_flag = anm_pharian_succession_active
+		had_global_flag = { flag = anm_pharian_succession_active days = 7300 }
+		OR = {
+			has_country_flag = anm_pharian_crown_defender
+			has_country_flag = anm_pharian_claimant
+		}
+		is_at_war = no
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	immediate = {
+		hidden_effect = {
+			anm_pharian_succession_resolve_effect = yes
+		}
+	}
+
+	option = {
+		name = anm_succession.12.a
+	}
+}
+
+# Safety net: nobody is left on either side (all annexed or gone), so the crisis ends
+country_event = {
+	id = anm_succession.13
+	title = anm_succession.12.t
+	desc = anm_succession.12.d
+	hidden = yes
+
+	trigger = {
+		has_global_flag = anm_pharian_succession_active
+		had_global_flag = { flag = anm_pharian_succession_active days = 30 }
+		is_emperor = yes
+		NOT = {
+			any_country = {
+				OR = {
+					has_country_flag = anm_pharian_crown_defender
+					has_country_flag = anm_pharian_claimant
+				}
+			}
+		}
+	}
+
+	mean_time_to_happen = { months = 1 }
+
+	option = {
+		name = anm_succession.12.a
+		anm_pharian_succession_resolve_effect = yes
+	}
+}
