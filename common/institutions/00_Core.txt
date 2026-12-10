@@ -284,7 +284,7 @@ renaissance = {
 
 
 	historical_start_date = 1450.1.1
-	historical_start_province = 116 # Florence
+	historical_start_province = 482 # Pharia (vanilla: Florence)
 
 	history = {
 		OR = {
@@ -548,7 +548,7 @@ new_world_i = {
 
 
 	historical_start_date = 1500.1.1
-	historical_start_province = 224 #Sevilla
+	historical_start_province = 157 # Tyeentia's capital (vanilla: Sevilla)
 
 	history = {
 		OR = {
@@ -841,7 +841,7 @@ printing_press = {
 	trade_company_efficiency = 0.8
 
 	historical_start_date = 1550.1.1
-	historical_start_province = 1876 #Frankfurt
+	historical_start_province = 430 # Asterreich's capital (vanilla: Frankfurt)
 
 	history = {
 		OR = {
@@ -1193,7 +1193,7 @@ global_trade = {
 	trade_company_efficiency = 1.0
 
 	historical_start_date = 1600.1.1
-	historical_start_province = 97 #Holland
+	historical_start_province = 482 # Pharia (vanilla: Holland)
 
 	history = {
 		OR = {
@@ -1496,7 +1496,7 @@ manufactories = {
 	trade_company_efficiency = 1.25
 
 	historical_start_date = 1650.1.1
-	historical_start_province = 183 #Paris
+	historical_start_province = 430 # Asterreich's capital (vanilla: Paris)
 
 	history = {
 		OR = {
@@ -2003,7 +2003,7 @@ enlightenment = {
 	trade_company_efficiency = 1.5
 
 	historical_start_date = 1700.1.1
-	historical_start_province = 236 #London
+	historical_start_province = 157 # Tyeentia's capital (vanilla: London)
 
 	history = {
 		OR = {
@@ -2387,7 +2387,7 @@ industrialization = {
 	}
 
 	historical_start_date = 1750.1.1
-	historical_start_province = 244 #Lancashire
+	historical_start_province = 430 # Asterreich's capital (vanilla: Lancashire)
 
 	history = {
 		OR = {
