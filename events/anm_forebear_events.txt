@@ -1,0 +1,241 @@
+# Elves and the Vorfahrin pure line (Anemoia), after Anbennar's long-lived races.
+# Magic in Anemoia is never wielded: the Forebear's blood is a gift and a curse that simply happens to people.
+namespace = anm_line
+
+# Start-up (on_startup): the house of Hohenstern is of the pure line. Konrad was born of an elven mother, his
+# consort is a Nellen lady and his heir Leopold is blessed.
+country_event = {
+	id = anm_line.1
+	title = anm_line.1.t
+	desc = anm_line.1.d
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_country_flag = anm_line_setup_done }
+		NOT = { is_year = 1450 }
+		religion = vorfahrin
+		government = monarchy
+	}
+
+	option = {
+		name = anm_line.1.a
+		set_country_flag = anm_line_setup_done
+		if = {
+			limit = { anm_ruler_is_elf = yes }
+			anm_forebear_new_monarch_effect = yes
+		}
+		else = {
+			add_ruler_modifier = { name = anm_forebear_blessed_ruler duration = -1 }
+			if = {
+				limit = {
+					is_lesser_in_union = no
+					NOT = { anm_consort_is_elf = yes }
+				}
+				if = {
+					limit = { has_consort = yes }
+					remove_consort = yes
+				}
+				if = {
+					limit = { is_female = yes }
+					define_consort = {
+						name = "Fionnlagh"
+						culture = nellen
+						religion = vorfahrin
+						country_of_origin = G01
+					}
+				}
+				else = {
+					define_consort = {
+						name = "Eithne"
+						female = yes
+						culture = nellen
+						religion = vorfahrin
+						country_of_origin = G01
+					}
+				}
+			}
+			if = {
+				limit = { has_heir = yes }
+				set_country_flag = anm_heir_blessed
+			}
+		}
+	}
+}
+
+# A blessed heir: born of elven blood
+country_event = {
+	id = anm_line.2
+	title = anm_line.2.t
+	desc = anm_line.2.d
+	picture = NEW_HEIR_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = anm_heir_blessed
+			clr_country_flag = anm_heir_mad
+		}
+	}
+
+	option = {
+		name = anm_line.2.a
+		random_list = {
+			34 = { change_heir_adm = 1 }
+			33 = { change_heir_dip = 1 }
+			33 = { change_heir_mil = 1 }
+		}
+		add_legitimacy = 5
+	}
+}
+
+# A mad heir: the pure line was broken
+country_event = {
+	id = anm_line.3
+	title = anm_line.3.t
+	desc = anm_line.3.d
+	picture = DEATH_OF_HEIR_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = anm_heir_mad
+			clr_country_flag = anm_heir_blessed
+		}
+	}
+
+	# Keep the child as heir
+	option = {
+		name = anm_line.3.a
+		ai_chance = {
+			factor = 30
+		}
+		add_legitimacy = -10
+		add_country_modifier = { name = anm_hidden_kin_kept duration = 3650 }
+	}
+
+	# Take the child behind the temple walls (the Rite of the Hidden Kin makes this easy)
+	option = {
+		name = anm_line.3.b
+		ai_chance = {
+			factor = 70
+		}
+		if = {
+			limit = { NOT = { current_icon = anm_rite_of_the_hidden_kin } }
+			add_prestige = -10
+			add_legitimacy = -5
+		}
+		kill_heir = { allow_new_heir = no }
+		clr_country_flag = anm_heir_mad
+	}
+}
+
+# A mad ruler's visions. The mad of the pure line see something of the other side, and what they see is not safe.
+country_event = {
+	id = anm_line.10
+	title = anm_line.10.t
+	desc = anm_line.10.d
+	picture = BAD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		has_ruler_modifier = anm_mad_blood_ruler
+	}
+
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = anm_line.10.a
+		ai_chance = { factor = 50 }
+		random_list = {
+			50 = {
+				add_country_modifier = { name = anm_mad_visions_heeded duration = 1825 }
+			}
+			30 = {
+				add_stability = -1
+			}
+			20 = {
+				add_adm_power = 100
+			}
+		}
+	}
+	option = {
+		name = anm_line.10.b
+		ai_chance = { factor = 50 }
+		add_legitimacy = -5
+		add_prestige = -5
+	}
+}
+
+# The Forebear stirs in a blessed ruler's blood
+country_event = {
+	id = anm_line.11
+	title = anm_line.11.t
+	desc = anm_line.11.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		has_ruler_modifier = anm_forebear_blessed_ruler
+		NOT = { has_country_modifier = anm_forebear_stirs }
+	}
+
+	mean_time_to_happen = {
+		months = 180
+		modifier = {
+			factor = 0.5
+			is_at_war = yes
+		}
+	}
+
+	option = {
+		name = anm_line.11.a
+		add_country_modifier = { name = anm_forebear_stirs duration = 3650 }
+	}
+}
+
+# An elf's span of years has run out: the fading begins
+country_event = {
+	id = anm_line.20
+	title = anm_line.20.t
+	desc = anm_line.20.d
+	picture = DEATH_OF_HEIR_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = anm_elven_span_running
+		}
+	}
+
+	option = {
+		name = anm_line.20.a
+		remove_ruler_personality = immortal_personality
+		add_ruler_modifier = { name = anm_elven_fading duration = -1 }
+	}
+}
+
+# A hundred winters on the throne of an elven realm
+country_event = {
+	id = anm_line.21
+	title = anm_line.21.t
+	desc = anm_line.21.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		has_ruler_modifier = anm_elven_ruler
+		ruler_age = 100
+		NOT = { has_ruler_flag = anm_hundred_winters }
+	}
+
+	mean_time_to_happen = {
+		months = 12
+	}
+
+	option = {
+		name = anm_line.21.a
+		set_ruler_flag = anm_hundred_winters
+		add_country_modifier = { name = anm_hundred_winters duration = 3650 }
+		add_prestige = 15
+	}
+}
