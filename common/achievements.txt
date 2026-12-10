@@ -1,0 +1,2 @@
+# Emptied: overrides the base game's achievements.txt, as Anbennar does.
+# Achievements cannot be earned in a total conversion, and the vanilla file names ~970 vanilla tags and ~1,000 vanilla areas/provinces.
