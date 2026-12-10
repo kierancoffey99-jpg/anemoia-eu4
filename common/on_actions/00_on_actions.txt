@@ -25,6 +25,7 @@ on_startup = {
 	events = {
 		# Anemoia start-up events (hidden, fire_only_once)
 		anemoia.1
+		anm_ruins.1 # Ruins of Pharia
 		anemoia.2
 		anemoia.3
 		anemoia.5

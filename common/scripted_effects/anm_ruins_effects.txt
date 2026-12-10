@@ -1,0 +1,64 @@
+# Ruins of Pharia (Anemoia). Province scope.
+
+# Mark a province as one of the great ruin sites. $site$ is the site's modifier and flag, e.g. anm_ruin_throne.
+anm_place_ruin_site_effect = {
+	set_province_flag = $site$
+	add_permanent_province_modifier = { name = anm_buried_ruins duration = -1 }
+}
+
+# The excavation has found the site: replace the buried ruins with the site's own modifier
+anm_ruins_grant_site_effect = {
+	remove_province_modifier = anm_buried_ruins
+	set_province_flag = anm_ruin_dug
+	if = {
+		limit = { has_province_flag = anm_ruin_throne }
+		add_permanent_province_modifier = { name = anm_ruin_throne duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_archive }
+		add_permanent_province_modifier = { name = anm_ruin_archive duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_mint }
+		add_permanent_province_modifier = { name = anm_ruin_mint duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_pharos }
+		add_permanent_province_modifier = { name = anm_ruin_pharos duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_necropolis }
+		add_permanent_province_modifier = { name = anm_ruin_necropolis duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_castra }
+		add_permanent_province_modifier = { name = anm_ruin_castra duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_milestones }
+		add_permanent_province_modifier = { name = anm_ruin_milestones duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_observatory }
+		add_permanent_province_modifier = { name = anm_ruin_observatory duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_aqueduct }
+		add_permanent_province_modifier = { name = anm_ruin_aqueduct duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_amphitheatre }
+		add_permanent_province_modifier = { name = anm_ruin_amphitheatre duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_temple }
+		add_permanent_province_modifier = { name = anm_ruin_temple duration = -1 }
+	}
+	else_if = {
+		limit = { has_province_flag = anm_ruin_arsenal }
+		add_permanent_province_modifier = { name = anm_ruin_arsenal duration = -1 }
+	}
+	else = {
+		add_permanent_province_modifier = { name = anm_ruin_minor duration = -1 }
+	}
+}

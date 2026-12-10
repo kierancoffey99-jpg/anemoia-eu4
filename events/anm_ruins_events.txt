@@ -1,0 +1,166 @@
+# Ruins of Pharia (Anemoia), after Anbennar's precursor relics.
+# Twelve great sites of the old empire lie buried across its former lands, and lesser ones turn up by chance.
+# A realm that owns one can pay for an excavation (decisions/anm_ruins_decisions.txt). After two years the dig
+# ends in a great find, a cache of treasure (the site stays buried and can be dug again), or something that
+# should have stayed buried: the other side of the world leaks through, as it does in Anemoia, unbidden.
+namespace = anm_ruins
+
+# Start-up (on_startup, once per game): bury the twelve great sites
+country_event = {
+	id = anm_ruins.1
+	title = anm_ruins.1.t
+	desc = anm_ruins.1.d
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		NOT = { has_global_flag = anm_ruins_placed }
+		NOT = { is_year = 1450 }
+	}
+
+	option = {
+		name = anm_ruins.1.a
+		set_global_flag = anm_ruins_placed
+		251 = { anm_place_ruin_site_effect = { site = anm_ruin_throne } }			# Thronontos
+		212 = { anm_place_ruin_site_effect = { site = anm_ruin_archive } }			# Kalydara
+		299 = { anm_place_ruin_site_effect = { site = anm_ruin_mint } }				# Phaisteia
+		555 = { anm_place_ruin_site_effect = { site = anm_ruin_pharos } }			# Pharopolis
+		390 = { anm_place_ruin_site_effect = { site = anm_ruin_necropolis } }		# Hyrike
+		334 = { anm_place_ruin_site_effect = { site = anm_ruin_castra } }			# Kaiserstadt
+		259 = { anm_place_ruin_site_effect = { site = anm_ruin_milestones } }		# Pharenhof
+		228 = { anm_place_ruin_site_effect = { site = anm_ruin_observatory } }		# Mondburg
+		145 = { anm_place_ruin_site_effect = { site = anm_ruin_aqueduct } }			# Aemina
+		244 = { anm_place_ruin_site_effect = { site = anm_ruin_amphitheatre } }		# Caramont
+		50 = { anm_place_ruin_site_effect = { site = anm_ruin_temple } }			# Kromassos
+		516 = { anm_place_ruin_site_effect = { site = anm_ruin_arsenal } }			# Pyrgymna
+	}
+}
+
+# The two years are up (province scope, fired by the excavation decision)
+province_event = {
+	id = anm_ruins.2
+	title = anm_ruins.2.t
+	desc = anm_ruins.2.d
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_province_modifier = anm_buried_ruins
+	}
+
+	option = {
+		name = anm_ruins.2.a
+		clr_province_flag = anm_dig_running
+		random_list = {
+			55 = { province_event = { id = anm_ruins.3 } }
+			25 = { province_event = { id = anm_ruins.4 } }
+			20 = { province_event = { id = anm_ruins.5 } }
+		}
+	}
+}
+
+# A great find
+province_event = {
+	id = anm_ruins.3
+	title = anm_ruins.3.t
+	desc = anm_ruins.3.d
+	picture = GREAT_BUILDING_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_ruins.3.a
+		anm_ruins_grant_site_effect = yes
+		owner = { add_prestige = 10 }
+	}
+}
+
+# Treasure, but the heart of the site is still buried
+province_event = {
+	id = anm_ruins.4
+	title = anm_ruins.4.t
+	desc = anm_ruins.4.d
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_ruins.4.a
+		owner = {
+			add_years_of_income = 0.25
+			add_prestige = 5
+		}
+	}
+}
+
+# Something that should have stayed buried
+province_event = {
+	id = anm_ruins.5
+	title = anm_ruins.5.t
+	desc = anm_ruins.5.d
+	picture = COMET_SIGHTED_eventPicture
+	is_triggered_only = yes
+
+	# Fill it in again. The site stays buried and can be dug another day.
+	option = {
+		name = anm_ruins.5.a
+		ai_chance = { factor = 50 }
+		owner = { add_prestige = -5 }
+	}
+	# Go deeper
+	option = {
+		name = anm_ruins.5.b
+		ai_chance = { factor = 50 }
+		anm_ruins_grant_site_effect = yes
+		add_province_modifier = { name = anm_ruin_echoes duration = 9125 }
+	}
+}
+
+# Farmers turn up old stones: a lesser site is found, at most one a decade across the world
+country_event = {
+	id = anm_ruins.6
+	title = anm_ruins.6.t
+	desc = anm_ruins.6.d
+	picture = TRADEGOODS_eventPicture
+	goto = anm_ruin_found_here
+
+	trigger = {
+		has_global_flag = anm_ruins_placed
+		OR = {
+			NOT = { has_global_flag = anm_ruin_found }
+			had_global_flag = { flag = anm_ruin_found days = 3650 }
+		}
+		any_owned_province = {
+			is_city = yes
+			anm_in_old_pharian_lands = yes
+			NOT = { has_province_modifier = anm_buried_ruins }
+			NOT = { has_province_flag = anm_ruin_dug }
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = anm_ruin_found
+			set_global_flag = anm_ruin_found
+			random_owned_province = {
+				limit = {
+					is_city = yes
+					anm_in_old_pharian_lands = yes
+					NOT = { has_province_modifier = anm_buried_ruins }
+					NOT = { has_province_flag = anm_ruin_dug }
+				}
+				save_event_target_as = anm_ruin_found_here
+			}
+		}
+	}
+
+	option = {
+		name = anm_ruins.6.a
+		event_target:anm_ruin_found_here = {
+			add_permanent_province_modifier = { name = anm_buried_ruins duration = -1 }
+		}
+	}
+}

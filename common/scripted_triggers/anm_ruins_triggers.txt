@@ -1,0 +1,17 @@
+# Ruins of Pharia (Anemoia). Province scope: the lands of the old Pharian empire.
+anm_in_old_pharian_lands = {
+	OR = {
+		region = north_shore_region
+		region = heartland_region
+		region = west_lowlands_region
+		region = west_vale_region
+		region = west_peninsula_region
+		region = south_spine_region
+		region = south_shore_region
+		region = south_coast_region
+		region = southeast_coast_region
+		region = east_lowlands_region
+		region = east_shore_region
+		region = east_highlands_region
+	}
+}
