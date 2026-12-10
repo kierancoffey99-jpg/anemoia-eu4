@@ -2108,14 +2108,6 @@ on_battle_won_country_effect = {
 		ROOT = { set_country_flag = albanian_victory }
 	}
 	count_won_battles_and_reward_at_end = {
-		counting_flag = teu_crusader_battle_counter
-		max_value = 20
-		effect = "
-			country_event = {
-			}
-		"
-	}
-	count_won_battles_and_reward_at_end = {
 		counting_flag = has_rus_kill_counter
 		max_value = 40
 		effect = "set_country_flag = rus_finished_kill_mission"
@@ -4719,9 +4711,6 @@ on_startup_dlc_cleanup_effect = {
 				always = no
 			}
 		}
-		enable_branching_mission_review = {
-			key = BOH_RELIGION
-		}
 	}
     if = {
         limit = {
@@ -4741,9 +4730,6 @@ on_startup_dlc_cleanup_effect = {
 			NOT = {
 				always = no
 			}
-        }
-        enable_branching_mission_review_without_ai = {
-            key = HSN2
         }
     }
 }
