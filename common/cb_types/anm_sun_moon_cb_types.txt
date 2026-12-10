@@ -1,0 +1,28 @@
+# The Sun and Moon parties: any member may attack a member of the other party while the age of parties lasts
+anm_cb_celestial_feud = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		has_global_flag = anm_parties_founded
+		NOT = { has_global_flag = anm_parties_ended }
+		OR = {
+			has_country_flag = anm_sun_party
+			has_country_flag = anm_moon_party
+		}
+	}
+
+	prerequisites = {
+		OR = {
+			AND = {
+				ROOT = { has_country_flag = anm_sun_party }
+				FROM = { has_country_flag = anm_moon_party }
+			}
+			AND = {
+				ROOT = { has_country_flag = anm_moon_party }
+				FROM = { has_country_flag = anm_sun_party }
+			}
+		}
+	}
+
+	war_goal = anm_celestial_feud
+}

@@ -1,0 +1,29 @@
+# The Sun and Moon parties: a feud between members of the two parties
+anm_celestial_feud = {
+	type = take_province
+	attacker = {
+		badboy_factor = 0.75
+		prestige_factor = 1.5
+		peace_cost_factor = 0.8
+		allowed_provinces = {
+			always = yes
+		}
+		peace_options = {
+			po_demand_provinces
+		}
+		prov_desc = ALL_PROVS
+	}
+	defender = {
+		badboy_factor = 0.75
+		prestige_factor = 1.5
+		peace_cost_factor = 0.8
+		allowed_provinces = {
+			always = yes
+		}
+		peace_options = {
+			po_demand_provinces
+		}
+		prov_desc = ALL_PROVS
+	}
+	war_name = ANM_CELESTIAL_FEUD_WAR_NAME
+}
