@@ -93,6 +93,7 @@ function visit(n) {
     if (n.bare && (isTag(n.v) || isGeo(n.v))) unknown.push({ n, why: 'bare' });
     return;
   }
+  if (/^(localisation_key|name|desc|title|custom_tooltip|tooltip|picture)$/.test(n.k)) return;
   if (missions.has(n.v) && n.k === 'mission_completed') hit(n, 'mission');
   else if (isTag(n.v)) hit(n, 'tag');
   else if (isGeo(n.v)) hit(n, 'geo');
