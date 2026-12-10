@@ -1,0 +1,26 @@
+# Elves and the Vorfahrin pure line (Anemoia)
+
+# The ruler is an elf (Nellen or Sidhean)
+anm_ruler_is_elf = {
+	OR = {
+		ruler_culture = nellen
+		ruler_culture = anm_sidhean
+	}
+}
+
+# The ruler's consort is an elf
+anm_consort_is_elf = {
+	has_consort = yes
+	OR = {
+		consort_culture = nellen
+		consort_culture = anm_sidhean
+	}
+}
+
+# A realm of the pure line: a Vorfahrin monarchy whose ruler is not an elf. Its children are born blessed only of
+# elven blood; any other child is born mad.
+anm_is_pure_line_realm = {
+	religion = vorfahrin
+	government = monarchy
+	NOT = { anm_ruler_is_elf = yes }
+}

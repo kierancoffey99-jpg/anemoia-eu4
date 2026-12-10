@@ -1,0 +1,44 @@
+# Elves and the Vorfahrin pure line (Anemoia)
+
+# Ruler modifiers (they end with the ruler)
+anm_elven_ruler = {
+	diplomatic_reputation = 1
+	prestige = 0.5
+}
+
+anm_elven_fading = {
+	monarch_lifespan = -0.9
+	legitimacy = -1
+}
+
+anm_forebear_blessed_ruler = {
+	monarch_lifespan = 0.5
+	legitimacy = 1
+	prestige = 0.5
+}
+
+anm_mad_blood_ruler = {
+	legitimacy = -1
+	stability_cost_modifier = 0.2
+	global_unrest = 1
+}
+
+# Event modifiers
+anm_mad_visions_heeded = {
+	technology_cost = -0.05
+	global_unrest = 1
+}
+
+anm_forebear_stirs = {
+	land_morale = 0.1
+	discipline = 0.025
+}
+
+anm_hundred_winters = {
+	legitimacy = 1
+	prestige = 1
+}
+
+anm_hidden_kin_kept = {
+	prestige = -0.5
+}

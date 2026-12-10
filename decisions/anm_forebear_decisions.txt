@@ -1,0 +1,52 @@
+# Elves and the Vorfahrin pure line (Anemoia). See events/anm_forebear_events.txt.
+country_decisions = {
+
+	# A ruler of the pure line without an elven consort sends to the elves for one
+	anm_seek_elven_consort = {
+		major = yes
+		potential = {
+			anm_is_pure_line_realm = yes
+			is_lesser_in_union = no
+			NOT = { anm_consort_is_elf = yes }
+		}
+		allow = {
+			has_regency = no
+			treasury = 50
+			dip_power = 50
+			OR = {
+				any_owned_province = { culture_group = elven }
+				any_country = { culture_group = elven }
+			}
+		}
+		effect = {
+			add_treasury = -50
+			add_dip_power = -50
+			if = {
+				limit = { has_consort = yes }
+				add_prestige = -10
+				remove_consort = yes
+			}
+			if = {
+				limit = { is_female = yes }
+				define_consort = {
+					culture = nellen
+					religion = vorfahrin
+				}
+			}
+			else = {
+				define_consort = {
+					female = yes
+					culture = nellen
+					religion = vorfahrin
+				}
+			}
+			every_country = {
+				limit = { culture_group = elven }
+				add_opinion = { who = ROOT modifier = improved_relation }
+			}
+		}
+		ai_will_do = {
+			factor = 10
+		}
+	}
+}

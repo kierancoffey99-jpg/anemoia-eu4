@@ -1,0 +1,86 @@
+# Elves and the Vorfahrin pure line (Anemoia). Called from common/on_actions/00_on_actions.txt.
+# Elven rulers do not age out like men: each is given a span of years (an immortal personality while it lasts);
+# when the span runs out the elf begins to fade and dies as a mortal would.
+# Asterreich's line, which once ate an elf, may only bear blessed children with an elven consort. A child of any
+# other blood is born mad.
+
+# on_new_monarch
+anm_forebear_new_monarch_effect = {
+	clr_country_flag = anm_elven_span_running
+	if = {
+		limit = { anm_ruler_is_elf = yes }
+		add_ruler_personality = immortal_personality
+		add_ruler_modifier = { name = anm_elven_ruler duration = -1 }
+		set_country_flag = anm_elven_span_running
+		random_list = {
+			25 = { set_variable = { which = anm_elven_span value = 150 } }
+			25 = { set_variable = { which = anm_elven_span value = 200 } }
+			25 = { set_variable = { which = anm_elven_span value = 250 } }
+			25 = { set_variable = { which = anm_elven_span value = 300 } }
+		}
+	}
+	else_if = {
+		limit = {
+			anm_is_pure_line_realm = yes
+			has_country_flag = anm_heir_blessed
+		}
+		add_ruler_modifier = { name = anm_forebear_blessed_ruler duration = -1 }
+	}
+	else_if = {
+		limit = {
+			anm_is_pure_line_realm = yes
+			has_country_flag = anm_heir_mad
+		}
+		add_ruler_modifier = { name = anm_mad_blood_ruler duration = -1 }
+	}
+	clr_country_flag = anm_heir_blessed
+	clr_country_flag = anm_heir_mad
+}
+
+# on_new_heir
+anm_forebear_new_heir_effect = {
+	clr_country_flag = anm_heir_blessed
+	clr_country_flag = anm_heir_mad
+	if = {
+		limit = {
+			has_heir = yes
+			religion = vorfahrin
+			government = monarchy
+			OR = {
+				anm_ruler_is_elf = yes
+				anm_consort_is_elf = yes
+			}
+		}
+		country_event = { id = anm_line.2 }
+	}
+	else_if = {
+		limit = {
+			has_heir = yes
+			anm_is_pure_line_realm = yes
+		}
+		country_event = { id = anm_line.3 }
+	}
+}
+
+# on_heir_death
+anm_forebear_heir_death_effect = {
+	clr_country_flag = anm_heir_blessed
+	clr_country_flag = anm_heir_mad
+}
+
+# on_yearly_pulse: count down an elf's span of years
+anm_forebear_yearly_effect = {
+	if = {
+		limit = {
+			has_country_flag = anm_elven_span_running
+			anm_ruler_is_elf = yes
+		}
+		change_variable = { which = anm_elven_span value = -1 }
+		if = {
+			limit = {
+				NOT = { check_variable = { which = anm_elven_span value = 1 } }
+			}
+			country_event = { id = anm_line.20 }
+		}
+	}
+}
