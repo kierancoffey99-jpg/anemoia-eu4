@@ -62,3 +62,7 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   - Lore rule from Coffy: magic is limited, passive or a curse, lived out in another dimension; never a controllable
     system. Mechanics show it only as omens, blessings, madness and echoes.
   - Branches that add casus belli or war goals keep them in their own files, so the branches merge cleanly.
+- 2026-12-10 (late): Coffy tested `anm-four-mechanics` in game: 10 years as Asterreich, no crash; elven rulers do not
+  die of old age (immortal_personality works) and Konrad's consort is named Eithne (define_consort `name` works).
+  The four branches are ready to merge into main when Coffy says so. Lessons from this work are in
+  `docs/REBUILD_PLAYBOOK.md`; the checkers used are in `tools/checks/`.
