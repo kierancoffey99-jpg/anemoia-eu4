@@ -1,0 +1,18 @@
+# The Pharian Succession (Anemoia). Ends the crisis: clears the global and country flags.
+anm_pharian_succession_resolve_effect = {
+	clr_global_flag = anm_pharian_succession_active
+	clr_global_flag = anm_pharian_succession_last
+	set_global_flag = anm_pharian_succession_last
+	every_country = {
+		limit = {
+			OR = {
+				has_country_flag = anm_pharian_claimant
+				has_country_flag = anm_pharian_crown_defender
+			}
+		}
+		clr_country_flag = anm_pharian_claimant
+		clr_country_flag = anm_pharian_crown_defender
+		remove_country_modifier = anm_pharian_claimant
+		remove_country_modifier = anm_pharian_loyalists
+	}
+}
