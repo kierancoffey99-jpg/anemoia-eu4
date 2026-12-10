@@ -1,0 +1,6 @@
+# Overrides the base game's 00_countries.txt so its ~970 tags no longer exist (as Anbennar does).
+# Only the engine's special tags are kept. Anemoia's own tags are in anemoia_countries.txt.
+REB = "countries/Rebels.txt"
+PIR = "countries/Pirates.txt"
+NAT = "countries/Natives.txt"
+PAP = "countries/Papal.txt"
