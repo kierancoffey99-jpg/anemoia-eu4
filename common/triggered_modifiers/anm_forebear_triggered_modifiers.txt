@@ -1,0 +1,26 @@
+# Elves and the Vorfahrin pure line (Anemoia). Checked monthly by the game.
+
+# A ruler of the pure line wed to an elf: the line is secure
+anm_elven_consort = {
+	potential = {
+		anm_is_pure_line_realm = yes
+		is_lesser_in_union = no
+	}
+	trigger = {
+		anm_consort_is_elf = yes
+	}
+	legitimacy = 1
+	heir_chance = 0.25
+}
+
+# A ruler of the pure line with no elven consort: every child will be born mad
+anm_no_elven_consort = {
+	potential = {
+		anm_is_pure_line_realm = yes
+		is_lesser_in_union = no
+	}
+	trigger = {
+		NOT = { anm_consort_is_elf = yes }
+	}
+	legitimacy = -1
+}
