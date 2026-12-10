@@ -40,3 +40,4 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   provinces, institution start provinces and province_names still used ids up to 4941. Fix: max_provinces back to
   4942 (safety), monuments emptied, mercenary home provinces dropped, institution start provinces set to Anemoia
   capitals, replace_path common/province_names, customizable_localization de-vanilla'd. Retry 723 later.
+- 2026-12-10: remove-vanilla merged into main (fast-forward); the folder is on main. The game launches with it.
