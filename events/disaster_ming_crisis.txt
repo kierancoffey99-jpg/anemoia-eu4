@@ -1,0 +1,796 @@
+namespace = ming_crisis
+
+# Mandate Questioned
+country_event = {
+	id = ming_crisis.1
+	title = "ming_crisis.1.t"
+	desc = "ming_crisis.1.d"
+	picture = CIVIL_WAR_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					is_state = yes
+					always = no
+				}
+				spawn_rebels = {
+					type = anti_tax_rebels 
+					size = 6
+				}
+			}
+			random_owned_province = {
+				limit = {
+					is_state = yes
+					always = no
+				}
+				spawn_rebels = {
+					type = anti_tax_rebels 
+					size = 6
+				}
+			}
+			random_owned_province = {
+				limit = {
+					is_state = yes
+					always = no
+				}
+				spawn_rebels = {
+					type = anti_tax_rebels 
+					size = 6
+				}
+			}
+			random_owned_province = {
+				limit = {
+					is_state = yes
+					always = no
+				}
+				spawn_rebels = {
+					type = anti_tax_rebels 
+					size = 6
+				}
+			}
+			random_owned_province = {
+				limit = {
+					is_state = yes
+					always = no
+				}
+				spawn_rebels = {
+					type = anti_tax_rebels 
+					size = 6
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = ming_crisis.1.a
+		add_stability = -2
+		add_mandate = -35
+		add_corruption = 5
+	}
+}
+
+# The Mandate Restored
+country_event = {
+	id = ming_crisis.2
+	title = "ming_crisis.2.t"
+	desc = "ming_crisis.2.d"
+	picture = CIVIL_WAR_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ming_crisis.2.a
+		add_stability = 1
+		add_mandate = 20
+		
+		if = { 
+			limit = { 
+				has_estate = estate_eunuchs 
+				num_of_estate_privileges = { 
+					estate = estate_eunuchs 
+					value = 1 
+				}
+			}
+			add_ruler_modifier = {
+				name = mng_undisputed_mandate_modifier
+				duration = -1
+			}
+		}
+	}
+}
+
+# Li Zicheng's rebellion and the Shun dynasty
+country_event = {
+	id = ming_crisis.3
+	title = "ming_crisis.3.t"
+	desc = "ming_crisis.3.d"
+	picture = ANGRY_MOB_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		NOT = { always = no }
+		always = no
+		any_owned_province = {
+			OR = {
+				always = no
+				always = no
+				always = no
+				always = no
+				always = no
+				always = no
+				always = no
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						controlled_by = REB
+						controlled_by = ROOT
+					}
+					OR = {
+						always = no
+						always = no
+						always = no
+						always = no
+						always = no
+						always = no
+						always = no
+					}
+					OR = {
+						controlled_by = REB
+						controlled_by = ROOT
+					}
+				}
+				clear_rebels = yes
+			}
+			every_owned_province = { #get rid of bordergore from random Mongolian provinces
+				limit = {
+					always = no
+					any_neighbor_province = {
+						always = no
+					}
+					OR = {
+						controlled_by = REB
+						controlled_by = ROOT
+					}
+				}
+				clear_rebels = yes
+			}
+			if = {
+				limit = {
+					any_country = {
+						NOT = { is_neighbor_of = ROOT }
+						is_subject_of_type = tributary_state
+						is_subject_of = ROOT
+					}
+				}
+				every_country = {
+					limit = {
+						NOT = { is_neighbor_of = ROOT }
+						is_subject_of_type = tributary_state
+						is_subject_of = ROOT
+					}
+					country_event = {
+						id = ming_crisis.10
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = ming_crisis.3.a
+		add_stability = -2
+		add_mandate = -10
+		if = {
+			limit = {
+				has_dlc = "Mandate of Heaven"
+				is_emperor_of_china = yes
+			}
+		}
+		else = {
+		}
+	}
+	
+	option = {
+		name = ming_crisis.3.b
+		trigger = {
+			ai = no
+		}
+		add_stability = -2
+		add_mandate = -10
+		if = {
+			limit = {
+				has_dlc = "Mandate of Heaven"
+				is_emperor_of_china = yes
+			}
+		}
+		else = {
+		}
+	}
+
+	after = {
+		hidden_effect = {
+		}
+	}
+}
+
+# Yunnan Protectorate
+country_event = {
+	id = ming_crisis.4
+	title = "ming_crisis.4.t"
+	desc = "ming_crisis.4.d"
+	picture = BAD_WITH_MONARCH_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		NOT = { always = no }
+		always = no
+		any_owned_province = {
+			OR = {
+				always = no
+				always = no
+				always = no
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						controlled_by = REB
+						controlled_by = ROOT
+					}
+					OR = {
+						always = no
+						always = no
+						always = no
+					}
+					OR = {
+						controlled_by = REB
+						controlled_by = ROOT
+					}
+					NOT = { always = no }
+				}
+				clear_rebels = yes
+			}
+			if = {
+				limit = {
+					any_country = {
+						NOT = { is_neighbor_of = ROOT }
+						is_subject_of_type = tributary_state
+						is_subject_of = ROOT
+					}
+				}
+				every_country = {
+					limit = {
+						NOT = { is_neighbor_of = ROOT }
+						is_subject_of_type = tributary_state
+						is_subject_of = ROOT
+					}
+					country_event = {
+						id = ming_crisis.10
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = ming_crisis.4.a
+		ai_chance = { factor = 1 }
+		add_mandate = -5
+	}
+	option = {
+		name = ming_crisis.4.b
+		ai_chance = { factor = 0 }
+		add_mandate = 15
+	}
+	option = {
+		name = ming_crisis.4.c
+		trigger = { ai = no }
+		add_mandate = 15
+	}
+}
+
+# Losing Control in the South
+country_event = {
+	id = ming_crisis.5
+	title = "ming_crisis.5.t"
+	desc = "ming_crisis.5.d"
+	picture = BAD_WITH_MONARCH_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	
+	trigger = {
+		OR = {
+			NOT = { always = no }
+			NOT = { always = no }
+		}
+		always = no
+		any_owned_province = {
+			OR = {
+				always = no
+				always = no
+				always = no
+				always = no
+				always = no
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						always = no
+					}
+				}
+				hidden_effect = {
+					every_owned_province = {
+						limit = {
+							OR = {
+								controlled_by = REB
+								controlled_by = ROOT
+							}
+							OR = {
+								always = no
+								always = no
+							}
+							OR = {
+								controlled_by = REB
+								controlled_by = ROOT
+							}
+							NOT = { always = no }
+						}
+						clear_rebels = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						always = no
+					}
+				}
+				hidden_effect = {
+					every_owned_province = {
+						limit = {
+							OR = {
+								controlled_by = REB
+								controlled_by = ROOT
+							}
+							OR = {
+								always = no
+								always = no
+								always = no
+							}
+							OR = {
+								controlled_by = REB
+								controlled_by = ROOT
+							}
+							NOT = { always = no }
+						}
+						clear_rebels = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					any_country = {
+						NOT = { is_neighbor_of = ROOT }
+						is_subject_of_type = tributary_state
+						is_subject_of = ROOT
+					}
+				}
+				every_country = {
+					limit = {
+						NOT = { is_neighbor_of = ROOT }
+						is_subject_of_type = tributary_state
+						is_subject_of = ROOT
+					}
+					country_event = {
+						id = ming_crisis.10
+					}
+				}
+			}
+		}		
+	}
+	
+	option = {
+		name = ming_crisis.5.a
+		ai_chance = { factor = 1 }
+		add_mandate = -5
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+	}
+	option = {
+		name = ming_crisis.5.b
+		ai_chance = { factor = 0 }
+		add_mandate = 15
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+	}
+	option = {
+		name = ming_crisis.5.c
+		trigger = { ai = no }
+		ai_chance = { factor = 0 }
+		add_mandate = 15
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+	}
+	option = {
+		name = ming_crisis.5.e
+		trigger = { ai = no }
+		ai_chance = { factor = 0 }
+		add_mandate = 15
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+		if = {
+			limit = {
+				always = no
+				always = no
+			}
+		}
+	}
+}
+
+# Peasants revolt in [area]
+country_event = {
+	id = ming_crisis.6
+	title = "ming_crisis.6.t"
+	desc = "ming_crisis.6.d"
+	picture = ANGRY_MOB_eventPicture
+	goto = ming_disaster_rebel_province
+	is_triggered_only = yes
+	
+	trigger = {
+		any_owned_province = {
+			is_state = yes
+			always = no
+			NOT = { local_autonomy = 75 }
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					is_state = yes
+					always = no
+					NOT = { local_autonomy = 75 }
+				}
+				save_event_target_as = ming_disaster_rebel_province
+			}
+		}
+	}
+	
+	option = {
+		name = ming_crisis.6.a
+		ai_chance = { factor = 1 }
+		add_mandate = 5
+		event_target:ming_disaster_rebel_province = {
+			spawn_rebels = {
+				type = anti_tax_rebels 
+				size = 6
+			}
+		}
+	}
+	option = {
+		name = ming_crisis.6.b
+		ai_chance = { factor = 0 }
+		add_mandate = -10
+		event_target:ming_disaster_rebel_province = {
+			area = {
+				limit = {
+					owned_by = ROOT
+				}
+				add_local_autonomy = 50
+			}
+		}
+	}
+}
+
+
+# Gatekeeper for ending depending on whether you kept the Mandate or not
+country_event = {
+	id = ming_crisis.7
+	title = none
+	desc = none
+	picture = none
+	hidden = yes
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	immediate = {
+		on_non_estate_disaster_end = yes
+		hidden_effect = {
+			set_country_flag = ming_crisis_happened
+		}
+		if = {
+			limit = {
+				is_emperor_of_china = yes
+			}
+			country_event = { id = ming_crisis.2 }
+		}
+		else = {
+			country_event = { id = ming_crisis.8 }
+		}
+	}
+	option = { }
+}
+
+# The Mandate Restored
+country_event = {
+	id = ming_crisis.8
+	title = "ming_crisis.8.t"
+	desc = "ming_crisis.8.d"
+	picture = CIVIL_WAR_eventPicture
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			random_country = {
+				limit = {
+					is_emperor_of_china = yes
+				}
+				save_event_target_as = emperor_of_china
+			}
+		}
+	}
+	
+	option = {
+		name = ming_crisis.8.a
+		add_stability = 1
+	}
+}
+
+
+# Manchu/Nomadic Intervention on Shun
+country_event = {
+	id = ming_crisis.9
+	title = "ming_crisis.9.t"
+	desc = "ming_crisis.9.d"
+	picture = ANGRY_MOB_eventPicture
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = ming_crisis.9.A
+
+
+
+
+		
+		if = {
+			limit = {
+				always = no
+			}
+		}
+		else = {
+		}
+
+		ai_chance = {
+			factor = 5
+			modifier = {
+				factor = 0.67
+				has_opinion = {
+					who = from
+					value = 10
+				}
+			}
+			modifier = {
+				factor = 0.5
+				has_opinion = {
+					who = from
+					value = 50
+				}
+			}
+			modifier = {
+				factor = 0.2
+				has_opinion = {
+					who = from
+					value = 100
+				}
+			}
+			modifier = {
+				factor = 0.5
+				is_at_war = yes
+				NOT = { war_score = 0 }
+			}
+			modifier = {
+				factor = 0
+				is_at_war = yes
+				NOT = { war_score = -15 }
+			}
+			modifier = {
+				factor = 0.2
+				is_in_large_debt = yes
+			}
+		}
+	}
+
+	option = {
+		name = ming_crisis.9.B
+
+		add_prestige = -20
+
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 0.01
+				OR = {
+					ai_attitude = {
+						who = from
+						attitude = attitude_hostile
+					}
+					is_rival = from
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = ming_crisis.10
+	title = "ming_crisis.10.t"
+	desc = "ming_crisis.10.d"
+	picture = CIVIL_WAR_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ming_crisis.10.a
+		grant_independence = yes
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = ming_crisis.10.b
+		custom_tooltip = ming_crisis.10.tt
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+	
+# Ming falls apart!
+country_event = {
+	id = ming_crisis.11
+	title = "ming_crisis.11.t"
+	desc = "ming_crisis.11.d"
+	picture = ANGRY_MOB_eventPicture
+	goto = ming_disaster_nationalist_province
+	is_triggered_only = yes
+	
+	trigger = {
+		any_owned_province = {
+			always = no
+			any_core_country = {
+				NOT = { tag = ROOT }
+				NOT = { always = no }
+				NOT = { always = no }
+				NOT = { always = no }
+				exists = no
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					always = no
+					any_core_country = {
+						NOT = { tag = ROOT }
+						NOT = { always = no }
+						NOT = { always = no }
+						NOT = { always = no }
+						exists = no
+					}
+				}
+				save_event_target_as = ming_disaster_nationalist_province
+				random_core_country = {
+					limit = {
+						NOT = { tag = ROOT }
+						NOT = { always = no }
+						NOT = { always = no }
+						NOT = { always = no }
+						exists = no
+					}
+					save_event_target_as = ming_disaster_new_tag
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = ming_crisis.11.a
+		add_mandate = 5
+		event_target:ming_disaster_new_tag = {
+			event_target:ming_disaster_nationalist_province = {
+				spawn_rebels = {
+					type = nationalist_rebels
+					friend = PREV
+					size = 5
+				}
+			}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	
+	option = {
+		name = ming_crisis.11.b
+		add_mandate = -5
+		event_target:ming_disaster_nationalist_province = {
+			area = {
+				limit = {
+					owned_by = ROOT
+				}
+				add_local_autonomy = 10
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

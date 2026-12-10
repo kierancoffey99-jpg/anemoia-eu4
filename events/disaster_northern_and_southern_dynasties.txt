@@ -1,0 +1,249 @@
+namespace = dai_disaster
+
+# Start event - Pick a side
+country_event = {
+	id = dai_disaster.1
+	title = dai_disaster.1.t
+	desc = dai_disaster.1.d
+	picture = CIVIL_WAR_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = { # Le (or Nguyen if later) dynasty in the south
+		name = dai_disaster.1.a
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 1
+				OR = {
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+				}
+			}
+		}
+		set_country_flag = dai_southern_dynasty
+		custom_tooltip = north_vietnam_breaks_away
+		if = {
+			limit = {
+				current_age = age_of_reformation
+				NOT = { dynasty = Le }
+			}
+			define_ruler = {
+				dynasty = Le
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { current_age = age_of_reformation }
+				NOT = { dynasty = Nguyen }
+			}
+			define_ruler = {
+				dynasty = Nguyen
+			}
+		}
+		country_event = {
+			id = dai_disaster.2
+		}
+	}
+	option = { # Mac (or Trinh if later) dynasty in the north
+		name = dai_disaster.1.b
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 1
+				OR = {
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+					always = no
+				}
+			}
+		}
+		set_country_flag = dai_northern_dynasty
+		custom_tooltip = south_vietnam_breaks_away
+		if = {
+			limit = {
+				current_age = age_of_reformation
+				NOT = { dynasty = Mac }
+			}
+			define_ruler = {
+				dynasty = Mac
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { current_age = age_of_reformation }
+				NOT = { dynasty = Trinh }
+			}
+			define_ruler = {
+				dynasty = Trinh
+			}
+		}
+		country_event = {
+			id = dai_disaster.2
+		}
+	}
+}
+
+# Dai Viet splits in two
+country_event = {
+	id = dai_disaster.2
+	title = dai_disaster.2.t
+	desc = dai_disaster.2.d
+	picture = CIVIL_WAR_eventPicture
+
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			# Create Northern country if Dai Viet picked the Southern Dynasty
+			if = {
+				limit = {
+					has_country_flag = dai_southern_dynasty
+				}
+				every_owned_province = {
+					limit = {
+						is_core = ROOT
+						OR = {
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+						}
+					}
+				}
+				every_subject_country = {
+					limit = {
+						capital_scope = {
+							OR = {
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+							}
+						}
+					}
+				}
+				every_owned_province = {
+				}
+			}
+			# Create Southern country if Dai Viet picked the Northern Dynasty
+			else = {
+				every_owned_province = {
+					limit = {
+						is_core = ROOT
+						OR = {
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+							always = no
+						}
+					}
+				}
+				every_subject_country = {
+					limit = {
+						capital_scope = {
+							OR = {
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+								always = no
+							}
+						}
+					}
+				}
+				every_owned_province = {
+				}
+			}
+		}
+	}
+	
+	option = { # for the southern dynasty
+		name = dai_disaster.2.a
+		trigger = {
+			has_country_flag = dai_southern_dynasty
+		}
+		on_change_tag_effect = yes
+		end_disaster = northern_and_southern_dynasties
+		hidden_effect = {
+			if = {
+				limit = {
+					always = no
+				}
+			}
+		}
+	}
+	option = { # for the northern dynasty
+		name = dai_disaster.2.a
+		trigger = {
+			has_country_flag = dai_northern_dynasty
+		}
+		on_change_tag_effect = yes
+		end_disaster = northern_and_southern_dynasties
+		hidden_effect = {
+			if = {
+				limit = {
+					always = no
+				}
+			}
+		}
+	}
+}
+
+# Warning event
+country_event = {
+	id = dai_disaster.3
+	title = dai_disaster.3.t
+	desc = dai_disaster.3.d
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	
+	trigger = {
+		has_dlc = "Leviathan"
+		always = no
+		NOT = { always = no }
+	}
+	
+	mean_time_to_happen = {
+		months = 1
+	}
+	
+	option = {
+		name = dai_disaster.3.a
+		add_stability = -1
+		custom_tooltip = do_your_missions_tt
+	}
+}
