@@ -1,0 +1,81 @@
+# Ruins of Pharia (Anemoia), after Anbennar's precursor relics. Province modifiers.
+
+# Not yet excavated
+anm_buried_ruins = {
+	local_tax_modifier = -0.05
+}
+
+anm_excavation_underway = {
+	local_unrest = 1
+	local_tax_modifier = -0.25
+}
+
+# Found by digging something that should have stayed buried
+anm_ruin_echoes = {
+	local_unrest = 3
+	local_development_cost = 0.1
+	prestige = 0.25
+}
+
+# A minor site found by chance
+anm_ruin_minor = {
+	local_tax_modifier = 0.1
+	prestige = 0.25
+}
+
+# The twelve great sites
+anm_ruin_throne = {
+	prestige = 1
+	legitimacy = 0.5
+}
+
+anm_ruin_archive = {
+	technology_cost = -0.03
+}
+
+anm_ruin_mint = {
+	global_tax_modifier = 0.05
+	local_tax_modifier = 0.25
+}
+
+anm_ruin_pharos = {
+	trade_efficiency = 0.05
+}
+
+anm_ruin_necropolis = {
+	legitimacy = 1
+	prestige = 0.5
+}
+
+anm_ruin_castra = {
+	army_tradition = 0.25
+	local_defensiveness = 0.25
+}
+
+anm_ruin_milestones = {
+	movement_speed = 0.05
+	local_development_cost = -0.1
+}
+
+anm_ruin_observatory = {
+	adm_tech_cost_modifier = -0.05
+}
+
+anm_ruin_aqueduct = {
+	development_cost = -0.05
+	local_development_cost = -0.2
+}
+
+anm_ruin_amphitheatre = {
+	global_unrest = -1
+}
+
+anm_ruin_temple = {
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+}
+
+anm_ruin_arsenal = {
+	global_ship_cost = -0.1
+	galley_power = 0.1
+}
