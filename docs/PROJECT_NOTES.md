@@ -35,3 +35,8 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   (`tools/devanilla/`); achievements emptied; 92 core event files restored de-vanilla'd (idea groups, personalities,
   republics/elections, colonial nations, institutions, estate disasters, civil war, revolution, HRE/incidents...);
   on_actions rebuilt; dead mission checks and calls to missing events removed; Anemoia lucky nations.
+- 2026-12-09 (late): the cleanup build crashed while executing history (EXCEPTION_ACCESS_VIOLATION after "Executing
+  History from 2.01.01 to 1444.11.11"). Likely cause: max_provinces 723 while base-game monuments, mercenary home
+  provinces, institution start provinces and province_names still used ids up to 4941. Fix: max_provinces back to
+  4942 (safety), monuments emptied, mercenary home provinces dropped, institution start provinces set to Anemoia
+  capitals, replace_path common/province_names, customizable_localization de-vanilla'd. Retry 723 later.
