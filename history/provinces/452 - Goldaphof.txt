@@ -1,0 +1,17 @@
+# Goldaphof
+owner = N13
+controller = N13
+add_claim = N03
+add_core = N13
+culture = anm_nadrovian
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 3
+base_manpower = 2
+trade_goods = gems
+capital = "Goldaphof"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

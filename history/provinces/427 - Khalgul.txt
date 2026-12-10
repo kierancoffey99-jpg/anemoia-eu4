@@ -1,0 +1,17 @@
+# Khalgul
+owner = S06
+controller = S06
+add_claim = S08
+add_core = S06
+culture = anm_ushgari
+religion = cthonic
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 3
+trade_goods = gems
+capital = "Khalgul"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

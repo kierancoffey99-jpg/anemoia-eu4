@@ -1,0 +1,8 @@
+# Pharian Empire opinion modifiers (v0.37). No decay: they last until removed.
+anm_pharian_loyalty = {
+	opinion = 100
+}
+
+anm_electoral_oath = {
+	opinion = 50
+}

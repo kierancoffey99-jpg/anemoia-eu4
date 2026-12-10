@@ -1,0 +1,17 @@
+# Askstad
+owner = N07
+controller = N07
+add_claim = N03
+add_core = N07
+culture = anm_jarnish
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 1
+base_manpower = 2
+trade_goods = wool
+capital = "Askstad"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

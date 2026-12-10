@@ -1,0 +1,147 @@
+# The Rise of a Dark Jinn (v0.36) and the Jinn Wall at Carana
+namespace = anm_jinn
+
+# A dark jinn rises (disaster start)
+country_event = {
+	id = anm_jinn.1
+	title = anm_jinn.1.t
+	desc = anm_jinn.1.d
+	picture = FETISHIST_FIRE_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = anm_dark_jinn_abroad
+			clr_country_flag = anm_jinn_host
+			set_country_flag = anm_jinn_host
+		}
+	}
+
+	option = {
+		name = anm_jinn.1.a
+		add_army_tradition = 25
+		add_manpower = 5
+		every_neighbor_country = {
+			limit = {
+				NOT = { religion = cthonic }
+			}
+			reverse_add_casus_belli = {
+				target = ROOT
+				type = anm_cb_jinn_hunger
+				months = 240
+			}
+		}
+		every_country = {
+			limit = {
+				NOT = { religion = cthonic }
+				NOT = { religion = waltenbaum }
+				num_of_cities = 1
+			}
+			country_event = { id = anm_jinn.2 }
+		}
+	}
+}
+
+# News for the south
+country_event = {
+	id = anm_jinn.2
+	title = anm_jinn.2.t
+	desc = anm_jinn.2.d
+	picture = HORDE_ON_HORSEBACK_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_jinn.2.a
+		add_country_modifier = { name = anm_jinn_dread duration = 1825 }
+	}
+}
+
+# The jinn departs (disaster end)
+country_event = {
+	id = anm_jinn.3
+	title = anm_jinn.3.t
+	desc = anm_jinn.3.d
+	picture = ANGRY_SHAMANS_eventPicture
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = anm_dark_jinn_abroad
+			clr_global_flag = anm_jinn_last_ended
+			set_global_flag = anm_jinn_last_ended
+			clr_country_flag = anm_jinn_host
+		}
+	}
+
+	option = {
+		name = anm_jinn.3.a
+		add_stability = -1
+		add_country_modifier = { name = anm_jinn_hollow duration = 3650 }
+	}
+}
+
+# The feast (monthly, during the calamity)
+country_event = {
+	id = anm_jinn.4
+	title = anm_jinn.4.t
+	desc = anm_jinn.4.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_jinn.4.a
+		ai_chance = { factor = 80 }
+		add_army_tradition = 10
+		add_manpower = 2
+		add_prestige = -5
+	}
+	option = {
+		name = anm_jinn.4.b
+		ai_chance = { factor = 20 }
+		add_legitimacy = 5
+		add_army_tradition = -5
+	}
+}
+
+# Whispers in the sand (monthly, during the calamity)
+country_event = {
+	id = anm_jinn.5
+	title = anm_jinn.5.t
+	desc = anm_jinn.5.d
+	picture = ANGRY_SHAMANS_eventPicture
+	is_triggered_only = yes
+
+	option = {
+		name = anm_jinn.5.a
+		ai_chance = { factor = 70 }
+		add_country_modifier = { name = anm_jinn_bargain duration = 1825 }
+		add_stability = -1
+	}
+	option = {
+		name = anm_jinn.5.b
+		ai_chance = { factor = 30 }
+		add_prestige = 10
+	}
+}
+
+# The Jinn Wall: Tyeentia's fortress on the western land bridge (set up at the start)
+country_event = {
+	id = anm_jinn.10
+	title = anm_jinn.10.t
+	desc = anm_jinn.10.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = I01
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anm_jinn.10.a
+		135 = {
+			add_permanent_province_modifier = {
+				name = anm_jinn_wall
+				duration = -1
+			}
+		}
+	}
+}

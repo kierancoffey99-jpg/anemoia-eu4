@@ -1,0 +1,117 @@
+namespace = anemoia
+
+country_event = {
+	id = anemoia.1
+	title = anemoia.1.t
+	desc = anemoia.1.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = S08
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anemoia.1.a
+		add_country_modifier = { name = anm_rise_of_karakent duration = 7300 }
+		add_treasury = 1500
+		add_army_tradition = 50
+		add_prestige = 25
+	}
+}
+
+country_event = {
+	id = anemoia.2
+	title = anemoia.2.t
+	desc = anemoia.2.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = N03
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anemoia.2.a
+		add_country_modifier = { name = anm_rise_of_eystrafjell duration = 7300 }
+		add_army_tradition = 50
+		add_prestige = 25
+	}
+}
+
+country_event = {
+	id = anemoia.3
+	title = anemoia.3.t
+	desc = anemoia.3.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = I01
+		exists = H01
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anemoia.3.a
+		add_historical_rival = H01
+		H01 = { add_historical_rival = I01 }
+		add_truce_with = H01
+		add_country_modifier = { name = anm_hundred_years_truce duration = 36500 }
+		H01 = { add_country_modifier = { name = anm_hundred_years_truce duration = 36500 } }
+		set_country_flag = anm_hundred_years_truce_signed
+	}
+}
+
+country_event = {
+	id = anemoia.4
+	title = anemoia.4.t
+	desc = anemoia.4.d
+	hidden = yes
+	trigger = {
+		tag = I01
+		exists = H01
+		has_country_flag = anm_hundred_years_truce_signed
+		NOT = { is_year = 1544 }
+		NOT = { truce_with = H01 }
+		NOT = { war_with = H01 }
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anemoia.4.a
+		add_truce_with = H01
+	}
+}
+country_event = {
+	id = anemoia.5
+	title = anemoia.5.t
+	desc = anemoia.5.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = A01
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anemoia.5.a
+		add_truce_with = A02
+		add_truce_with = A03
+		add_truce_with = A04
+		A02 = { add_country_modifier = { name = anm_hard_won_freedom duration = 3650 } }
+		A03 = { add_country_modifier = { name = anm_hard_won_freedom duration = 3650 } }
+		A04 = { add_country_modifier = { name = anm_hard_won_freedom duration = 3650 } }
+	}
+}
+
+country_event = {
+	id = anemoia.6
+	title = anemoia.6.t
+	desc = anemoia.6.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = A05
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anemoia.6.a
+		add_country_modifier = { name = anm_the_march_rises duration = 3650 }
+		add_army_tradition = 30
+	}
+}

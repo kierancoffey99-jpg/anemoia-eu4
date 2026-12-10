@@ -1,0 +1,17 @@
+# Dirschehlen
+owner = B12
+controller = B12
+add_core = B12
+culture = anm_nadrovian
+religion = solarian
+hre = yes
+base_tax = 9
+base_production = 7
+base_manpower = 4
+trade_goods = wool
+fort_15th = yes
+capital = "Dirschehlen"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

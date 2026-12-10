@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_lower_asterian
+add_accepted_culture = anm_ostrogaud
+religion = lunarium
+technology_group = western
+capital = 302
+
+1432.8.25 = {
+	monarch = {
+		name = "Gerhard"
+		dynasty = "Rotenberg"
+		birth_date = 1411.4.1
+		adm = 5
+		dip = 1
+		mil = 4
+	}
+}

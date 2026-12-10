@@ -1,0 +1,17 @@
+# Sudovehlen
+owner = B11
+controller = B11
+add_core = B11
+culture = anm_nadrovian
+religion = solarian
+hre = yes
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = livestock
+fort_15th = yes
+capital = "Sudovehlen"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

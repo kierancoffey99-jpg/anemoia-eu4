@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = solarian
+technology_group = western
+capital = 493
+elector = yes
+
+1434.10.14 = {
+	monarch = {
+		name = "Sambor"
+		dynasty = "von Dirschehlen"
+		birth_date = 1409.5.15
+		adm = 4
+		dip = 3
+		mil = 1
+	}
+}

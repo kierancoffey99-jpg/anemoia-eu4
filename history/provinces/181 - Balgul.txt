@@ -1,0 +1,18 @@
+# Balgul
+owner = S09
+controller = S09
+add_claim = S08
+add_core = S09
+add_core = S08
+culture = anm_ushgari
+religion = cthonic
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = dyes
+capital = "Balgul"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

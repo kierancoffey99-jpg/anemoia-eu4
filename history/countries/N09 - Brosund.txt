@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_hrimic
+religion = waltenbaum
+technology_group = western
+capital = 389
+
+1436.8.17 = {
+	monarch = {
+		name = "Vigleik"
+		dynasty = "Hallvardung"
+		birth_date = 1414.10.28
+		adm = 2
+		dip = 3
+		mil = 1
+	}
+}

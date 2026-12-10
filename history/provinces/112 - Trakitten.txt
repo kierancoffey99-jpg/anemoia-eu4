@@ -1,0 +1,17 @@
+# Trakitten
+owner = H01
+controller = H01
+add_core = H01
+culture = anm_skalvian
+religion = waltenbaum
+hre = yes
+base_tax = 5
+base_production = 10
+base_manpower = 4
+trade_goods = paper
+capital = "Trakitten"
+is_city = yes
+center_of_trade = 1
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

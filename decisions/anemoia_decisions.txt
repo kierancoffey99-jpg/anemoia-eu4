@@ -1,0 +1,325 @@
+country_decisions = {
+
+	anm_form_turan = {
+		major = yes
+		potential = {
+			tag = S08
+			NOT = { exists = S12 }
+		}
+		allow = {
+			is_subject = no
+			is_at_war = no
+			custom_trigger_tooltip = {
+				tooltip = anm_turan_req_tt
+				calc_true_if = {
+					amount = 20
+					owns = 12
+					owns = 31
+					owns = 38
+					owns = 39
+					owns = 52
+					owns = 54
+					owns = 57
+					owns = 61
+					owns = 65
+					owns = 70
+					owns = 166
+					owns = 171
+					owns = 175
+					owns = 181
+					owns = 185
+					owns = 186
+					owns = 187
+					owns = 192
+					owns = 195
+					owns = 203
+					owns = 235
+					owns = 239
+					owns = 241
+					owns = 253
+					owns = 254
+					owns = 274
+					owns = 275
+					owns = 331
+					owns = 337
+					owns = 342
+					owns = 349
+					owns = 353
+					owns = 362
+					owns = 370
+					owns = 379
+					owns = 411
+					owns = 427
+					owns = 429
+					owns = 445
+					owns = 471
+					owns = 487
+					owns = 489
+					owns = 497
+					owns = 499
+					owns = 511
+					owns = 515
+					owns = 524
+					owns = 537
+					owns = 549
+				}
+			}
+		}
+		effect = {
+			change_tag = S12
+			set_government_rank = 3
+			add_prestige = 25
+			set_country_flag = anm_formed_turan
+			12 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			31 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			38 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			39 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			52 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			54 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			57 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			61 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			65 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			70 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			166 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			171 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			175 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			181 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			185 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			186 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			187 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			192 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			195 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			203 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			235 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			239 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			241 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			253 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			254 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			274 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			275 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			331 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			337 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			342 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			349 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			353 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			362 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			370 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			379 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			411 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			427 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			429 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			445 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			471 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			487 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			489 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			497 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			499 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			511 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			515 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			524 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			537 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			549 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	anm_form_nordveldi = {
+		major = yes
+		potential = {
+			tag = N03
+			NOT = { exists = N05 }
+		}
+		allow = {
+			is_subject = no
+			is_at_war = no
+			custom_trigger_tooltip = {
+				tooltip = anm_nordveldi_req_tt
+				calc_true_if = {
+					amount = 34
+					owns = 5
+					owns = 15
+					owns = 18
+					owns = 20
+					owns = 25
+					owns = 29
+					owns = 32
+					owns = 34
+					owns = 45
+					owns = 51
+					owns = 53
+					owns = 71
+					owns = 75
+					owns = 76
+					owns = 77
+					owns = 79
+					owns = 89
+					owns = 98
+					owns = 100
+					owns = 110
+					owns = 120
+					owns = 127
+					owns = 143
+					owns = 146
+					owns = 158
+					owns = 162
+					owns = 176
+					owns = 177
+					owns = 191
+					owns = 199
+					owns = 204
+					owns = 217
+					owns = 221
+					owns = 222
+					owns = 225
+					owns = 231
+					owns = 234
+					owns = 237
+					owns = 267
+					owns = 273
+					owns = 283
+					owns = 289
+					owns = 291
+					owns = 300
+					owns = 322
+					owns = 323
+					owns = 324
+					owns = 325
+					owns = 332
+					owns = 345
+					owns = 346
+					owns = 347
+					owns = 351
+					owns = 356
+					owns = 358
+					owns = 365
+					owns = 367
+					owns = 377
+					owns = 387
+					owns = 389
+					owns = 395
+					owns = 397
+					owns = 399
+					owns = 403
+					owns = 412
+					owns = 420
+					owns = 437
+					owns = 438
+					owns = 442
+					owns = 443
+					owns = 446
+					owns = 451
+					owns = 452
+					owns = 503
+					owns = 505
+					owns = 520
+					owns = 529
+					owns = 531
+					owns = 532
+					owns = 533
+					owns = 542
+					owns = 545
+					owns = 547
+					owns = 550
+					owns = 560
+				}
+			}
+		}
+		effect = {
+			change_tag = N05
+			set_government_rank = 3
+			add_prestige = 25
+			set_country_flag = anm_formed_nordveldi
+			5 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			15 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			18 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			20 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			25 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			29 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			32 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			34 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			45 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			51 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			53 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			71 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			75 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			76 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			77 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			79 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			89 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			98 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			100 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			110 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			120 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			127 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			143 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			146 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			158 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			162 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			176 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			177 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			191 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			199 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			204 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			217 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			221 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			222 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			225 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			231 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			234 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			237 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			267 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			273 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			283 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			289 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			291 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			300 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			322 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			323 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			324 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			325 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			332 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			345 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			346 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			347 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			351 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			356 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			358 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			365 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			367 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			377 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			387 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			389 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			395 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			397 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			399 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			403 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			412 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			420 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			437 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			438 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			442 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			443 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			446 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			451 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			452 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			503 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			505 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			520 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			529 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			531 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			532 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			533 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			542 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			545 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			547 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			550 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+			560 = { if = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = ROOT } }
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+}

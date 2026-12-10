@@ -1,0 +1,21 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_wisigaud
+historical_friend = A02
+historical_friend = A03
+historical_rival = A01
+religion = lunarium
+technology_group = western
+capital = 22
+
+1429.8.14 = {
+	monarch = {
+		name = "Wolfram"
+		dynasty = "von Lindenhain"
+		birth_date = 1404.12.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

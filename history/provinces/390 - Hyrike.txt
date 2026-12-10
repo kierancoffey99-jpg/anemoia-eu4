@@ -1,0 +1,16 @@
+# Hyrike
+owner = H02
+controller = H02
+add_core = H02
+culture = anm_kyrenthian
+religion = solarian
+hre = yes
+base_tax = 2
+base_production = 1
+base_manpower = 2
+trade_goods = livestock
+capital = "Hyrike"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

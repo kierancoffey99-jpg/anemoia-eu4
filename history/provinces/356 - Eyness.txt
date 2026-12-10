@@ -1,0 +1,17 @@
+# Eyness
+owner = N02
+controller = N02
+add_claim = N03
+add_core = N02
+culture = anm_jarnish
+religion = waltenbaum
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = fur
+capital = "Eyness"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

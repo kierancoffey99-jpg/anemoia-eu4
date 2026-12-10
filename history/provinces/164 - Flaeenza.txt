@@ -1,0 +1,17 @@
+# Flaeenza
+owner = I02
+controller = I02
+add_core = I02
+culture = anm_aeminan
+religion = solarian
+hre = yes
+base_tax = 4
+base_production = 3
+base_manpower = 5
+trade_goods = wool
+fort_15th = yes
+capital = "Flaeenza"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

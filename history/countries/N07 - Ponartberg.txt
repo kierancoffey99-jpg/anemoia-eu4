@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+add_accepted_culture = anm_jarnish
+religion = waltenbaum
+technology_group = western
+capital = 347
+
+1442.9.1 = {
+	monarch = {
+		name = "Jost"
+		dynasty = "Herkusing"
+		birth_date = 1399.12.22
+		adm = 3
+		dip = 1
+		mil = 3
+	}
+}

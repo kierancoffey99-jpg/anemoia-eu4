@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = waltenbaum
+technology_group = western
+capital = 21
+
+1441.5.6 = {
+	monarch = {
+		name = "Albrecht"
+		dynasty = "von Samblwalde"
+		birth_date = 1409.6.17
+		adm = 1
+		dip = 2
+		mil = 2
+	}
+}

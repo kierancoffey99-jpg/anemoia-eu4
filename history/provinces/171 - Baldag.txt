@@ -1,0 +1,20 @@
+# Baldag
+owner = S03
+controller = S03
+add_claim = S08
+add_core = S03
+add_core = S08
+culture = anm_burahani
+religion = cthonic
+hre = no
+base_tax = 6
+base_production = 12
+base_manpower = 4
+trade_goods = dyes
+fort_15th = yes
+capital = "Baldag"
+is_city = yes
+center_of_trade = 1
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

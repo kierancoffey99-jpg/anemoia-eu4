@@ -1,0 +1,16 @@
+# Calenza
+owner = I03
+controller = I03
+add_core = I03
+culture = anm_tyeentine
+religion = solarian
+hre = yes
+base_tax = 1
+base_production = 1
+base_manpower = 1
+trade_goods = copper
+capital = "Calenza"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

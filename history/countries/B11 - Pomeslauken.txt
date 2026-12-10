@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = solarian
+technology_group = western
+capital = 297
+
+1441.5.18 = {
+	monarch = {
+		name = "Diwan"
+		dynasty = "von Pomeslauken"
+		birth_date = 1420.3.21
+		adm = 1
+		dip = 4
+		mil = 2
+	}
+}

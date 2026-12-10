@@ -1,0 +1,16 @@
+# Drachenstadt
+owner = A01
+controller = A01
+add_core = A01
+culture = anm_upper_asterian
+religion = vorfahrin
+hre = no
+base_tax = 1
+base_production = 2
+base_manpower = 2
+trade_goods = iron
+capital = "Drachenstadt"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

@@ -1,0 +1,17 @@
+# Aldaga
+owner = A10
+controller = A10
+add_core = A10
+culture = anm_ostrogaud
+religion = lunarium
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 4
+trade_goods = wool
+fort_15th = yes
+capital = "Aldaga"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

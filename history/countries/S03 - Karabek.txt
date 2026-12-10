@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_burahani
+religion = cthonic
+technology_group = nomad_group
+capital = 171
+
+1441.5.5 = {
+	monarch = {
+		name = "Ulugh"
+		dynasty = "Murtashid"
+		birth_date = 1396.10.4
+		adm = 4
+		dip = 1
+		mil = 2
+	}
+}

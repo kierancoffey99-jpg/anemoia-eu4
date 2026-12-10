@@ -1,0 +1,16 @@
+bookmark = {
+	name = "ANEMOIA_BM_ASTERIAN_EMPIRE"
+	desc = "ANEMOIA_BM_ASTERIAN_EMPIRE_DESC"
+	date = 1444.11.11
+
+	center = 430
+	default = yes
+
+	easy_country = A01
+	country = A01
+	country = G01
+	country = I01
+	country = H01
+	country = N03
+	country = S08
+}

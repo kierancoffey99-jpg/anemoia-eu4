@@ -1,0 +1,17 @@
+# Garibona
+owner = A05
+controller = A05
+add_core = A05
+add_core = A01
+culture = anm_ostrogaud
+religion = lunarium
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 3
+trade_goods = livestock
+capital = "Garibona"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

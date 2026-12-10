@@ -1,0 +1,18 @@
+# Hrimvold
+owner = N01
+controller = N01
+add_claim = N03
+add_core = N01
+culture = anm_hrimic
+religion = waltenbaum
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 4
+trade_goods = fur
+fort_15th = yes
+capital = "Hrimvold"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

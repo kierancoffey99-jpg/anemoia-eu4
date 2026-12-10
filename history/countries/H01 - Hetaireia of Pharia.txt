@@ -1,0 +1,28 @@
+government = monarchy
+add_government_reform = plutocratic_reform
+government_rank = 2
+primary_culture = anm_pharian
+religion = solarian
+technology_group = eastern
+capital = 482
+
+1443.10.9 = {
+	monarch = {
+		name = "Temenos"
+		dynasty = "Thalassides"
+		birth_date = 1416.3.20
+		adm = 3
+		dip = 3
+		mil = 5
+	}
+	heir = {
+		name = "Andronikos"
+		dynasty = "Thalassides"
+		birth_date = 1431.8.2
+		death_date = 1495.1.1
+		claim = 95
+		adm = 4
+		dip = 5
+		mil = 3
+	}
+}

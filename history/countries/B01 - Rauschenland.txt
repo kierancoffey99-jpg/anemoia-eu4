@@ -1,0 +1,31 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_sambian
+religion = waltenbaum
+technology_group = western
+capital = 97
+
+1441.10.19 = {
+	monarch = {
+		name = "Glappo"
+		dynasty = "von Rauschenburg"
+		birth_date = 1411.1.8
+		adm = 4
+		dip = 1
+		mil = 5
+	}
+}
+
+1441.12.10 = {
+	heir = {
+		name = "Auktume"
+		dynasty = "von Rauschenburg"
+		birth_date = 1429.12.10
+		death_date = 1520.1.1
+		claim = 90
+		adm = 1
+		dip = 5
+		mil = 1
+	}
+}

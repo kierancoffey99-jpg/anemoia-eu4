@@ -1,0 +1,62 @@
+# The Pharian Empire (the game's HRE), v0.37.
+# Hetaireia of Pharia is emperor at the start and is meant to stay emperor.
+namespace = anm_pharia
+
+# Start: Solarian becomes the empire's official religion; loyalty of the Solarian princes and the electors
+country_event = {
+	id = anm_pharia.1
+	title = anm_pharia.1.t
+	desc = anm_pharia.1.d
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		tag = H01
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = anm_pharia.1.a
+		every_country = {
+			limit = {
+				religion = solarian
+				NOT = { tag = H01 }
+			}
+			add_opinion = { who = H01 modifier = anm_pharian_loyalty }
+		}
+		every_elector = {
+			add_opinion = { who = H01 modifier = anm_electoral_oath }
+		}
+		set_hre_religion = solarian
+		set_hre_religion_locked = yes
+		add_prestige = 50
+		add_imperial_influence = 20
+		if = {
+			limit = { is_emperor = no }
+			set_emperor = yes
+		}
+		set_country_flag = anm_pharia_setup_done
+	}
+}
+
+# Safety net: if Hetaireia ever loses the crown while it can still hold it, the crown returns to Pharia
+country_event = {
+	id = anm_pharia.2
+	title = anm_pharia.2.t
+	desc = anm_pharia.2.d
+	picture = HRE_eventPicture
+	trigger = {
+		tag = H01
+		has_country_flag = anm_pharia_setup_done
+		is_emperor = no
+		is_subject = no
+		government = monarchy
+		religion = solarian
+		hre_religion = solarian
+		hre_size = 1
+	}
+	mean_time_to_happen = { months = 1 }
+	option = {
+		name = anm_pharia.2.a
+		set_emperor = yes
+		add_prestige = 10
+	}
+}

@@ -1,0 +1,16 @@
+# Casona
+owner = I02
+controller = I02
+add_core = I02
+culture = anm_aeminan
+religion = solarian
+hre = yes
+base_tax = 3
+base_production = 2
+base_manpower = 3
+trade_goods = wool
+capital = "Casona"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

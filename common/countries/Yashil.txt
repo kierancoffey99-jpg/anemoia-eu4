@@ -1,0 +1,55 @@
+graphical_culture = muslimgfx
+
+color = { 186 140 72 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	administrative_ideas
+	quality_ideas
+	aristocracy_ideas
+	diplomatic_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+}
+
+monarch_names = {
+	"Arslan #0" = 30
+	"Bahadur #0" = 28
+	"Buga #0" = 26
+	"Chagan #0" = 24
+	"Dawlat #0" = 22
+	"Ilyas #0" = 20
+	"Isfandiyar #0" = 18
+	"Jalal #0" = 16
+	"Khalil #0" = 14
+	"Kutlug #0" = 12
+	"Mahmud #0" = 10
+	"Mansur #0" = 8
+	"Nasir #0" = 6
+	"Oghul #0" = 4
+	"Qilich #0" = 2
+	"Rustam #0" = 1
+	"Sanjar #0" = 1
+	"Shadi #0" = 1
+	"Tughril #0" = 1
+	"Ulugh #0" = 1
+}
+
+leader_names = {
+	"Burahanid" "Temagulid" "Akkentid" "Sulnabadi" "Dartepeli" "Turkandi" "Kesodagli" "Ushgulid" "Qargulid" "Balgulid" "Zariari" "Murtashid" "Ilknhanid" "Sulgulid"
+}
+
+ship_names = {
+	"Akkent" "Burrova" "Burdag" "Ilknhan" "Kesikand" "Khalgul"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

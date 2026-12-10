@@ -1,0 +1,16 @@
+# Thalousa
+owner = A02
+controller = A02
+add_core = A02
+culture = anm_osarian
+religion = lunarium
+hre = no
+base_tax = 6
+base_production = 4
+base_manpower = 2
+trade_goods = livestock
+capital = "Thalousa"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

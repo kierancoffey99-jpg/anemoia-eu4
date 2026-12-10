@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_sambian
+religion = waltenbaum
+technology_group = western
+capital = 284
+
+1437.12.2 = {
+	monarch = {
+		name = "Hermann"
+		dynasty = "von Kirsngarben"
+		birth_date = 1422.6.1
+		adm = 4
+		dip = 3
+		mil = 2
+	}
+}

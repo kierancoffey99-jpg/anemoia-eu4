@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_skalvian
+religion = waltenbaum
+technology_group = western
+capital = 404
+
+1438.12.26 = {
+	monarch = {
+		name = "Pomande"
+		dynasty = "von Lindauen"
+		birth_date = 1399.2.15
+		adm = 1
+		dip = 3
+		mil = 3
+	}
+}

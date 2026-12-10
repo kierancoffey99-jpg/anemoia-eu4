@@ -1,0 +1,18 @@
+# Ponartberg
+owner = N07
+controller = N07
+add_claim = N03
+add_core = N07
+culture = anm_nadrovian
+religion = waltenbaum
+hre = no
+base_tax = 4
+base_production = 4
+base_manpower = 3
+trade_goods = livestock
+fort_15th = yes
+capital = "Ponartberg"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

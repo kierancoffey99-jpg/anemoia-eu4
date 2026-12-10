@@ -1,0 +1,17 @@
+# Toroness
+owner = N01
+controller = N01
+add_claim = N03
+add_core = N01
+culture = anm_hrimic
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+trade_goods = fur
+capital = "Toroness"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

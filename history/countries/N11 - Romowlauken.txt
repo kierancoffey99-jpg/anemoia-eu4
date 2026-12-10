@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = waltenbaum
+technology_group = western
+capital = 300
+
+1439.8.15 = {
+	monarch = {
+		name = "Wissebor"
+		dynasty = "Diwaning"
+		birth_date = 1420.4.24
+		adm = 1
+		dip = 3
+		mil = 3
+	}
+}

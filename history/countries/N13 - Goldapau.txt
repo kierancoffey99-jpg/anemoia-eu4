@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = waltenbaum
+technology_group = western
+capital = 221
+
+1432.8.18 = {
+	monarch = {
+		name = "Nalub"
+		dynasty = "von Goldapau"
+		birth_date = 1404.6.11
+		adm = 1
+		dip = 4
+		mil = 3
+	}
+}

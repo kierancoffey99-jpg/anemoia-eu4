@@ -1,0 +1,17 @@
+# Tharogard
+owner = N08
+controller = N08
+add_claim = N03
+add_core = N08
+culture = anm_hrimic
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 3
+trade_goods = wool
+capital = "Tharogard"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

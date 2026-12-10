@@ -1,0 +1,285 @@
+northwest_cape_region = {
+	areas = {
+		northwest_cape_east_area
+		northwest_cape_west_area
+	}
+}
+
+north_lakes_region = {
+	areas = {
+		north_lakes_east_area
+		north_lakes_northeast_area
+		north_lakes_southwest_area
+		north_lakes_west_area
+	}
+}
+
+west_vale_region = {
+	areas = {
+		west_vale_central_area
+		west_vale_north_area
+		west_vale_south_area
+	}
+}
+
+north_vale_region = {
+	areas = {
+		north_vale_central_area
+		north_vale_east_area
+		north_vale_west_area
+	}
+}
+
+north_woods_region = {
+	areas = {
+		north_woods_central_area
+		north_woods_east_area
+		north_woods_west_area
+	}
+}
+
+north_highlands_region = {
+	areas = {
+		north_highlands_central_area
+		north_highlands_east_area
+		north_highlands_west_area
+	}
+}
+
+northeast_coast_region = {
+	areas = {
+		northeast_coast_central_area
+		northeast_coast_east_area
+		northeast_coast_north_area
+		northeast_coast_northeast_area
+		northeast_coast_northwest_area
+		northeast_coast_south_area
+		northeast_coast_southeast_area
+		northeast_coast_west_area
+	}
+}
+
+west_peninsula_region = {
+	areas = {
+		west_peninsula_central_area
+		west_peninsula_east_area
+		west_peninsula_north_area
+		west_peninsula_northeast_area
+		west_peninsula_northwest_area
+		west_peninsula_southeast_area
+		west_peninsula_southwest_area
+		west_peninsula_west_area
+	}
+}
+
+north_shore_region = {
+	areas = {
+		north_shore_central_area
+		north_shore_east_area
+		north_shore_west_area
+	}
+}
+
+west_lowlands_region = {
+	areas = {
+		west_lowlands_area
+	}
+}
+
+heartland_region = {
+	areas = {
+		heartland_central_area
+		heartland_east_area
+		heartland_north_area
+		heartland_southeast_area
+		heartland_west_area
+	}
+}
+
+east_lakes_region = {
+	areas = {
+		east_lakes_east_area
+		east_lakes_northeast_area
+		east_lakes_northwest_area
+		east_lakes_southwest_area
+	}
+}
+
+east_cape_region = {
+	areas = {
+		east_cape_north_area
+		east_cape_south_area
+	}
+}
+
+great_steppe_region = {
+	areas = {
+		great_steppe_central_area
+		great_steppe_north_area
+		great_steppe_northeast_area
+		great_steppe_southeast_area
+		great_steppe_west_area
+	}
+}
+
+south_desert_region = {
+	areas = {
+		south_desert_east_area
+		south_desert_northwest_area
+		south_desert_southeast_area
+		south_desert_west_area
+	}
+}
+
+south_spine_region = {
+	areas = {
+		south_spine_central_area
+		south_spine_north_area
+		south_spine_northwest_area
+		south_spine_south_area
+		south_spine_southeast_area
+	}
+}
+
+south_shore_region = {
+	areas = {
+		south_shore_north_area
+		south_shore_northwest_area
+		south_shore_south_area
+		south_shore_southeast_area
+	}
+}
+
+south_coast_region = {
+	areas = {
+		south_coast_central_area
+		south_coast_east_area
+		south_coast_north_area
+		south_coast_northeast_area
+		south_coast_northwest_area
+		south_coast_southeast_area
+		south_coast_southwest_area
+		south_coast_west_area
+	}
+}
+
+southeast_coast_region = {
+	areas = {
+		southeast_coast_central_area
+		southeast_coast_east_area
+		southeast_coast_northeast_area
+		southeast_coast_northwest_area
+		southeast_coast_south_area
+		southeast_coast_southwest_area
+		southeast_coast_west_area
+	}
+}
+
+east_highlands_region = {
+	areas = {
+		east_highlands_central_area
+		east_highlands_north_area
+		east_highlands_south_area
+	}
+}
+
+east_shore_region = {
+	areas = {
+		east_shore_central_area
+		east_shore_east_area
+		east_shore_north_area
+		east_shore_northeast_area
+		east_shore_southwest_area
+		east_shore_west_area
+	}
+}
+
+east_lowlands_region = {
+	areas = {
+		east_lowlands_central_area
+		east_lowlands_north_area
+		east_lowlands_south_area
+	}
+}
+
+east_peninsula_region = {
+	areas = {
+		east_peninsula_central_area
+		east_peninsula_east_area
+		east_peninsula_north_area
+		east_peninsula_south_area
+		east_peninsula_southwest_area
+	}
+}
+
+northland_lakes_region = {
+	areas = {
+		northland_lakes_area
+	}
+}
+
+inland_sea_region = {
+	areas = {
+		west_inland_sea_area
+		north_inland_sea_area
+		central_inland_sea_area
+		south_gulf_area
+		narrows_area
+		east_basin_area
+	}
+}
+
+north_ocean_region = {
+	areas = {
+		northeast_coast_waters_west_area
+		deep_north_ocean_area
+		north_lakes_waters_area
+		far_north_ocean_area
+	}
+}
+
+south_ocean_region = {
+	areas = {
+		south_desert_waters_area
+		great_steppe_waters_east_area
+		deep_south_ocean_area
+		south_coast_waters_area
+		southeast_coast_waters_west_area
+	}
+}
+
+east_ocean_region = {
+	areas = {
+		northeast_coast_waters_east_area
+		east_peninsula_waters_area
+		deep_east_ocean_area
+		southeast_coast_waters_east_area
+		far_east_ocean_northwest_area
+		far_east_ocean_northeast_area
+		far_east_ocean_central_area
+		far_east_ocean_southwest_area
+		far_east_ocean_south_area
+		far_east_ocean_southeast_area
+		far_east_ocean_east_area
+	}
+}
+
+west_ocean_region = {
+	areas = {
+		deep_west_ocean_area
+		great_steppe_waters_west_area
+		west_peninsula_waters_north_area
+		west_peninsula_waters_south_area
+		northwest_cape_waters_area
+		far_west_ocean_southeast_area
+		far_west_ocean_southwest_area
+		far_west_ocean_south_area
+		far_west_ocean_north_area
+		far_west_ocean_northwest_area
+		far_west_ocean_central_area
+		far_west_ocean_northeast_area
+	}
+}
+
+random_new_world_region = {
+}

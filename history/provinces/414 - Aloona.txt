@@ -1,0 +1,16 @@
+# Aloona
+owner = I03
+controller = I03
+add_core = I03
+culture = anm_aeminan
+religion = solarian
+hre = yes
+base_tax = 3
+base_production = 2
+base_manpower = 3
+trade_goods = wool
+capital = "Aloona"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

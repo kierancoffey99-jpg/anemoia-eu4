@@ -1,0 +1,33 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_tyeentine
+add_accepted_culture = anm_pharian
+religion = solarian
+technology_group = western
+capital = 157
+elector = yes
+
+1442.5.28 = {
+	monarch = {
+		name = "Nuno"
+		dynasty = "de Tyeento"
+		birth_date = 1418.1.6
+		adm = 2
+		dip = 3
+		mil = 1
+	}
+}
+
+1442.4.27 = {
+	heir = {
+		name = "Ordono"
+		dynasty = "de Tyeento"
+		birth_date = 1437.4.27
+		death_date = 1520.1.1
+		claim = 90
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}

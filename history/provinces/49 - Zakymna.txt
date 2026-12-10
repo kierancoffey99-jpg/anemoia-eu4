@@ -1,0 +1,18 @@
+# Zakymna
+owner = H07
+controller = H07
+add_core = H07
+add_core = H01
+culture = anm_pharian
+religion = solarian
+hre = yes
+base_tax = 5
+base_production = 8
+base_manpower = 4
+trade_goods = wool
+fort_15th = yes
+capital = "Zakymna"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

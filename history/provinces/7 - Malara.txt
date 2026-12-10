@@ -1,0 +1,18 @@
+# Malara
+owner = H08
+controller = H08
+add_core = H08
+add_core = H01
+culture = anm_pharian
+religion = solarian
+hre = yes
+base_tax = 3
+base_production = 5
+base_manpower = 2
+trade_goods = salt
+fort_15th = yes
+capital = "Malara"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

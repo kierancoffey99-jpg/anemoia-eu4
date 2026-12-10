@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_ushgari
+religion = cthonic
+technology_group = nomad_group
+capital = 192
+
+1442.7.1 = {
+	monarch = {
+		name = "Sanjar"
+		dynasty = "Yarkandi"
+		birth_date = 1398.9.26
+		adm = 5
+		dip = 2
+		mil = 3
+	}
+}

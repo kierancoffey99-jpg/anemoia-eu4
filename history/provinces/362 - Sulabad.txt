@@ -1,0 +1,19 @@
+# Sulabad
+owner = S09
+controller = S09
+add_claim = S08
+add_core = S09
+culture = anm_ushgari
+religion = cthonic
+hre = no
+base_tax = 5
+base_production = 5
+base_manpower = 6
+trade_goods = silk
+fort_15th = yes
+capital = "Sulabad"
+is_city = yes
+center_of_trade = 1
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

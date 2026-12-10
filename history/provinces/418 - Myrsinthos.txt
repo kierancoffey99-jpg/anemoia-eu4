@@ -1,0 +1,18 @@
+# Myrsinthos
+owner = H05
+controller = H05
+add_core = H05
+add_core = H01
+culture = anm_kyrenthian
+religion = solarian
+hre = yes
+base_tax = 5
+base_production = 8
+base_manpower = 4
+trade_goods = wine
+fort_15th = yes
+capital = "Myrsinthos"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

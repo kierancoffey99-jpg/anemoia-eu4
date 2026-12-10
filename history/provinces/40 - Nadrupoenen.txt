@@ -1,0 +1,16 @@
+# Nadrupoenen
+owner = B13
+controller = B13
+add_core = B13
+culture = anm_nadrovian
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+trade_goods = grain
+capital = "Nadrupoenen"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

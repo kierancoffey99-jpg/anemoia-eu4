@@ -1,0 +1,13 @@
+# Anemoia casus belli
+anm_cb_reconquest_of_the_march = {
+	is_triggered_only = yes
+	valid_for_subject = no
+	war_goal = anm_reconquest_of_the_march
+}
+
+# Given by the Rise of a Dark Jinn to the possessed realm against its non-Cthonic neighbours (20 years)
+anm_cb_jinn_hunger = {
+	is_triggered_only = yes
+	valid_for_subject = no
+	war_goal = anm_jinn_hunger
+}

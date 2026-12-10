@@ -1,0 +1,46 @@
+north_superregion = {
+	northwest_cape_region
+	north_lakes_region
+	west_vale_region
+	north_vale_region
+	north_woods_region
+	north_highlands_region
+	northeast_coast_region
+	west_peninsula_region
+	north_shore_region
+	west_lowlands_region
+	heartland_region
+	east_lakes_region
+	east_cape_region
+	northland_lakes_region
+}
+
+south_superregion = {
+	great_steppe_region
+	south_desert_region
+	south_spine_region
+}
+
+east_superregion = {
+	south_shore_region
+	south_coast_region
+	southeast_coast_region
+	east_highlands_region
+	east_shore_region
+	east_lowlands_region
+	east_peninsula_region
+}
+
+inland_sea_superregion = {
+	inland_sea_region
+}
+
+outer_ocean_superregion = {
+	north_ocean_region
+	south_ocean_region
+	east_ocean_region
+	west_ocean_region
+}
+
+new_world_superregion = {
+}

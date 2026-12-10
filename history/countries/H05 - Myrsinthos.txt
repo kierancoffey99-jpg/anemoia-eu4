@@ -1,0 +1,18 @@
+government = republic
+add_government_reform = merchants_reform
+government_rank = 1
+primary_culture = anm_kyrenthian
+religion = solarian
+technology_group = eastern
+capital = 418
+
+1441.10.7 = {
+	monarch = {
+		name = "Iasos"
+		dynasty = "Myrsinthides"
+		birth_date = 1416.1.14
+		adm = 1
+		dip = 4
+		mil = 1
+	}
+}

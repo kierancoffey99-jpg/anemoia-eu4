@@ -1,0 +1,55 @@
+graphical_culture = westerngfx
+
+color = { 84 166 102 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	maritime_ideas
+	trade_ideas
+	innovativeness_ideas
+	naval_ideas
+	economic_ideas
+	diplomatic_ideas
+	defensive_ideas
+	quality_ideas
+}
+
+monarch_names = {
+	"Aodhan #0" = 30
+	"Bran #0" = 28
+	"Cathal #0" = 26
+	"Ciaran #0" = 24
+	"Diarmaid #0" = 22
+	"Eochaid #0" = 20
+	"Fiachra #0" = 18
+	"Fionn #0" = 16
+	"Lorcan #0" = 14
+	"Niall #0" = 12
+	"Oisin #0" = 10
+	"Ronan #0" = 8
+	"Ruadhan #0" = 6
+	"Senan #0" = 4
+	"Tadhg #0" = 2
+	"Cormac #0" = 1
+	"Conaire #0" = 1
+	"Dallan #0" = 1
+	"Eoghan #0" = 1
+	"Faolan #0" = 1
+}
+
+leader_names = {
+	"Vaelorin" "Caeldris" "Sylvaran" "Thalorien" "Elandris" "Faelwyn" "Starbough" "Dawnleaf" "Silverbrook" "Moonvale" "Ithrael" "Nellith" "Aelinor" "Mistwood"
+}
+
+ship_names = {
+	"Silverleaf" "Moonwake" "Starbough" "Dawnsong" "Glimmerwave" "Elandris" "Lunarel" "Faewind" "Mistrunner" "Aelion"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

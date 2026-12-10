@@ -1,0 +1,17 @@
+# Traklauken
+owner = B06
+controller = B06
+add_core = B06
+add_core = H01
+culture = anm_skalvian
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+trade_goods = salt
+capital = "Traklauken"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

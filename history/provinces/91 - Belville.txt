@@ -1,0 +1,17 @@
+# Belville
+owner = H09
+controller = H09
+add_core = H09
+culture = anm_pharian
+religion = solarian
+hre = yes
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = livestock
+fort_15th = yes
+capital = "Belville"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

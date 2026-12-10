@@ -1,0 +1,16 @@
+# Insterburg
+owner = B02
+controller = B02
+add_core = B02
+culture = anm_sambian
+religion = solarian
+hre = yes
+base_tax = 2
+base_production = 2
+base_manpower = 2
+trade_goods = fur
+capital = "Insterburg"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

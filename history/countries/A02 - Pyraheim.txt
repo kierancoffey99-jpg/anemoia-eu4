@@ -1,0 +1,23 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_osarian
+add_accepted_culture = anm_wisigaud
+historical_friend = A03
+historical_friend = A04
+historical_friend = S08
+historical_rival = A01
+religion = lunarium
+technology_group = western
+capital = 508
+
+1437.11.8 = {
+	monarch = {
+		name = "Ottmar"
+		dynasty = "von Brandt"
+		birth_date = 1409.2.3
+		adm = 3
+		dip = 2
+		mil = 4
+	}
+}

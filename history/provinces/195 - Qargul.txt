@@ -1,0 +1,18 @@
+# Qargul
+owner = S05
+controller = S05
+add_claim = S08
+add_core = S05
+add_core = S08
+culture = anm_burahani
+religion = cthonic
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 3
+trade_goods = wool
+capital = "Qargul"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

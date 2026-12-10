@@ -1,0 +1,16 @@
+# Tyrossa
+owner = I01
+controller = I01
+add_core = I01
+culture = anm_pharian
+religion = solarian
+hre = yes
+base_tax = 5
+base_production = 4
+base_manpower = 3
+trade_goods = grain
+capital = "Tyrossa"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

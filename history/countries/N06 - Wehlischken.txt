@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = waltenbaum
+technology_group = western
+capital = 377
+
+1431.11.26 = {
+	monarch = {
+		name = "Diwan"
+		dynasty = "von Dirschkaim"
+		birth_date = 1411.11.28
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}

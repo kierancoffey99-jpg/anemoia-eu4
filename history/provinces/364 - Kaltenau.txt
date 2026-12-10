@@ -1,0 +1,18 @@
+# Kaltenau
+owner = B02
+controller = B02
+add_core = B02
+culture = anm_sambian
+religion = solarian
+hre = yes
+base_tax = 7
+base_production = 12
+base_manpower = 5
+trade_goods = grain
+fort_15th = yes
+capital = "Kaltenau"
+is_city = yes
+center_of_trade = 1
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

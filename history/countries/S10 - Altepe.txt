@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_ushgari
+religion = cthonic
+technology_group = nomad_group
+capital = 342
+
+1432.2.28 = {
+	monarch = {
+		name = "Oghul"
+		dynasty = "Ilknhanid"
+		birth_date = 1414.3.19
+		adm = 2
+		dip = 1
+		mil = 5
+	}
+}

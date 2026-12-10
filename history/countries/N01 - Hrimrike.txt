@@ -1,0 +1,31 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_hrimic
+religion = waltenbaum
+technology_group = western
+capital = 71
+
+1440.12.25 = {
+	monarch = {
+		name = "Leif"
+		dynasty = "Skarving"
+		birth_date = 1398.6.6
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}
+
+1440.12.18 = {
+	heir = {
+		name = "Bjarni"
+		dynasty = "Skarving"
+		birth_date = 1436.12.18
+		death_date = 1520.1.1
+		claim = 90
+		adm = 1
+		dip = 3
+		mil = 3
+	}
+}

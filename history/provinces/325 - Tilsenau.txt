@@ -1,0 +1,18 @@
+# Tilsenau
+owner = B07
+controller = B07
+add_claim = N03
+add_core = B07
+culture = anm_skalvian
+religion = waltenbaum
+hre = no
+base_tax = 5
+base_production = 8
+base_manpower = 4
+trade_goods = wool
+fort_15th = yes
+capital = "Tilsenau"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

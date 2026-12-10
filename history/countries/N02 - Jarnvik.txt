@@ -1,0 +1,31 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_jarnish
+religion = waltenbaum
+technology_group = western
+capital = 29
+
+1431.3.25 = {
+	monarch = {
+		name = "Knut"
+		dynasty = "Grimung"
+		birth_date = 1408.11.17
+		adm = 5
+		dip = 2
+		mil = 2
+	}
+}
+
+1431.12.22 = {
+	heir = {
+		name = "Asmund"
+		dynasty = "Grimung"
+		birth_date = 1430.12.22
+		death_date = 1520.1.1
+		claim = 90
+		adm = 4
+		dip = 1
+		mil = 2
+	}
+}

@@ -1,0 +1,17 @@
+# Pillehlen
+owner = H01
+controller = H01
+add_core = H01
+culture = anm_skalvian
+religion = waltenbaum
+hre = yes
+base_tax = 4
+base_production = 7
+base_manpower = 3
+trade_goods = grain
+fort_15th = yes
+capital = "Pillehlen"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

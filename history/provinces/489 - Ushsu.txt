@@ -1,0 +1,18 @@
+# Ushsu
+owner = S07
+controller = S07
+add_claim = S08
+add_core = S07
+add_core = S08
+culture = anm_sulnabadi
+religion = cthonic
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+trade_goods = livestock
+capital = "Ushsu"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

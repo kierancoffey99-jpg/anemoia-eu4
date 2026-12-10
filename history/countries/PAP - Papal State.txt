@@ -1,0 +1,7 @@
+government = theocracy
+add_government_reform = papacy_reform
+government_rank = 1
+primary_culture = anm_pharian
+religion = catholic
+technology_group = western
+capital = 482

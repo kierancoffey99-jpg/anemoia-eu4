@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_ushgari
+religion = cthonic
+technology_group = nomad_group
+capital = 362
+
+1439.2.11 = {
+	monarch = {
+		name = "Kutlug"
+		dynasty = "Sulabadi"
+		birth_date = 1409.9.6
+		adm = 1
+		dip = 5
+		mil = 3
+	}
+}

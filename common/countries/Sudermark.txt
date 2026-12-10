@@ -1,0 +1,55 @@
+graphical_culture = westerngfx
+
+color = { 150 40 92 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	administrative_ideas
+	quality_ideas
+	aristocracy_ideas
+	diplomatic_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+}
+
+monarch_names = {
+	"Konrad #0" = 30
+	"Leopold #0" = 28
+	"Albrecht #0" = 26
+	"Lothar #0" = 24
+	"Siegmar #0" = 22
+	"Ottmar #0" = 20
+	"Reinhold #0" = 18
+	"Waldemar #0" = 16
+	"Friedric #0" = 14
+	"Ulrich #0" = 12
+	"Eckhart #0" = 10
+	"Gerhard #0" = 8
+	"Hartmut #0" = 6
+	"Dietrich #0" = 4
+	"Wolfram #0" = 2
+	"Bernhard #0" = 1
+	"Rupert #0" = 1
+	"Anselm #0" = 1
+	"Kasimir #0" = 1
+	"Emeric #0" = 1
+}
+
+leader_names = {
+	"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath" "Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg" "Pyrhausen"
+}
+
+ship_names = {
+	"Altberg" "Rachingo" "Drachengau" "Eberasco" "Ansaga" "Gaudona" "Adlereuth" "Hirschstein" "Ansengo" "Ansanes" "Muehldorf" "Garibona"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

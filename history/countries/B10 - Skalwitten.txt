@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_sambian
+religion = waltenbaum
+technology_group = western
+capital = 220
+
+1439.12.26 = {
+	monarch = {
+		name = "Glappo"
+		dynasty = "von Skalwitten"
+		birth_date = 1422.11.17
+		adm = 1
+		dip = 2
+		mil = 4
+	}
+}

@@ -1,0 +1,16 @@
+# Caliento
+owner = I01
+controller = I01
+add_core = I01
+culture = anm_tyeentine
+religion = solarian
+hre = yes
+base_tax = 2
+base_production = 2
+base_manpower = 3
+trade_goods = copper
+capital = "Caliento"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

@@ -1,0 +1,18 @@
+# Brosund
+owner = N09
+controller = N09
+add_claim = N03
+add_core = N09
+culture = anm_hrimic
+religion = waltenbaum
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 3
+trade_goods = fur
+fort_15th = yes
+capital = "Brosund"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

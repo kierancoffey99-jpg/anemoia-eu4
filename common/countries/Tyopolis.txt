@@ -1,0 +1,55 @@
+graphical_culture = westerngfx
+
+color = { 186 132 36 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	administrative_ideas
+	quality_ideas
+	aristocracy_ideas
+	diplomatic_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+}
+
+monarch_names = {
+	"Alfonso #0" = 30
+	"Rodrigo #0" = 28
+	"Fernando #0" = 26
+	"Sancho #0" = 24
+	"Ramiro #0" = 22
+	"Garcia #0" = 20
+	"Pelayo #0" = 18
+	"Bermudo #0" = 16
+	"Ordono #0" = 14
+	"Nuno #0" = 12
+	"Gonzalo #0" = 10
+	"Diego #0" = 8
+	"Lope #0" = 6
+	"Mendo #0" = 4
+	"Tello #0" = 2
+	"Vasco #0" = 1
+	"Jaime #0" = 1
+	"Pedro #0" = 1
+	"Enrique #0" = 1
+	"Aemilio #0" = 1
+}
+
+leader_names = {
+	"de Tyeento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Aeminez" "Tyrossez" "de Palara" "de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez"
+}
+
+ship_names = {
+	"Tyopolis" "Alonosa" "Lyrona" "Alento" "Velissa" "Wargenischken" "Dorosa" "Calenza"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

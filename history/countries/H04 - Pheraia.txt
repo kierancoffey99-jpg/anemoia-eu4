@@ -1,0 +1,18 @@
+government = republic
+add_government_reform = oligarchy_reform
+government_rank = 1
+primary_culture = anm_kyrenthian
+religion = solarian
+technology_group = eastern
+capital = 36
+
+1442.2.18 = {
+	monarch = {
+		name = "Tlepolemos"
+		dynasty = "Pheraides"
+		birth_date = 1419.10.26
+		adm = 1
+		dip = 5
+		mil = 1
+	}
+}

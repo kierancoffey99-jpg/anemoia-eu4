@@ -1,0 +1,16 @@
+# Romowitten
+owner = B05
+controller = B05
+add_core = B05
+culture = anm_nadrovian
+religion = waltenbaum
+hre = no
+base_tax = 4
+base_production = 3
+base_manpower = 3
+trade_goods = grain
+capital = "Romowitten"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

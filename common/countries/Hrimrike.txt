@@ -1,0 +1,55 @@
+graphical_culture = westerngfx
+
+color = { 80 102 148 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	administrative_ideas
+	quality_ideas
+	aristocracy_ideas
+	diplomatic_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+}
+
+monarch_names = {
+	"Ragnvald #0" = 30
+	"Eirik #0" = 28
+	"Haakon #0" = 26
+	"Sigurd #0" = 24
+	"Thorvald #0" = 22
+	"Hallstein #0" = 20
+	"Ulf #0" = 18
+	"Bjarni #0" = 16
+	"Arnfinn #0" = 14
+	"Kolbein #0" = 12
+	"Gunnar #0" = 10
+	"Halvard #0" = 8
+	"Ketil #0" = 6
+	"Orm #0" = 4
+	"Sveinn #0" = 2
+	"Thorgeir #0" = 1
+	"Asmund #0" = 1
+	"Hrafn #0" = 1
+	"Ingvar #0" = 1
+	"Leif #0" = 1
+}
+
+leader_names = {
+	"Hrimung" "Skarving" "Frostung" "Ravnung" "Hallvardung" "af Isfjell" "Bergung" "Haukung" "af Jarnside" "af Stormfjell" "Ulving" "af Sjoborg" "Eikung" "af Bjornstad"
+}
+
+ship_names = {
+	"Skorholm" "Hrimvold" "Svalby" "Toroness" "Kjelstad" "Halgard" "Skorrmark" "Askvik" "Hrimovik" "Askvold" "Ravgard"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

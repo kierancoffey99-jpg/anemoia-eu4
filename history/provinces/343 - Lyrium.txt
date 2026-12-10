@@ -1,0 +1,16 @@
+# Lyrium
+owner = I01
+controller = I01
+add_core = I01
+culture = anm_pharian
+religion = solarian
+hre = yes
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = wool
+capital = "Lyrium"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

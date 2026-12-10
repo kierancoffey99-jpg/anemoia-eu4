@@ -1,0 +1,45 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_sulnabadi
+religion = cthonic
+technology_group = nomad_group
+capital = 147
+historical_friend = A02
+
+1440.1.1 = {
+	monarch = {
+		name = "Tughril"
+		dynasty = "Karakentid"
+		birth_date = 1416.4.9
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}
+
+1440.1.2 = {
+	heir = {
+		name = "Arslan"
+		monarch_name = "Arslan I"
+		dynasty = "Karakentid"
+		birth_date = 1436.2.17
+		death_date = 1520.1.1
+		claim = 95
+		adm = 4
+		dip = 4
+		mil = 5
+	}
+}
+
+1444.1.1 = {
+	leader = {
+		name = "Ulugh Bahadur"
+		type = general
+		fire = 3
+		shock = 5
+		manuever = 4
+		siege = 1
+		death_date = 1485.1.1
+	}
+}

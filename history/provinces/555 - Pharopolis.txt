@@ -1,0 +1,16 @@
+# Pharopolis
+owner = H06
+controller = H06
+add_core = H06
+culture = anm_kyrenthian
+religion = solarian
+hre = yes
+base_tax = 2
+base_production = 1
+base_manpower = 2
+trade_goods = copper
+capital = "Pharopolis"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

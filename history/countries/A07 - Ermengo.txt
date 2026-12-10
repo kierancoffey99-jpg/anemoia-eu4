@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_ostrogaud
+religion = lunarium
+technology_group = western
+capital = 83
+
+1440.5.23 = {
+	monarch = {
+		name = "Leovigild"
+		dynasty = "von Ermengo"
+		birth_date = 1409.2.2
+		adm = 4
+		dip = 4
+		mil = 4
+	}
+}

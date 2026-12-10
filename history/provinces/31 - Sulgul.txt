@@ -1,0 +1,19 @@
+# Sulgul
+owner = S11
+controller = S11
+add_claim = S08
+add_core = S11
+add_core = S08
+culture = anm_sulnabadi
+religion = cthonic
+hre = no
+base_tax = 5
+base_production = 7
+base_manpower = 4
+trade_goods = cotton
+fort_15th = yes
+capital = "Sulgul"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

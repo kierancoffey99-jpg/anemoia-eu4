@@ -1,0 +1,723 @@
+province;red;green;blue;x;x
+1;196;122;166;Nerholm;x
+2;149;113;188;Italoia;x
+3;107;163;121;Palaris;x
+4;204;59;234;Halheim;x
+5;73;42;162;Grimberg;x
+6;52;98;79;Qarogul;x
+7;176;141;203;Ardton;x
+8;59;246;134;Rosville;x
+9;238;166;99;Zanina;x
+10;21;219;227;Sarnina;x
+11;125;220;171;Flaona;x
+12;126;120;133;Akkent;x
+13;232;69;169;Tyopolis;x
+14;151;111;193;Zanano;x
+15;104;129;9;Tharesund;x
+16;75;213;8;Avernange;x
+17;215;132;155;Torby;x
+18;92;90;217;Halvold;x
+19;200;42;78;Flanaris;x
+20;122;142;196;Ulfgard;x
+21;156;121;193;Valley;x
+22;171;201;61;Velona;x
+23;170;76;165;Wyville;x
+24;57;41;30;Pharium;x
+25;38;184;20;Skorholm;x
+26;177;221;119;Eyaberg;x
+27;164;138;51;Lanais;x
+28;243;214;77;Terano;x
+29;51;53;61;Morholm;x
+30;246;47;18;Tyento;x
+31;102;35;216;Sulgul;x
+32;138;164;119;Grimheim;x
+33;29;89;167;Ardwick;x
+34;238;164;236;Avermere;x
+35;133;104;176;Belidun;x
+36;42;83;95;Casano;x
+37;30;133;47;Aemissa;x
+38;215;101;92;Karosar;x
+39;148;144;210;Zarear;x
+40;211;232;105;Torholm;x
+41;17;128;76;Rosnais;x
+42;192;246;26;Turkul;x
+43;88;188;235;Casossa;x
+44;200;224;223;Penebrook;x
+45;123;190;222;Halberg;x
+46;17;28;144;Averaoc;x
+47;109;124;50;Calera;x
+48;26;137;38;Calella;x
+49;96;64;55;Pharara;x
+50;121;203;67;Paloaris;x
+51;49;104;60;Pendun;x
+52;183;85;106;Ilkakul;x
+53;225;129;200;Eyvik;x
+54;224;241;100;Burrova;x
+55;30;91;114;Lanoc;x
+56;92;127;123;Alopolis;x
+57;236;139;100;Khalkand;x
+58;50;110;63;Fjordal;x
+59;166;239;156;Lisaais;x
+60;67;221;106;Sararis;x
+61;79;129;75;Ushgul;x
+62;76;110;116;Beloc;x
+63;247;151;172;Dunoc;x
+64;188;213;182;Ardville;x
+65;37;63;118;Burdag;x
+66;149;218;88;Zanium;x
+67;30;26;226;Sular;x
+68;50;102;89;Skorvik;x
+69;238;171;239;Flaella;x
+70;132;26;117;Burgul;x
+71;29;182;125;Hrimvold;x
+72;228;131;32;Flaano;x
+73;210;134;9;Glenbrook;x
+74;164;246;225;Dunemont;x
+75;51;199;164;Glenance;x
+76;221;61;68;Rosford;x
+77;176;140;228;Svalby;x
+78;41;229;148;Ordikand;x
+79;187;202;152;Nerstad;x
+80;194;123;116;Askheim;x
+81;9;83;86;Neroium;x
+82;117;211;247;Alossa;x
+83;143;134;126;Aemoaris;x
+84;234;128;147;Lisbrook;x
+85;105;95;160;Cordun;x
+86;93;109;109;Lisac;x
+87;172;132;11;Lanange;x
+88;108;214;106;Tharngard;x
+89;135;51;165;Tharvik;x
+90;136;41;46;Belmont;x
+91;21;141;15;Belville;x
+92;84;90;150;Aemera;x
+93;212;66;54;Zanissa;x
+94;115;95;222;Italoano;x
+95;152;118;22;Saria;x
+96;86;208;79;Velenza;x
+97;197;137;8;Eyholm;x
+98;235;26;158;Carrange;x
+99;145;224;201;Cormere;x
+100;95;123;23;Vinness;x
+101;216;26;42;Casiano;x
+102;50;239;175;Sarano;x
+103;205;95;67;Zanona;x
+104;157;146;110;Alano;x
+105;146;140;50;Darrkand;x
+106;102;227;65;Valton;x
+107;204;130;85;Aemaia;x
+108;32;100;12;Marimont;x
+109;73;207;86;Rosance;x
+110;10;163;209;Kjelrby;x
+111;108;104;137;Neriholm;x
+112;76;225;173;Kerange;x
+113;77;60;232;Pharrara;x
+114;178;50;83;Sarara;x
+115;210;135;46;Nerara;x
+116;93;224;196;Caseara;x
+117;61;126;82;Fjorlund;x
+118;9;136;229;Palossa;x
+119;219;30;149;Svalberg;x
+120;177;97;21;Vinolund;x
+121;128;20;45;Fjorness;x
+122;55;224;49;Brandun;x
+123;168;27;247;Dunmont;x
+124;210;207;80;Shartepe;x
+125;139;44;143;Ordkand;x
+126;146;37;178;Calossa;x
+127;241;189;14;Toroness;x
+128;233;102;109;Wywick;x
+129;46;105;236;Lyrella;x
+130;19;110;189;Trenance;x
+131;31;13;10;Neropolis;x
+132;93;74;31;Temar;x
+133;208;111;98;Tyina;x
+134;85;104;201;Brodal;x
+135;243;79;207;Turyar;x
+136;162;141;44;Wymont;x
+137;54;120;95;Maraais;x
+138;119;159;171;Morvik;x
+139;184;237;152;Laneoc;x
+140;114;139;159;Cirossa;x
+141;232;157;155;Sarissa;x
+142;23;198;100;Svalrheim;x
+143;153;132;153;Halness;x
+144;169;44;94;Flaento;x
+145;151;147;184;Aemina;x
+146;63;106;192;Tharvold;x
+147;79;57;170;Murtash;x
+148;152;133;196;Cirano;x
+149;89;167;128;Aemoopolis;x
+150;143;140;73;Aemrossa;x
+151;20;150;111;Flaia;x
+152;235;114;48;Flaium;x
+153;40;178;130;Palissa;x
+154;165;23;219;Marnoc;x
+155;120;65;36;Mesossa;x
+156;44;111;195;Escaac;x
+157;194;120;245;Tyeento;x
+158;70;75;84;Ulfholm;x
+159;118;115;182;Velera;x
+160;188;172;49;Corwick;x
+161;191;111;44;Pharano;x
+162;185;149;59;Nerfjord;x
+163;54;50;112;Ulfrstad;x
+164;133;16;106;Flaeenza;x
+165;77;161;56;Ardnange;x
+166;12;39;149;Murokent;x
+167;172;26;79;Lanton;x
+168;94;172;101;Branmere;x
+169;231;39;176;Rosewick;x
+170;211;229;246;Liston;x
+171;68;140;88;Baldag;x
+172;247;181;116;Nerness;x
+173;129;211;182;Palina;x
+174;129;219;137;Ardomere;x
+175;141;53;53;Turdag;x
+176;50;83;116;Vinberg;x
+177;84;150;221;Sigrsund;x
+178;244;142;44;Italento;x
+179;99;83;64;Glenford;x
+180;72;137;190;Kerley;x
+181;88;127;15;Balgul;x
+182;220;124;41;Morvold;x
+183;56;59;152;Branoc;x
+184;219;34;247;Escais;x
+185;34;36;24;Zarrhan;x
+186;191;92;60;Darkent;x
+187;44;66;186;Kesodag;x
+188;243;245;139;Burikul;x
+189;168;124;152;Wyton;x
+190;225;28;70;Svalosund;x
+191;102;218;181;Sigvik;x
+192;208;164;158;Ilknhan;x
+193;177;75;150;Carley;x
+194;207;51;158;Lyrona;x
+195;177;151;140;Qargul;x
+196;192;122;215;Casoopolis;x
+197;170;135;190;Shardag;x
+198;108;106;30;Carton;x
+199;53;132;114;Averdun;x
+200;136;153;101;Mesano;x
+201;183;193;238;Caliento;x
+202;104;225;50;Wyaton;x
+203;136;182;138;Balsu;x
+204;107;18;135;Grimfjord;x
+205;18;139;123;Belbrook;x
+206;34;209;46;Wyoange;x
+207;77;136;71;Terara;x
+208;73;78;181;Italina;x
+209;22;218;14;Trewick;x
+210;52;152;185;Sigheim;x
+211;244;166;91;Dunimere;x
+212;60;74;28;Escton;x
+213;52;8;122;Penmere;x
+214;201;91;231;Lisais;x
+215;232;43;243;Lyrenza;x
+216;113;123;237;Coramere;x
+217;105;33;165;Coroc;x
+218;230;177;89;Phararis;x
+219;58;81;181;Escmere;x
+220;175;111;221;Skordal;x
+221;43;216;90;Eyberg;x
+222;32;27;31;Vinby;x
+223;102;149;243;Daretepe;x
+224;149;54;199;Penemere;x
+225;168;50;59;Penange;x
+226;72;220;239;Penac;x
+227;193;74;55;Rosdun;x
+228;187;222;120;Escac;x
+229;58;38;118;Italissa;x
+230;26;220;58;Sarium;x
+231;31;96;143;Svalstad;x
+232;51;84;60;Turkent;x
+233;95;136;73;Carmont;x
+234;211;247;235;Kjelstad;x
+235;131;86;9;Zariar;x
+236;204;53;149;Ardbrook;x
+237;99;182;106;Grimvik;x
+238;231;194;221;Glenais;x
+239;216;132;140;Ordgul;x
+240;36;54;194;Tredun;x
+241;29;201;176;Burabad;x
+242;85;67;168;Kjelnby;x
+243;184;17;80;Beleais;x
+244;86;104;192;Caramont;x
+245;225;188;154;Liswick;x
+246;20;64;190;Nerium;x
+247;120;96;95;Cardun;x
+248;124;90;80;Alento;x
+249;107;201;101;Carodun;x
+250;209;133;203;Cirento;x
+251;220;169;75;Carais;x
+252;204;182;184;Morrholm;x
+253;201;132;120;Ilkyar;x
+254;243;171;78;Dartepe;x
+255;133;108;85;Muryar;x
+256;88;13;105;Alrissa;x
+257;90;95;190;Palrina;x
+258;61;188;82;Valance;x
+259;46;64;34;Zanera;x
+260;196;23;90;Ulfsund;x
+261;167;183;188;Wymere;x
+262;104;101;104;Osia;x
+263;224;171;34;Zartepe;x
+264;174;198;35;Lyrina;x
+265;229;106;234;Calaium;x
+266;24;185;123;Flaara;x
+267;166;52;175;Nerby;x
+268;147;122;118;Halstad;x
+269;43;167;154;Lyrera;x
+270;147;44;198;Dunaford;x
+271;18;112;29;Skorberg;x
+272;72;42;108;Zanossa;x
+273;149;189;242;Svalovold;x
+274;92;173;172;Yarkand;x
+275;218;112;51;Keskand;x
+276;233;229;90;Flarento;x
+277;179;121;71;Escdun;x
+278;210;85;49;Italiano;x
+279;117;51;168;Saropolis;x
+280;118;34;231;Lismere;x
+281;186;223;230;Svalholm;x
+282;59;19;141;Neroona;x
+283;184;114;119;Halgard;x
+284;224;234;84;Hrimnness;x
+285;38;14;82;Velissa;x
+286;71;59;222;Alaris;x
+287;97;98;148;Kjelgard;x
+288;46;213;177;Caliissa;x
+289;210;84;228;Ulfberg;x
+290;193;230;94;Marabrook;x
+291;23;12;179;Lisnford;x
+292;58;30;234;Belrance;x
+293;182;221;191;Grimby;x
+294;81;38;203;Kerac;x
+295;77;220;88;Marance;x
+296;234;9;58;Averac;x
+297;146;119;238;Maroc;x
+298;123;52;51;Eyofjord;x
+299;241;120;13;Alia;x
+300;182;27;9;Sigholm;x
+301;129;229;198;Ushdag;x
+302;82;66;197;Glenange;x
+303;64;88;38;Wyac;x
+304;237;246;147;Branton;x
+305;224;35;148;Dunbrook;x
+306;125;209;44;Mareley;x
+307;47;230;81;Corrdun;x
+308;29;51;107;Lanoais;x
+309;229;54;137;Hrimgard;x
+310;120;211;190;Dunidun;x
+311;209;221;171;Caloento;x
+312;183;102;148;Pharera;x
+313;89;16;90;Ulfby;x
+314;192;48;239;Lisrmont;x
+315;124;72;124;Rosbrook;x
+316;165;153;212;Flaissa;x
+317;156;68;110;Alella;x
+318;61;215;41;Treton;x
+319;46;141;47;Carwick;x
+320;13;247;113;Tyenza;x
+321;196;93;55;Sarossa;x
+322;150;104;83;Eymark;x
+323;228;199;44;Branowick;x
+324;157;22;216;Brolund;x
+325;71;129;167;Lanville;x
+326;126;162;41;Aemossa;x
+327;87;211;168;Landun;x
+328;192;168;65;Lisaange;x
+329;233;76;227;Branemere;x
+330;194;141;141;Ardmont;x
+331;111;148;134;Karkul;x
+332;233;153;94;Skorrmark;x
+333;123;56;139;Avernais;x
+334;237;22;80;Lisance;x
+335;150;189;226;Belance;x
+336;158;218;239;Velopolis;x
+337;66;157;187;Buryar;x
+338;60;184;241;Ardndun;x
+339;59;184;92;Kerais;x
+340;101;62;198;Palenza;x
+341;171;66;197;Valais;x
+342;44;129;76;Temagul;x
+343;93;222;169;Lyrium;x
+344;185;40;154;Lyropolis;x
+345;139;54;168;Tharestad;x
+346;137;242;166;Bromark;x
+347;214;143;137;Hrimamark;x
+348;67;54;234;Treford;x
+349;223;52;71;Murtepe;x
+350;246;109;85;Glenmere;x
+351;167;151;73;Askvik;x
+352;223;205;90;Aemiera;x
+353;195;34;15;Suldag;x
+354;76;209;189;Italera;x
+355;181;137;63;Dunford;x
+356;76;144;222;Eyness;x
+357;21;54;86;Nerano;x
+358;142;42;237;Nerberg;x
+359;9;43;183;Averance;x
+360;132;237;241;Rosmere;x
+361;188;238;50;Sulnabad;x
+362;193;125;188;Sulabad;x
+363;193;162;149;Eyevik;x
+364;244;36;24;Tharlund;x
+365;219;170;51;Svaldal;x
+366;151;131;17;Aemium;x
+367;148;190;38;Nerdal;x
+368;58;238;106;Trermere;x
+369;114;40;148;Terenza;x
+370;17;9;26;Akoyar;x
+371;153;141;156;Lisemere;x
+372;119;229;172;Turkand;x
+373;211;53;44;Cirera;x
+374;114;145;157;Hrimisund;x
+375;147;221;112;Escbrook;x
+376;172;150;106;Nerlund;x
+377;66;49;24;Askdal;x
+378;65;65;131;Belaange;x
+379;213;88;23;Khalova;x
+380;20;103;146;Oseera;x
+381;158;105;102;Ardnance;x
+382;85;231;244;Ardamere;x
+383;239;44;43;Penoton;x
+384;240;228;132;Branmont;x
+385;76;21;85;Valville;x
+386;169;217;116;Casnina;x
+387;150;226;160;Eyby;x
+388;166;216;240;Ciria;x
+389;164;189;119;Brosund;x
+390;57;52;46;Karkent;x
+391;137;224;40;Aemenza;x
+392;125;240;54;Lanance;x
+393;79;243;87;Treance;x
+394;158;82;106;Italaina;x
+395;224;70;30;Brovik;x
+396;57;220;138;Duniville;x
+397;100;24;118;Tharogard;x
+398;64;130;104;Tyara;x
+399;194;34;237;Lismont;x
+400;69;161;10;Tharsund;x
+401;189;209;29;Tremere;x
+402;179;71;147;Nernissa;x
+403;45;185;183;Kjelrvik;x
+404;202;73;120;Penwick;x
+405;82;85;177;Belford;x
+406;64;190;95;Carance;x
+407;246;104;184;Grimdal;x
+408;170;168;205;Lanmont;x
+409;66;21;79;Escance;x
+410;85;53;137;Sareia;x
+411;210;37;95;Kesikand;x
+412;76;21;174;Kjelheim;x
+413;35;161;150;Aemnaris;x
+414;130;37;54;Aloona;x
+415;97;44;199;Tharfjord;x
+416;129;169;159;Hrimdal;x
+417;213;175;247;Keroc;x
+418;97;217;125;Osium;x
+419;160;13;206;Torberg;x
+420;60;200;38;Ardomont;x
+421;239;71;178;Glenville;x
+422;71;121;86;Marford;x
+423;185;24;218;Cirina;x
+424;184;137;65;Calano;x
+425;119;133;9;Aemrina;x
+426;157;78;148;Ciroella;x
+427;220;152;237;Khalgul;x
+428;9;177;146;Italossa;x
+429;33;20;105;Sulsar;x
+430;34;227;40;Duneoc;x
+431;189;182;85;Lisrange;x
+432;97;224;91;Svalfjord;x
+433;143;123;176;Aemnona;x
+434;77;137;129;Ardais;x
+435;40;135;150;Belmere;x
+436;27;148;152;Neriara;x
+437;115;53;89;Asknvold;x
+438;191;121;68;Sigrfjord;x
+439;223;242;193;Belnton;x
+440;186;104;110;Glendun;x
+441;65;49;198;Glenoc;x
+442;162;96;148;Belabrook;x
+443;213;179;109;Sigeness;x
+444;205;40;204;Lyrossa;x
+445;185;214;21;Ushabad;x
+446;171;204;136;Halomark;x
+447;38;105;64;Torgard;x
+448;225;222;96;Casona;x
+449;86;138;63;Torness;x
+450;219;70;233;Torlund;x
+451;58;218;93;Eyfjord;x
+452;172;167;138;Asklund;x
+453;115;72;245;Aleium;x
+454;95;22;224;Averibrook;x
+455;120;9;207;Belais;x
+456;104;191;16;Casella;x
+457;224;194;217;Alium;x
+458;209;112;228;Italella;x
+459;202;188;23;Kjelmark;x
+460;178;233;19;Nerheim;x
+461;127;179;78;Eyrmark;x
+462;66;42;147;Corley;x
+463;154;57;202;Palia;x
+464;243;10;83;Branrmont;x
+465;235;140;243;Carange;x
+466;74;16;44;Mareton;x
+467;144;197;176;Belley;x
+468;57;98;237;Cirrera;x
+469;62;185;34;Velina;x
+470;152;80;144;Ardnville;x
+471;156;170;243;Sulnova;x
+472;56;172;112;Escville;x
+473;197;38;212;Caloona;x
+474;98;87;88;Lisiac;x
+475;157;235;37;Kjelofjord;x
+476;200;222;231;Hrimholm;x
+477;183;118;222;Tyano;x
+478;35;162;68;Kerabrook;x
+479;61;195;228;Ardac;x
+480;17;74;143;Lisrmere;x
+481;153;149;95;Fjorheim;x
+482;108;84;198;Pharia;x
+483;51;166;30;Avereton;x
+484;8;14;8;Kjelvik;x
+485;152;155;143;Zaniella;x
+486;132;79;43;Averbrook;x
+487;40;129;247;Turar;x
+488;185;126;247;Wynton;x
+489;231;21;104;Burahan;x
+490;220;97;135;Treais;x
+491;34;209;149;Marton;x
+492;208;29;199;Wyais;x
+493;239;71;23;Lisoc;x
+494;89;161;53;Palopolis;x
+495;10;92;16;Torrholm;x
+496;202;205;120;Nernento;x
+497;211;161;82;Kestepe;x
+498;227;210;107;Trebrook;x
+499;237;71;229;Karova;x
+500;143;51;40;Treange;x
+501;220;97;188;Eystad;x
+502;141;152;180;Escwick;x
+503;115;42;151;Hrimovik;x
+504;199;103;11;Paliia;x
+505;172;216;55;Askvold;x
+506;227;103;218;Oseina;x
+507;176;180;60;Wyford;x
+508;211;170;93;Osaris;x
+509;9;42;27;Kerwick;x
+510;213;102;161;Velaium;x
+511;153;192;146;Ordtepe;x
+512;22;203;114;Valmere;x
+513;159;143;233;Palara;x
+514;213;104;50;Mesia;x
+515;204;55;25;Shargul;x
+516;113;24;144;Calina;x
+517;118;8;89;Aemona;x
+518;130;62;155;Gleniwick;x
+519;12;47;146;Maremont;x
+520;16;112;74;Eyavold;x
+521;193;244;238;Kernbrook;x
+522;241;126;246;Grimholm;x
+523;113;211;179;Kjelaby;x
+524;213;58;113;Khalkul;x
+525;56;129;113;Averoc;x
+526;166;135;32;Nerossa;x
+527;120;14;138;Treoc;x
+528;66;197;233;Glenrac;x
+529;120;151;127;Ulfvold;x
+530;220;224;173;Svalrstad;x
+531;109;165;14;Askstad;x
+532;177;233;223;Marais;x
+533;206;123;88;Hrimoholm;x
+534;147;141;140;Belange;x
+535;127;205;67;Tharholm;x
+536;38;32;186;Corville;x
+537;61;211;190;Turova;x
+538;202;214;210;Cormont;x
+539;45;129;102;Branais;x
+540;196;224;231;Mardun;x
+541;52;145;119;Sarera;x
+542;231;246;38;Brostad;x
+543;60;16;18;Tyrossa;x
+544;184;189;229;Lyraris;x
+545;209;93;181;Fjorberg;x
+546;33;108;142;Italara;x
+547;63;8;237;Kjelnsund;x
+548;230;111;232;Terona;x
+549;204;230;168;Balesu;x
+550;121;111;159;Ravgard;x
+551;71;154;32;Akosar;x
+552;150;72;140;Ciroia;x
+553;151;45;104;Dunoange;x
+554;63;193;65;Hrimeness;x
+555;131;92;155;Pharopolis;x
+556;30;125;84;Calenza;x
+557;188;214;243;Marac;x
+558;31;118;134;Teropolis;x
+559;48;170;88;Neraenza;x
+560;86;245;39;Ravness;x
+561;212;227;181;Beloance;x
+562;93;170;45;Lanford;x
+563;187;116;59;Fjornstad;x
+564;104;10;75;Kerton;x
+565;122;214;116;Glenrbrook;x
+566;114;235;226;Lake Fjorheim;x
+567;19;69;136;Lake Fjorberg;x
+568;166;230;156;Lake Nerby;x
+569;58;137;179;Lake Eyholm;x
+570;142;95;116;Lake Torberg;x
+571;184;238;53;Lake Maroc;x
+572;110;183;233;Lake Nerholm;x
+573;81;10;231;Lake Avermere;x
+574;51;169;235;Deep West Ocean South;x
+575;18;68;173;Northwest Inland Sea;x
+576;93;99;195;North Basin;x
+577;96;131;209;Northeast Coast Waters East;x
+578;110;118;211;South Desert Waters East;x
+579;58;196;232;Central Inland Sea;x
+580;77;148;165;Deep North Ocean Southwest;x
+581;66;197;219;Great Steppe Waters West;x
+582;110;121;173;East Inland Sea;x
+583;108;175;226;East Peninsula Waters Northwest;x
+584;13;124;206;Deep East Ocean South;x
+585;27;109;235;Far East Ocean Southeast Southwest;x
+586;91;191;239;East Peninsula Waters South;x
+587;50;107;178;Deep South Ocean East;x
+588;66;185;182;West Peninsula Waters Central;x
+589;51;78;166;South Gulf;x
+590;51;195;152;East Basin;x
+591;23;180;181;East Gulf;x
+592;69;165;190;East Sound;x
+593;89;83;231;Deep West Ocean North;x
+594;107;132;235;Great Steppe Waters East;x
+595;85;183;239;Northeast Coast Waters Northwest;x
+596;97;82;182;Deep East Ocean Central;x
+597;11;60;157;Northeast Coast Waters West;x
+598;119;198;221;South Coast Waters Central;x
+599;62;82;190;Deep West Ocean Northwest;x
+600;44;140;154;West Peninsula Waters Southwest;x
+601;110;167;244;Deep East Ocean Northwest;x
+602;10;88;192;Northeast Coast Waters Central;x
+603;26;140;200;North Lakes Waters Central;x
+604;84;193;172;North Lakes Waters East;x
+605;106;86;211;West Inland Sea;x
+606;57;125;210;Great Steppe Waters Southeast;x
+607;12;172;224;Deep West Ocean Northeast;x
+608;90;64;156;South Coast Waters South;x
+609;25;89;175;West Peninsula Waters Northeast;x
+610;98;145;222;Great Steppe Waters North;x
+611;39;125;240;South Desert Waters South;x
+612;45;67;158;East Peninsula Waters Central;x
+613;85;195;215;North Lakes Waters Southwest;x
+614;80;199;153;Northwest Cape Waters North;x
+615;72;181;154;Northeast Coast Waters South;x
+616;17;101;216;North Inland Sea;x
+617;30;113;171;West Peninsula Waters Southeast;x
+618;99;108;205;South Desert Waters West;x
+619;48;140;246;East Peninsula Waters Southeast;x
+620;85;157;232;Great Steppe Waters Central;x
+621;25;166;162;North Lakes Waters Northeast;x
+622;105;110;183;Southeast Coast Waters West;x
+623;24;120;218;West Bay;x
+624;108;65;225;Deep South Ocean West;x
+625;51;147;180;Southeast Coast Waters Southwest;x
+626;53;77;242;Southeast Coast Waters East;x
+627;70;167;150;East Narrows;x
+628;10;171;231;Northeast Coast Waters Southeast;x
+629;54;102;207;Deep South Ocean Southwest;x
+630;58;98;180;West Gulf;x
+631;24;124;159;Northwest Cape Waters South;x
+632;93;153;204;Deep East Ocean North;x
+633;98;117;162;Deep North Ocean West;x
+634;32;177;195;Southeast Coast Waters Northeast;x
+635;28;132;244;North Lakes Waters West;x
+636;101;193;214;West Peninsula Waters North;x
+637;99;95;235;North Bay;x
+638;28;135;214;Deep South Ocean Northeast;x
+639;89;112;222;Deep East Ocean Southeast;x
+640;108;107;175;West Narrows;x
+641;8;101;233;Deep South Ocean Central;x
+642;71;156;227;Deep North Ocean Central;x
+643;95;60;211;East Peninsula Waters North;x
+644;22;193;215;Great Steppe Waters Northwest;x
+645;67;98;161;North Gulf;x
+646;92;130;177;West Peninsula Waters West;x
+647;89;60;222;West Peninsula Waters East;x
+648;99;98;206;South Basin;x
+649;103;66;244;South Desert Waters Northwest;x
+650;88;183;170;Far East Ocean Southeast Southeast;x
+651;119;149;242;West Peninsula Waters South;x
+652;54;120;178;South Coast Waters North;x
+653;113;143;178;Northeast Coast Waters Northeast;x
+654;84;157;178;South Inland Sea;x
+655;66;81;234;Far West Ocean North South;x
+656;26;193;235;Far West Ocean Northeast Northwest;x
+657;13;173;172;Far East Ocean Northwest Southeast;x
+658;82;67;213;Far East Ocean Northeast Northeast;x
+659;107;171;173;Far West Ocean Northwest Central;x
+660;117;191;212;Far West Ocean Central Northeast;x
+661;63;179;202;Far East Ocean Central Southwest;x
+662;84;94;179;Far East Ocean East North;x
+663;17;199;214;Far West Ocean Central South;x
+664;67;178;151;Far East Ocean South Central;x
+665;41;63;182;Far East Ocean East Central;x
+666;75;83;163;Far West Ocean Southwest Central;x
+667;110;89;192;Far West Ocean South Southeast;x
+668;103;144;229;Far East Ocean South South;x
+669;50;195;242;Far East Ocean Southeast South;x
+670;23;83;221;Far West Ocean Southeast South;x
+671;11;194;186;Far East Ocean Northwest Northwest;x
+672;14;160;169;Far East Ocean Northwest Central;x
+673;46;83;247;Far North Ocean;x
+674;51;61;201;Far West Ocean Northeast Northeast;x
+675;27;101;228;Far East Ocean Southwest North;x
+676;101;199;166;Far East Ocean Northwest South;x
+677;19;111;215;Far West Ocean Northeast Southeast;x
+678;67;182;164;Far West Ocean Southeast Northwest;x
+679;115;171;193;Far West Ocean Southeast North;x
+680;114;60;182;Far West Ocean Northeast East;x
+681;67;96;226;Far East Ocean Southwest Southwest;x
+682;118;149;152;Far East Ocean South West;x
+683;84;146;175;Far East Ocean Southwest Central;x
+684;10;133;175;Far East Ocean Southwest South;x
+685;81;185;201;Far West Ocean Southeast West;x
+686;83;114;190;Far West Ocean Southeast Central;x
+687;25;129;166;Far West Ocean North Southwest;x
+688;69;180;211;Far West Ocean North Central;x
+689;104;72;186;Far West Ocean North Northwest;x
+690;55;116;167;Far West Ocean Northeast West;x
+691;118;104;162;Far West Ocean North East;x
+692;71;132;177;Far East Ocean Northeast Central;x
+693;107;108;186;Far East Ocean Northwest Northeast;x
+694;82;98;166;Far East Ocean Northeast Northwest;x
+695;47;123;219;Far East Ocean Central North;x
+696;52;173;181;Far West Ocean Northwest Northwest;x
+697;12;100;231;Far West Ocean Northwest Southwest;x
+698;55;70;234;Far West Ocean Central Central;x
+699;72;152;198;Far West Ocean Northeast Central;x
+700;83;154;166;Far West Ocean Northwest East;x
+701;118;193;217;Far West Ocean Central North;x
+702;52;171;194;Far East Ocean Central West;x
+703;67;138;209;Far East Ocean Central Southeast;x
+704;87;156;221;Far East Ocean Northeast South;x
+705;17;83;196;Far East Ocean Central Central;x
+706;111;80;168;Far East Ocean Northeast Southeast;x
+707;113;136;162;Far West Ocean South Northwest;x
+708;12;91;236;Far West Ocean Northwest Southeast;x
+709;101;71;214;Far West Ocean Southwest North;x
+710;59;168;178;Far West Ocean South North;x
+711;53;92;162;Far West Ocean Central Southwest;x
+712;50;173;223;Far East Ocean East South;x
+713;117;109;197;Far East Ocean South East;x
+714;64;141;224;Far East Ocean Southwest East;x
+715;13;184;177;Far East Ocean Southeast North;x
+716;103;79;244;Far East Ocean South Northeast;x
+717;109;78;228;Far East Ocean Southeast Northeast;x
+718;111;63;221;Far West Ocean Southwest Northwest;x
+719;111;145;163;Far West Ocean Southwest Southwest;x
+720;26;153;205;Far West Ocean South Central;x
+721;114;173;203;Far West Ocean South East;x
+722;51;63;196;Far West Ocean Southwest Southeast;x

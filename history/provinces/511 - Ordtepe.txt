@@ -1,0 +1,19 @@
+# Ordtepe
+owner = S01
+controller = S01
+add_claim = S08
+add_core = S01
+add_core = S08
+culture = anm_burahani
+religion = cthonic
+hre = no
+base_tax = 4
+base_production = 5
+base_manpower = 3
+trade_goods = livestock
+fort_15th = yes
+capital = "Ordtepe"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

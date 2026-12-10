@@ -1,0 +1,16 @@
+# Aleium
+owner = I02
+controller = I02
+add_core = I02
+culture = anm_aeminan
+religion = solarian
+hre = yes
+base_tax = 2
+base_production = 1
+base_manpower = 3
+trade_goods = wool
+capital = "Aleium"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

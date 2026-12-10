@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_burahani
+religion = cthonic
+technology_group = nomad_group
+capital = 353
+
+1441.11.7 = {
+	monarch = {
+		name = "Zahir"
+		dynasty = "Zariari"
+		birth_date = 1418.9.19
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+}

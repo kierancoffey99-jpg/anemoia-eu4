@@ -1,0 +1,79 @@
+# Anemoia event modifiers
+anm_rise_of_karakent = {
+	land_morale = 0.15
+	discipline = 0.05
+	core_creation = -0.25
+	ae_impact = -0.25
+	global_manpower_modifier = 0.5
+	land_forcelimit_modifier = 0.5
+	province_warscore_cost = -0.2
+}
+
+anm_rise_of_eystrafjell = {
+	land_morale = 0.15
+	discipline = 0.05
+	core_creation = -0.25
+	ae_impact = -0.25
+	global_manpower_modifier = 0.5
+	land_forcelimit_modifier = 0.5
+	province_warscore_cost = -0.2
+}
+
+anm_hundred_years_truce = {
+	diplomatic_reputation = 1
+}
+anm_the_march_rises = {
+	land_morale = 0.2
+	global_manpower_modifier = 1
+	land_forcelimit_modifier = 1
+	defensiveness = 0.5
+	fort_maintenance_modifier = -0.5
+}
+
+anm_hard_won_freedom = {
+	land_morale = 0.05
+	global_unrest = -1
+}
+
+# Harmonization modifiers for Anemoia's religion groups (used by Confucian-style harmonization; placeholders)
+harmonized_anm_celestial = {
+	prestige = 1
+	religion = yes
+}
+
+harmonized_anm_old_ways = {
+	global_manpower_modifier = 0.05
+	religion = yes
+}
+
+harmonized_anm_underworld = {
+	cav_to_inf_ratio = 0.1
+	religion = yes
+}
+
+harmonized_anm_forebear = {
+	legitimacy = 0.5
+	religion = yes
+}
+
+# The Rise of a Dark Jinn (v0.36)
+anm_jinn_wall = {
+	local_defensiveness = 0.5
+	local_hostile_attrition = 3
+}
+
+anm_jinn_dread = {
+	defensiveness = 0.1
+	land_morale = 0.05
+}
+
+anm_jinn_hollow = {
+	global_manpower_modifier = -0.25
+	land_morale = -0.1
+	global_unrest = 2
+}
+
+anm_jinn_bargain = {
+	land_morale = 0.1
+	discipline = 0.05
+}

@@ -1,0 +1,18 @@
+# Lindauen
+owner = B06
+controller = B06
+add_core = B06
+culture = anm_skalvian
+religion = waltenbaum
+hre = no
+base_tax = 6
+base_production = 11
+base_manpower = 5
+trade_goods = cloth
+fort_15th = yes
+capital = "Lindauen"
+is_city = yes
+center_of_trade = 2
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

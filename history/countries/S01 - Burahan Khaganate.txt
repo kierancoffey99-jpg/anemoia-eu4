@@ -1,0 +1,31 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 2
+primary_culture = anm_burahani
+religion = cthonic
+technology_group = nomad_group
+capital = 274
+
+1434.3.21 = {
+	monarch = {
+		name = "Altun"
+		dynasty = "Burahanid"
+		birth_date = 1409.5.17
+		adm = 2
+		dip = 3
+		mil = 5
+	}
+}
+
+1434.4.26 = {
+	heir = {
+		name = "Berdibek"
+		dynasty = "Burahanid"
+		birth_date = 1431.4.26
+		death_date = 1520.1.1
+		claim = 90
+		adm = 2
+		dip = 3
+		mil = 4
+	}
+}

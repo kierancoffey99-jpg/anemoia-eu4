@@ -1,0 +1,552 @@
+northwest_cape_east_area = {
+	111 142 293 461 522
+}
+
+northwest_cape_west_area = {
+	121 271 313 449 495 501
+}
+
+north_lakes_east_area = {
+	221 252 284 287 374 376 415
+}
+
+north_lakes_northeast_area = {
+	5 45 300 452
+}
+
+north_lakes_southwest_area = {
+	97 134 163 309 400 523
+}
+
+north_lakes_west_area = {
+	210 220 447 476 554
+}
+
+west_vale_central_area = {
+	85 91 182 244 333 491
+}
+
+west_vale_north_area = {
+	58 117 238 364
+}
+
+west_vale_south_area = {
+	11 202 292 315 338 463 559
+}
+
+north_vale_central_area = {
+	74 123 179 294 348 350 492
+}
+
+north_vale_east_area = {
+	26 88 138 268 375 563
+}
+
+north_vale_west_area = {
+	183 245 378 481 493 535
+}
+
+north_woods_central_area = {
+	40 222 347 387 416 531
+}
+
+north_woods_east_area = {
+	100 120 177 324 345 438
+}
+
+north_woods_west_area = {
+	119 297 377 545
+}
+
+north_highlands_central_area = {
+	1 68 260 432 459 460 484 530
+}
+
+north_highlands_east_area = {
+	17 80 190 191 204 242 363 407 419 475
+}
+
+north_highlands_west_area = {
+	4 281 298
+}
+
+northeast_coast_central_area = {
+	32 77 158 283 322
+}
+
+northeast_coast_east_area = {
+	389 443 529 560
+}
+
+northeast_coast_north_area = {
+	53 162 332 351 367 503 505
+}
+
+northeast_coast_northeast_area = {
+	89 176 273 289 358 395 403
+}
+
+northeast_coast_northwest_area = {
+	25 71 127 231 234 520 550
+}
+
+northeast_coast_south_area = {
+	15 20 110 267 365 397 437
+}
+
+northeast_coast_southeast_area = {
+	18 79 346 446
+}
+
+northeast_coast_west_area = {
+	29 237 356 412 542
+}
+
+west_peninsula_central_area = {
+	13 248 433 556
+}
+
+west_peninsula_east_area = {
+	14 28 145 157 320 343
+}
+
+west_peninsula_north_area = {
+	9 194 269 276 285 386
+}
+
+west_peninsula_northeast_area = {
+	103 155 201 230 317 354 444
+}
+
+west_peninsula_northwest_area = {
+	148 164 423
+}
+
+west_peninsula_southeast_area = {
+	6 19 135 149 263 544
+}
+
+west_peninsula_southwest_area = {
+	82 140 151 200 391 414 448 496 541
+}
+
+west_peninsula_west_area = {
+	94 107 229 453 504 513 552
+}
+
+north_shore_central_area = {
+	251 304 314 482 509
+}
+
+north_shore_east_area = {
+	62 109 305 381
+}
+
+north_shore_west_area = {
+	207 218 279 506 516
+}
+
+west_lowlands_area = {
+	37 49 118 262 299 366 410 543
+}
+
+heartland_central_area = {
+	27 198 219 236 396 528
+}
+
+heartland_east_area = {
+	7 41 174 226 404 455
+}
+
+heartland_north_area = {
+	21 59 130 170 330 450
+}
+
+heartland_southeast_area = {
+	368 431 474 540
+}
+
+heartland_west_area = {
+	212 310 360 392 421 561
+}
+
+east_lakes_east_area = {
+	34 75 217 399 420 442
+}
+
+east_lakes_northeast_area = {
+	98 112 199 291
+}
+
+east_lakes_northwest_area = {
+	51 87 172 213 249 384 464
+}
+
+east_lakes_southwest_area = {
+	84 184 335 488 502
+}
+
+east_cape_north_area = {
+	76 146 323 451 533 547
+}
+
+east_cape_south_area = {
+	143 225 308 325 532
+}
+
+great_steppe_central_area = {
+	39 78 186 255 349 353 429 537
+}
+
+great_steppe_north_area = {
+	38 125 203 370 445 511 551
+}
+
+great_steppe_northeast_area = {
+	42 54 171 175 301 337
+}
+
+great_steppe_southeast_area = {
+	57 132 195 241 497 549
+}
+
+great_steppe_west_area = {
+	52 185 253 274 275 487
+}
+
+south_desert_east_area = {
+	105 181 254 331 372 471
+}
+
+south_desert_northwest_area = {
+	12 65 70 192 489
+}
+
+south_desert_southeast_area = {
+	31 166 187 342 499
+}
+
+south_desert_west_area = {
+	61 147 232 235 361
+}
+
+south_spine_central_area = {
+	30 223 352 362 380 394
+}
+
+south_spine_north_area = {
+	36 43 288 398 418 473 477 485 555 558
+}
+
+south_spine_northwest_area = {
+	93 124 126 188 239 390 411 427 515 524
+}
+
+south_spine_south_area = {
+	60 67 144 161 379
+}
+
+south_spine_southeast_area = {
+	10 47 72 197
+}
+
+south_shore_north_area = {
+	3 102 250 257 265 413
+}
+
+south_shore_northwest_area = {
+	50 101 153 336
+}
+
+south_shore_south_area = {
+	81 116 131 388 457
+}
+
+south_shore_southeast_area = {
+	48 66 272 458 508
+}
+
+south_coast_central_area = {
+	69 113 215 369 436
+}
+
+south_coast_east_area = {
+	104 152 546
+}
+
+south_coast_north_area = {
+	114 264 266 316 373 402
+}
+
+south_coast_northeast_area = {
+	24 83 115 246 278 424 494
+}
+
+south_coast_northwest_area = {
+	282 286 312 357 425 468
+}
+
+south_coast_southeast_area = {
+	56 96 159 196 256 428
+}
+
+south_coast_southwest_area = {
+	22 321 456 517 526
+}
+
+south_coast_west_area = {
+	133 173 208 426 514
+}
+
+southeast_coast_central_area = {
+	55 137 139 319 339 382
+}
+
+southeast_coast_east_area = {
+	167 334 405 470 527 564
+}
+
+southeast_coast_northeast_area = {
+	64 128 409 490 498
+}
+
+southeast_coast_northwest_area = {
+	92 165 227 295 328 512
+}
+
+southeast_coast_south_area = {
+	63 73 90 277 290 518 521
+}
+
+southeast_coast_southwest_area = {
+	95 178 311
+}
+
+southeast_coast_west_area = {
+	46 150 340 341 434 565
+}
+
+east_highlands_central_area = {
+	23 154 240 385 553
+}
+
+east_highlands_north_area = {
+	16 33 122 211 467
+}
+
+east_highlands_south_area = {
+	2 129 141 180 302 326 454 469
+}
+
+east_shore_central_area = {
+	108 261 296 422 479 557
+}
+
+east_shore_east_area = {
+	206 214 233 243 401 439 483 536
+}
+
+east_shore_north_area = {
+	86 189 205 216 224 500
+}
+
+east_shore_northeast_area = {
+	8 106 209 435 472 519
+}
+
+east_shore_southwest_area = {
+	344 510 548
+}
+
+east_shore_west_area = {
+	259 408 478
+}
+
+east_lowlands_central_area = {
+	160 169 371 383 539
+}
+
+east_lowlands_north_area = {
+	156 406 430 466 480 534
+}
+
+east_lowlands_south_area = {
+	168 228 280 440
+}
+
+east_peninsula_central_area = {
+	136 193 247 329 355 538
+}
+
+east_peninsula_east_area = {
+	35 307 359 486 507
+}
+
+east_peninsula_north_area = {
+	303 306 318 327 417 465 562
+}
+
+east_peninsula_south_area = {
+	44 270 393 462 525
+}
+
+east_peninsula_southwest_area = {
+	99 258 441
+}
+
+northland_lakes_area = {
+	566 567 568 569 570 571 572 573
+}
+
+west_inland_sea_area = {
+	575 605 623
+}
+
+north_inland_sea_area = {
+	616 637
+}
+
+central_inland_sea_area = {
+	579 582 654
+}
+
+south_gulf_area = {
+	589 591 630 645
+}
+
+narrows_area = {
+	627 640
+}
+
+east_basin_area = {
+	576 590 592 648
+}
+
+deep_west_ocean_area = {
+	593 599 607
+}
+
+northeast_coast_waters_west_area = {
+	595 597 602 653
+}
+
+northeast_coast_waters_east_area = {
+	577 615 628
+}
+
+south_desert_waters_area = {
+	578 611 618 629 649
+}
+
+deep_north_ocean_area = {
+	580 633 642
+}
+
+great_steppe_waters_east_area = {
+	594 606 624
+}
+
+great_steppe_waters_west_area = {
+	574 581 610 620 644
+}
+
+east_peninsula_waters_area = {
+	583 586 612 619 643
+}
+
+deep_east_ocean_area = {
+	596 601 639
+}
+
+deep_south_ocean_area = {
+	587 638 641
+}
+
+west_peninsula_waters_north_area = {
+	588 609 636 646
+}
+
+west_peninsula_waters_south_area = {
+	600 617 647 651
+}
+
+south_coast_waters_area = {
+	598 608 652
+}
+
+north_lakes_waters_area = {
+	603 604 613 621 635
+}
+
+northwest_cape_waters_area = {
+	614 631
+}
+
+southeast_coast_waters_west_area = {
+	622 625
+}
+
+southeast_coast_waters_east_area = {
+	626 634
+}
+
+far_east_ocean_northwest_area = {
+	632 657 671 672 676 693
+}
+
+far_east_ocean_northeast_area = {
+	658 692 694 704 706
+}
+
+far_east_ocean_central_area = {
+	661 695 702 703 705
+}
+
+far_east_ocean_southwest_area = {
+	675 681 683 684 714
+}
+
+far_east_ocean_south_area = {
+	584 664 668 682 713 716
+}
+
+far_east_ocean_southeast_area = {
+	585 650 669 715 717
+}
+
+far_east_ocean_east_area = {
+	662 665 712
+}
+
+far_north_ocean_area = {
+	673
+}
+
+far_west_ocean_southeast_area = {
+	670 678 679 685 686
+}
+
+far_west_ocean_southwest_area = {
+	666 709 718 719 722
+}
+
+far_west_ocean_south_area = {
+	667 707 710 720 721
+}
+
+far_west_ocean_north_area = {
+	655 687 688 689 691
+}
+
+far_west_ocean_northwest_area = {
+	659 696 697 700 708
+}
+
+far_west_ocean_central_area = {
+	660 663 698 701 711
+}
+
+far_west_ocean_northeast_area = {
+	656 674 677 680 690 699
+}
+

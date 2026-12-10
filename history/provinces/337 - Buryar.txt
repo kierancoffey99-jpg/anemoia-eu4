@@ -1,0 +1,18 @@
+# Buryar
+owner = S02
+controller = S02
+add_claim = S08
+add_core = S02
+add_core = S08
+culture = anm_burahani
+religion = cthonic
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+trade_goods = livestock
+capital = "Buryar"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

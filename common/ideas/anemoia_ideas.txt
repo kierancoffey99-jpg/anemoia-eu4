@@ -1,0 +1,254 @@
+# Anemoia national ideas for the main characters
+anm_asterian_ideas = {
+	start = {
+		governing_capacity_modifier = 0.2
+		global_tax_modifier = 0.1
+	}
+	bonus = {
+		governing_capacity_modifier = 0.15
+	}
+	trigger = {
+		tag = A01
+	}
+	free = yes
+	anm_wanaks_crown = {
+		legitimacy = 1
+		prestige = 1
+	}
+	anm_imperial_breadbasket = {
+		production_efficiency = 0.1
+	}
+	anm_imperial_diets = {
+		stability_cost_modifier = -0.1
+	}
+	anm_pharian_law = {
+		core_creation = -0.1
+	}
+	anm_knights_of_the_star = {
+		cavalry_power = 0.1
+	}
+	anm_sternhafen_yards = {
+		galley_power = 0.1
+	}
+	anm_heirs_of_pharia_asr = {
+		diplomatic_reputation = 1
+	}
+}
+
+anm_nellen_ideas = {
+	start = {
+		development_cost = -0.1
+		global_unrest = -1
+	}
+	bonus = {
+		technology_cost = -0.1
+	}
+	trigger = {
+		tag = G01
+	}
+	free = yes
+	anm_long_memory = {
+		idea_cost = -0.1
+	}
+	anm_elven_vineyards = {
+		trade_efficiency = 0.1
+	}
+	anm_forest_wardens = {
+		defensiveness = 0.2
+	}
+	anm_fine_weaving = {
+		production_efficiency = 0.1
+	}
+	anm_the_severing = {
+		land_morale = 0.1
+	}
+	anm_crown_in_union = {
+		diplomatic_reputation = 1
+	}
+	anm_sidhe_courts = {
+		prestige = 1
+	}
+}
+
+anm_tyeentine_ideas = {
+	start = {
+		global_tax_modifier = 0.1
+		cavalry_power = 0.1
+	}
+	bonus = {
+		discipline = 0.05
+	}
+	trigger = {
+		tag = I01
+	}
+	free = yes
+	anm_merino_flocks = {
+		global_trade_goods_size_modifier = 0.1
+	}
+	anm_reconquest = {
+		core_creation = -0.15
+	}
+	anm_tyeentine_foot = {
+		infantry_power = 0.1
+	}
+	anm_tyeento_exchange = {
+		trade_efficiency = 0.1
+	}
+	anm_hill_levies = {
+		global_manpower_modifier = 0.15
+	}
+	anm_galleys_of_the_west_bay = {
+		galley_power = 0.15
+	}
+	anm_the_long_rivalry = {
+		diplomatic_reputation = 1
+	}
+}
+
+anm_hetaireia_ideas = {
+	start = {
+		trade_efficiency = 0.15
+		imperial_authority = 0.1
+	}
+	bonus = {
+		imperial_authority_value = 0.25
+	}
+	trigger = {
+		tag = H01
+	}
+	free = yes
+	anm_ledgers_of_pharia = {
+		global_trade_power = 0.15
+	}
+	anm_merchant_galleys = {
+		galley_power = 0.15
+	}
+	anm_arsenal_of_pharia = {
+		naval_forcelimit_modifier = 0.25
+	}
+	anm_trading_posts = {
+		trade_steering = 0.2
+	}
+	anm_imperial_diet = {
+		diplomatic_upkeep = 1
+		improve_relation_modifier = 0.2
+	}
+	anm_crown_of_pharia = {
+		legitimacy = 1
+		prestige = 1
+	}
+	anm_heirs_of_pharia_cor = {
+		diplomatic_reputation = 1
+		imperial_authority = 0.1
+	}
+}
+
+anm_eystrafjell_ideas = {
+	start = {
+		discipline = 0.1
+		land_morale = 0.15
+		global_manpower_modifier = 0.3
+	}
+	bonus = {
+		land_morale = 0.1
+	}
+	trigger = {
+		OR = { tag = N03 tag = N05 }
+	}
+	free = yes
+	anm_one_north = {
+		core_creation = -0.25
+	}
+	anm_fjell_oaths = {
+		ae_impact = -0.2
+	}
+	anm_shieldwall = {
+		infantry_power = 0.15
+	}
+	anm_winter_levies = {
+		manpower_recovery_speed = 0.25
+	}
+	anm_mountain_halls = {
+		land_forcelimit_modifier = 0.25
+	}
+	anm_old_claims = {
+		unjustified_demands = -0.25
+	}
+	anm_saga_of_conquest = {
+		army_tradition = 1
+	}
+}
+
+anm_karakent_ideas = {
+	start = {
+		cavalry_power = 0.2
+		discipline = 0.1
+		cav_to_inf_ratio = 0.25
+	}
+	bonus = {
+		land_morale = 0.1
+	}
+	trigger = {
+		OR = { tag = S08 tag = S12 }
+	}
+	free = yes
+	anm_khans_of_the_coast = {
+		core_creation = -0.25
+	}
+	anm_law_of_the_yurt = {
+		ae_impact = -0.2
+	}
+	anm_endless_horsemen = {
+		global_manpower_modifier = 0.3
+	}
+	anm_tumens = {
+		land_forcelimit_modifier = 0.3
+	}
+	anm_swift_riders = {
+		movement_speed = 0.15
+	}
+	anm_tamga_claims = {
+		unjustified_demands = -0.25
+	}
+	anm_caravan_wealth = {
+		global_tax_modifier = 0.15
+	}
+}
+
+anm_akrosmark_ideas = {
+	start = {
+		reduced_liberty_desire = 10
+		diplomatic_upkeep = 1
+	}
+	bonus = {
+		vassal_income = 0.25
+	}
+	trigger = {
+		tag = A03
+	}
+	free = yes
+	anm_the_five_marches = {
+		vassal_forcelimit_bonus = 0.5
+	}
+	anm_margraves_oath = {
+		reduced_liberty_desire = 10
+	}
+	anm_border_castles = {
+		fort_maintenance_modifier = -0.2
+		defensiveness = 0.15
+	}
+	anm_tribute_of_the_marches = {
+		vassal_income = 0.25
+	}
+	anm_wine_of_the_south = {
+		production_efficiency = 0.1
+	}
+	anm_shield_of_the_south = {
+		land_forcelimit_modifier = 0.1
+		global_manpower_modifier = 0.1
+	}
+	anm_lords_of_the_march = {
+		liberty_desire_from_subject_development = -0.25
+		diplomatic_reputation = 1
+	}
+}

@@ -1,0 +1,55 @@
+graphical_culture = westerngfx
+
+color = { 146 170 102 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	administrative_ideas
+	quality_ideas
+	aristocracy_ideas
+	diplomatic_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	religious_ideas
+}
+
+monarch_names = {
+	"Herkus #0" = 30
+	"Skomand #0" = 28
+	"Glappo #0" = 26
+	"Diwan #0" = 24
+	"Sambor #0" = 22
+	"Nalub #0" = 20
+	"Troyden #0" = 18
+	"Kantegerd #0" = 16
+	"Monte #0" = 14
+	"Auktume #0" = 12
+	"Pomande #0" = 10
+	"Wissebor #0" = 8
+	"Ansgar #0" = 6
+	"Bartold #0" = 4
+	"Dietrich #0" = 2
+	"Eberhard #0" = 1
+	"Gerdt #0" = 1
+	"Hans #0" = 1
+	"Jost #0" = 1
+	"Kaspar #0" = 1
+}
+
+leader_names = {
+	"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen" "von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken" "von Dirschkaim" "von Upalten"
+}
+
+ship_names = {
+	"Rauschenburg" "Kaimberg" "Plibischof" "Tilskaim" "Tilskehmen" "Jodlberg" "Stallwalde" "Skalwitten" "Kaimfeld" "Pillkehmen" "Kirsngarben" "Stallischken"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

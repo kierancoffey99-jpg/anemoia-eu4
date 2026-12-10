@@ -1,0 +1,17 @@
+# Svalosund
+owner = N03
+controller = N03
+add_core = N03
+culture = anm_svalish
+religion = waltenbaum
+hre = no
+base_tax = 4
+base_production = 2
+base_manpower = 5
+trade_goods = iron
+fort_15th = yes
+capital = "Svalosund"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

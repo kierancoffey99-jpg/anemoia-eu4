@@ -1,0 +1,55 @@
+# Anemoia war goals
+anm_reconquest_of_the_march = {
+	type = take_core
+	attacker = {
+		badboy_factor = 0.5
+		prestige_factor = 1
+		peace_cost_factor = 0.75
+		allowed_provinces = {
+			is_core = ROOT
+		}
+		peace_options = {
+			po_demand_provinces
+		}
+	}
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+		peace_options = {
+			po_demand_provinces
+			po_concede_defeat
+		}
+	}
+	war_name = ANM_SUDERMARK_WAR_NAME
+}
+
+# The Hunger of the Jinn: cheap conquest for a realm possessed by a dark jinn
+anm_jinn_hunger = {
+	type = take_province
+	attacker = {
+		badboy_factor = 0.5
+		prestige_factor = 1
+		peace_cost_factor = 0.5
+		allowed_provinces = {
+			always = yes
+		}
+		peace_options = {
+			po_demand_provinces
+		}
+		prov_desc = ALL_PROVS
+	}
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+		allowed_provinces = {
+			always = yes
+		}
+		peace_options = {
+			po_demand_provinces
+		}
+		prov_desc = ALL_PROVS
+	}
+	war_name = ANM_JINN_WAR_NAME
+}

@@ -1,0 +1,22 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_ostrogaud
+add_accepted_culture = anm_wisigaud
+historical_friend = A02
+historical_friend = A04
+historical_rival = A01
+religion = lunarium
+technology_group = western
+capital = 402
+
+1440.5.19 = {
+	monarch = {
+		name = "Siegmar"
+		dynasty = "von Hohenfels"
+		birth_date = 1412.7.30
+		adm = 2
+		dip = 3
+		mil = 3
+	}
+}

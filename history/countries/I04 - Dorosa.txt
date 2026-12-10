@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_tyeentine
+religion = solarian
+technology_group = western
+capital = 501
+
+1436.12.9 = {
+	monarch = {
+		name = "Nuno"
+		dynasty = "de Dorosa"
+		birth_date = 1418.4.3
+		adm = 1
+		dip = 3
+		mil = 3
+	}
+}

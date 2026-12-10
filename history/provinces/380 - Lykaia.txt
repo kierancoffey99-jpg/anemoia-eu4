@@ -1,0 +1,17 @@
+# Lykaia
+owner = H06
+controller = H06
+add_core = H06
+culture = anm_kyrenthian
+religion = solarian
+hre = yes
+base_tax = 4
+base_production = 3
+base_manpower = 4
+trade_goods = wine
+fort_15th = yes
+capital = "Lykaia"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

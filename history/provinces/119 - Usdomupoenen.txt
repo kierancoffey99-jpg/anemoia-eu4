@@ -1,0 +1,16 @@
+# Usdomupoenen
+owner = B05
+controller = B05
+add_core = B05
+culture = anm_nadrovian
+religion = waltenbaum
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 2
+trade_goods = fur
+capital = "Usdomupoenen"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

@@ -1,0 +1,1 @@
+# no elevated lakes; all lakes sit at water level in heightmap.bmp

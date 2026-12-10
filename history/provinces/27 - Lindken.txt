@@ -1,0 +1,18 @@
+# Lindken
+owner = H08
+controller = H08
+add_core = H08
+add_core = H01
+culture = anm_skalvian
+religion = solarian
+hre = yes
+base_tax = 5
+base_production = 9
+base_manpower = 3
+trade_goods = glass
+capital = "Lindken"
+is_city = yes
+center_of_trade = 2
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

@@ -1,0 +1,55 @@
+graphical_culture = westerngfx
+
+color = { 52 134 140 }
+
+revolutionary_colors = { 0 1 2 }
+
+historical_idea_groups = {
+	trade_ideas
+	naval_ideas
+	economic_ideas
+	diplomatic_ideas
+	maritime_ideas
+	plutocracy_ideas
+	administrative_ideas
+	quality_ideas
+}
+
+monarch_names = {
+	"Agapenor #0" = 30
+	"Akhaios #0" = 28
+	"Alkinoos #0" = 26
+	"Amphion #0" = 24
+	"Antenor #0" = 22
+	"Arkesilas #0" = 20
+	"Damokles #0" = 18
+	"Deukalion #0" = 16
+	"Eumelos #0" = 14
+	"Glaukos #0" = 12
+	"Hyllos #0" = 10
+	"Iasos #0" = 8
+	"Kleomenes #0" = 6
+	"Kresphontes #0" = 4
+	"Lykaon #0" = 2
+	"Meges #0" = 1
+	"Nestor #0" = 1
+	"Oinomaos #0" = 1
+	"Pelops #0" = 1
+	"Phaidimos #0" = 1
+}
+
+leader_names = {
+	"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides" "Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
+}
+
+ship_names = {
+	"Pheraia"
+}
+
+army_names = {
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Fleet of $PROVINCE$"
+}

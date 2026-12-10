@@ -1,0 +1,412 @@
+# Anemoia cultures: five groups, 21 cultures (each language zone split into regional cultures)
+
+anm_northern = {
+	graphical_culture = westerngfx
+
+	anm_jarnish = {
+		primary = N02
+		male_names = {
+			Ragnvald Eirik Haakon Sigurd Thorvald Hallstein Ulf Bjarni Arnfinn Kolbein Gunnar Halvard Ketil
+			Orm Sveinn Thorgeir Asmund Hrafn Ingvar Leif Skuli Torstein Vemund Grim Hjalmar Eystein Knut
+			Olaf Sverre Magnus Thrand Ivar Arne Gudbrand Hauk Ragnar Snorri Trygve Vigleik Steinar
+		}
+		female_names = {
+			Astrid Ragnhild Sigrid Gudrun Ingrid Thora Helga Asa Gunnhild Ingeborg Ragna Solveig Torunn
+			Hallveig Ylva Freydis Signy Bergljot Aud Hild Valgerd Ulfhild Jorunn Eldrid
+		}
+		dynasty_names = {
+			"Hrimung" "Skarving" "Frostung" "Ravnung" "Hallvardung" "af Isfjell" "Bergung" "Haukung"
+			"af Jarnside" "af Stormfjell" "Ulving" "af Sjoborg" "Eikung" "af Bjornstad" "Kaldung"
+			"af Vidfjell" "Sverring" "af Svalstad" "af Bromark" "Grimung"
+		}
+	}
+
+	anm_hrimic = {
+		primary = N01
+		male_names = {
+			Ragnvald Eirik Haakon Sigurd Thorvald Hallstein Ulf Bjarni Arnfinn Kolbein Gunnar Halvard Ketil
+			Orm Sveinn Thorgeir Asmund Hrafn Ingvar Leif Skuli Torstein Vemund Grim Hjalmar Eystein Knut
+			Olaf Sverre Magnus Thrand Ivar Arne Gudbrand Hauk Ragnar Snorri Trygve Vigleik Steinar
+		}
+		female_names = {
+			Astrid Ragnhild Sigrid Gudrun Ingrid Thora Helga Asa Gunnhild Ingeborg Ragna Solveig Torunn
+			Hallveig Ylva Freydis Signy Bergljot Aud Hild Valgerd Ulfhild Jorunn Eldrid
+		}
+		dynasty_names = {
+			"Hrimung" "Skarving" "Frostung" "Ravnung" "Hallvardung" "af Isfjell" "Bergung" "Haukung"
+			"af Jarnside" "af Stormfjell" "Ulving" "af Sjoborg" "Eikung" "af Bjornstad" "Kaldung"
+			"af Vidfjell" "Sverring" "af Svalstad" "af Bromark" "Grimung"
+		}
+	}
+
+	anm_svalish = {
+		primary = N03
+		male_names = {
+			Ragnvald Eirik Haakon Sigurd Thorvald Hallstein Ulf Bjarni Arnfinn Kolbein Gunnar Halvard Ketil
+			Orm Sveinn Thorgeir Asmund Hrafn Ingvar Leif Skuli Torstein Vemund Grim Hjalmar Eystein Knut
+			Olaf Sverre Magnus Thrand Ivar Arne Gudbrand Hauk Ragnar Snorri Trygve Vigleik Steinar
+		}
+		female_names = {
+			Astrid Ragnhild Sigrid Gudrun Ingrid Thora Helga Asa Gunnhild Ingeborg Ragna Solveig Torunn
+			Hallveig Ylva Freydis Signy Bergljot Aud Hild Valgerd Ulfhild Jorunn Eldrid
+		}
+		dynasty_names = {
+			"Hrimung" "Skarving" "Frostung" "Ravnung" "Hallvardung" "af Isfjell" "Bergung" "Haukung"
+			"af Jarnside" "af Stormfjell" "Ulving" "af Sjoborg" "Eikung" "af Bjornstad" "Kaldung"
+			"af Vidfjell" "Sverring" "af Svalstad" "af Bromark" "Grimung"
+		}
+	}
+
+	anm_sambian = {
+		primary = B01
+		male_names = {
+			Herkus Skomand Glappo Diwan Sambor Nalub Troyden Kantegerd Monte Auktume Pomande Wissebor Ansgar
+			Bartold Dietrich Eberhard Gerdt Hans Jost Kaspar Lambert Nikolaus Otto Reinhold Sigmund Tewes
+			Ulrich Wilhelm Hermann Konrad Albrecht Siegfried
+		}
+		female_names = {
+			Agnes Barbara Dorothea Elisabeth Gertrud Katharina Margarete Anna Ursula Sophie Hedwig Regina
+			Milda Ganda Jaunuta Gerduta Austa Barta Laima Rasa
+		}
+		dynasty_names = {
+			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen"
+			"von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken"
+			"von Dirschkaim" "von Upalten" "von Garbenau" "von Kaimenhof" "von Sudenwald" "von Ostrau"
+			"von Brusenstein" "Diwaning"
+		}
+	}
+
+	anm_nadrovian = {
+		primary = B04
+		male_names = {
+			Herkus Skomand Glappo Diwan Sambor Nalub Troyden Kantegerd Monte Auktume Pomande Wissebor Ansgar
+			Bartold Dietrich Eberhard Gerdt Hans Jost Kaspar Lambert Nikolaus Otto Reinhold Sigmund Tewes
+			Ulrich Wilhelm Hermann Konrad Albrecht Siegfried
+		}
+		female_names = {
+			Agnes Barbara Dorothea Elisabeth Gertrud Katharina Margarete Anna Ursula Sophie Hedwig Regina
+			Milda Ganda Jaunuta Gerduta Austa Barta Laima Rasa
+		}
+		dynasty_names = {
+			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen"
+			"von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken"
+			"von Dirschkaim" "von Upalten" "von Garbenau" "von Kaimenhof" "von Sudenwald" "von Ostrau"
+			"von Brusenstein" "Diwaning"
+		}
+	}
+
+	anm_skalvian = {
+		primary = B07
+		male_names = {
+			Herkus Skomand Glappo Diwan Sambor Nalub Troyden Kantegerd Monte Auktume Pomande Wissebor Ansgar
+			Bartold Dietrich Eberhard Gerdt Hans Jost Kaspar Lambert Nikolaus Otto Reinhold Sigmund Tewes
+			Ulrich Wilhelm Hermann Konrad Albrecht Siegfried
+		}
+		female_names = {
+			Agnes Barbara Dorothea Elisabeth Gertrud Katharina Margarete Anna Ursula Sophie Hedwig Regina
+			Milda Ganda Jaunuta Gerduta Austa Barta Laima Rasa
+		}
+		dynasty_names = {
+			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen"
+			"von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken"
+			"von Dirschkaim" "von Upalten" "von Garbenau" "von Kaimenhof" "von Sudenwald" "von Ostrau"
+			"von Brusenstein" "Diwaning"
+		}
+	}
+
+}
+
+anm_littoral = {
+	graphical_culture = westerngfx
+
+	anm_tyeentine = {
+		primary = I01
+		male_names = {
+			Alfonso Rodrigo Fernando Sancho Ramiro Garcia Pelayo Bermudo Ordono Nuno Gonzalo Diego Lope
+			Mendo Tello Vasco Jaime Pedro Enrique Aemilio Lucio Tyrio Flavio Caelio Saro Osio Lyrio Calino
+		}
+		female_names = {
+			Urraca Sancha Elvira Leonor Teresa Mencia Aldonza Beatriz Ines Juana Berenguela Mafalda
+			Constanza Aemilia Lyria Flavia Tyeenta Calina Osiana Sareia
+		}
+		dynasty_names = {
+			"de Tyeento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Aeminez" "Tyrossez" "de Palara"
+			"de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez" "de Flanaris" "Lyrarez"
+			"de Cirina" "Aemissez" "de Belrance" "Osinez"
+		}
+	}
+
+	anm_aeminan = {
+		primary = I02
+		male_names = {
+			Alfonso Rodrigo Fernando Sancho Ramiro Garcia Pelayo Bermudo Ordono Nuno Gonzalo Diego Lope
+			Mendo Tello Vasco Jaime Pedro Enrique Aemilio Lucio Tyrio Flavio Caelio Saro Osio Lyrio Calino
+		}
+		female_names = {
+			Urraca Sancha Elvira Leonor Teresa Mencia Aldonza Beatriz Ines Juana Berenguela Mafalda
+			Constanza Aemilia Lyria Flavia Tyeenta Calina Osiana Sareia
+		}
+		dynasty_names = {
+			"de Tyeento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Aeminez" "Tyrossez" "de Palara"
+			"de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez" "de Flanaris" "Lyrarez"
+			"de Cirina" "Aemissez" "de Belrance" "Osinez"
+		}
+	}
+
+	anm_pharian = {
+		primary = H01
+		male_names = {
+			Agapenor Akhaios Alkinoos Amphion Antenor Arkesilas Damokles Deukalion Eumelos Glaukos Hyllos
+			Iasos Kleomenes Kresphontes Lykaon Meges Nestor Oinomaos Pelops Phaidimos Polydoros Proitos
+			Sthenelos Teukros Thyestes Tlepolemos Xouthos Zethos Aristodamos Temenos Kreon Myrsilos Pharaios
+		}
+		female_names = {
+			Alkestis Antikleia Arete Danae Eriphyle Euadne Hippodameia Iphianassa Klymene Kreousa Laodameia
+			Leukothea Megara Merope Nausikaa Phaidra Polykaste Theano Xanthippe Wanassa
+		}
+		dynasty_names = {
+			"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides"
+			"Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
+			"Akrites" "Lampros" "Chrysanthos" "Kalothetos" "Wanaktides" "Osarides"
+		}
+	}
+
+	anm_kyrenthian = {
+		primary = H03
+		male_names = {
+			Agapenor Akhaios Alkinoos Amphion Antenor Arkesilas Damokles Deukalion Eumelos Glaukos Hyllos
+			Iasos Kleomenes Kresphontes Lykaon Meges Nestor Oinomaos Pelops Phaidimos Polydoros Proitos
+			Sthenelos Teukros Thyestes Tlepolemos Xouthos Zethos Aristodamos Temenos Kreon Myrsilos Pharaios
+		}
+		female_names = {
+			Alkestis Antikleia Arete Danae Eriphyle Euadne Hippodameia Iphianassa Klymene Kreousa Laodameia
+			Leukothea Megara Merope Nausikaa Phaidra Polykaste Theano Xanthippe Wanassa
+		}
+		dynasty_names = {
+			"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides"
+			"Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
+			"Akrites" "Lampros" "Chrysanthos" "Kalothetos" "Wanaktides" "Osarides"
+		}
+	}
+
+	anm_osarian = {
+		primary = A02
+		male_names = {
+			Agapenor Akhaios Alkinoos Amphion Antenor Arkesilas Damokles Deukalion Eumelos Glaukos Hyllos
+			Iasos Kleomenes Kresphontes Lykaon Meges Nestor Oinomaos Pelops Phaidimos Polydoros Proitos
+			Sthenelos Teukros Thyestes Tlepolemos Xouthos Zethos Aristodamos Temenos Kreon Myrsilos Pharaios
+		}
+		female_names = {
+			Alkestis Antikleia Arete Danae Eriphyle Euadne Hippodameia Iphianassa Klymene Kreousa Laodameia
+			Leukothea Megara Merope Nausikaa Phaidra Polykaste Theano Xanthippe Wanassa
+		}
+		dynasty_names = {
+			"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides"
+			"Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
+			"Akrites" "Lampros" "Chrysanthos" "Kalothetos" "Wanaktides" "Osarides"
+		}
+	}
+
+}
+
+anm_steppe = {
+	graphical_culture = muslimgfx
+
+	anm_burahani = {
+		primary = S01
+		male_names = {
+			Arslan Bahadur Buga Chagan Dawlat Ilyas Isfandiyar Jalal Khalil Kutlug Mahmud Mansur Nasir Oghul
+			Qilich Rustam Sanjar Shadi Tughril Ulugh Yusuf Zahir Altun Aybek Berdibek Dawud Farrukh Ghiyas
+			Husayn Iskandar Kayqubad Nawruz Qutb
+		}
+		female_names = {
+			Aisha Arzu Aybike Bibi Chichek Dilshad Gulbahar Gulnar Khanzada Malika Nilufar Parisa Saray
+			Shirin Yasaman Zarina Zuhra Afaq Tumen Altynai
+		}
+		dynasty_names = {
+			"Burahanid" "Temagulid" "Akkentid" "Sulnabadi" "Dartepeli" "Turkandi" "Kesodagli" "Ushgulid"
+			"Qargulid" "Balgulid" "Zariari" "Murtashid" "Ilknhanid" "Sulgulid" "Karovid" "Baldagli"
+			"Sulabadi" "Yarkandi" "Turarid" "Khalovid"
+		}
+	}
+
+	anm_sulnabadi = {
+		primary = S07
+		male_names = {
+			Arslan Bahadur Buga Chagan Dawlat Ilyas Isfandiyar Jalal Khalil Kutlug Mahmud Mansur Nasir Oghul
+			Qilich Rustam Sanjar Shadi Tughril Ulugh Yusuf Zahir Altun Aybek Berdibek Dawud Farrukh Ghiyas
+			Husayn Iskandar Kayqubad Nawruz Qutb
+		}
+		female_names = {
+			Aisha Arzu Aybike Bibi Chichek Dilshad Gulbahar Gulnar Khanzada Malika Nilufar Parisa Saray
+			Shirin Yasaman Zarina Zuhra Afaq Tumen Altynai
+		}
+		dynasty_names = {
+			"Burahanid" "Temagulid" "Akkentid" "Sulnabadi" "Dartepeli" "Turkandi" "Kesodagli" "Ushgulid"
+			"Qargulid" "Balgulid" "Zariari" "Murtashid" "Ilknhanid" "Sulgulid" "Karovid" "Baldagli"
+			"Sulabadi" "Yarkandi" "Turarid" "Khalovid"
+		}
+	}
+
+	anm_ushgari = {
+		primary = S06
+		male_names = {
+			Arslan Bahadur Buga Chagan Dawlat Ilyas Isfandiyar Jalal Khalil Kutlug Mahmud Mansur Nasir Oghul
+			Qilich Rustam Sanjar Shadi Tughril Ulugh Yusuf Zahir Altun Aybek Berdibek Dawud Farrukh Ghiyas
+			Husayn Iskandar Kayqubad Nawruz Qutb
+		}
+		female_names = {
+			Aisha Arzu Aybike Bibi Chichek Dilshad Gulbahar Gulnar Khanzada Malika Nilufar Parisa Saray
+			Shirin Yasaman Zarina Zuhra Afaq Tumen Altynai
+		}
+		dynasty_names = {
+			"Burahanid" "Temagulid" "Akkentid" "Sulnabadi" "Dartepeli" "Turkandi" "Kesodagli" "Ushgulid"
+			"Qargulid" "Balgulid" "Zariari" "Murtashid" "Ilknhanid" "Sulgulid" "Karovid" "Baldagli"
+			"Sulabadi" "Yarkandi" "Turarid" "Khalovid"
+		}
+	}
+
+}
+
+high_man = {
+	graphical_culture = westerngfx
+
+	anm_upper_asterian = {
+		primary = A01
+		male_names = {
+			Konrad Leopold Albrecht Lothar Siegmar Ottmar Reinhold Waldemar Friedric Ulrich Eckhart Gerhard
+			Hartmut Dietrich Wolfram Bernhard Rupert Anselm Kasimir Emeric Theobald Lorenz Matthias Johann
+			Aldric Valdric Haldor Gottfried Arnulf Burkhard Engelbert Heinrich Ludolf Meinhard Ortwin
+			Raimund Volkmar Wendelin Asterius Sigismund
+		}
+		female_names = {
+			Adelheid Mathilde Hildegard Gisela Kunigunde Margarethe Sophia Elisabeth Ottilie Brunhild
+			Irmgard Wilhelmina Rosalind Agnes Beatrix Hedwig Clementia Asteria Valeska Amalia Gertrud Isolde
+			Luitgard Richenza Theodora Walburga
+		}
+		dynasty_names = {
+			"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath"
+			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
+			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Hagenau" "Ehrenfels"
+		}
+	}
+
+	anm_lower_asterian = {
+		primary = A05
+		male_names = {
+			Konrad Leopold Albrecht Lothar Siegmar Ottmar Reinhold Waldemar Friedric Ulrich Eckhart Gerhard
+			Hartmut Dietrich Wolfram Bernhard Rupert Anselm Kasimir Emeric Theobald Lorenz Matthias Johann
+			Aldric Valdric Haldor Gottfried Arnulf Burkhard Engelbert Heinrich Ludolf Meinhard Ortwin
+			Raimund Volkmar Wendelin Asterius Sigismund
+		}
+		female_names = {
+			Adelheid Mathilde Hildegard Gisela Kunigunde Margarethe Sophia Elisabeth Ottilie Brunhild
+			Irmgard Wilhelmina Rosalind Agnes Beatrix Hedwig Clementia Asteria Valeska Amalia Gertrud Isolde
+			Luitgard Richenza Theodora Walburga
+		}
+		dynasty_names = {
+			"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath"
+			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
+			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Hagenau" "Ehrenfels"
+		}
+	}
+
+	anm_ostmarker = {
+		male_names = {
+			Konrad Leopold Albrecht Lothar Siegmar Ottmar Reinhold Waldemar Friedric Ulrich Eckhart Gerhard
+			Hartmut Dietrich Wolfram Bernhard Rupert Anselm Kasimir Emeric Theobald Lorenz Matthias Johann
+			Aldric Valdric Haldor Gottfried Arnulf Burkhard Engelbert Heinrich Ludolf Meinhard Ortwin
+			Raimund Volkmar Wendelin Asterius Sigismund
+		}
+		female_names = {
+			Adelheid Mathilde Hildegard Gisela Kunigunde Margarethe Sophia Elisabeth Ottilie Brunhild
+			Irmgard Wilhelmina Rosalind Agnes Beatrix Hedwig Clementia Asteria Valeska Amalia Gertrud Isolde
+			Luitgard Richenza Theodora Walburga
+		}
+		dynasty_names = {
+			"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath"
+			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
+			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Hagenau" "Ehrenfels"
+		}
+	}
+
+	anm_wisigaud = {
+		primary = A04
+		male_names = {
+			Alboin Authari Agilulf Grimoald Liutprand Aistulf Desiderius Rothari Cunincpert Ansprand
+			Theodoric Alaric Euric Athaulf Wallia Totila Witiges Theudis Agila Leovigild Reccared Wamba
+			Ermanaric Hunimund Ratchis Arechis Gisulf Romuald Hildeprand Gaudo
+		}
+		female_names = {
+			Theodelinda Gundeperga Amalasuntha Rodelinda Ansa Gisela Adalperga Brunhilda Galswintha Ingund
+			Ermengarda Goiswintha Liutperga Ranegonda Ratperga Matasuntha Gaila Wisigard Amalaberga Gauda
+		}
+		dynasty_names = {
+			"Gaudingi" "Wanaking" "Akrosingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
+			"Hildeprandi" "Amalungi" "Liutingi" "Rothariani" "Gislingi" "Agilolfi" "Theudingi" "Walasci"
+			"Ermengi" "Aldolini" "Radingi" "Marcieri"
+		}
+	}
+
+	anm_ostrogaud = {
+		primary = A03
+		male_names = {
+			Alboin Authari Agilulf Grimoald Liutprand Aistulf Desiderius Rothari Cunincpert Ansprand
+			Theodoric Alaric Euric Athaulf Wallia Totila Witiges Theudis Agila Leovigild Reccared Wamba
+			Ermanaric Hunimund Ratchis Arechis Gisulf Romuald Hildeprand Gaudo
+		}
+		female_names = {
+			Theodelinda Gundeperga Amalasuntha Rodelinda Ansa Gisela Adalperga Brunhilda Galswintha Ingund
+			Ermengarda Goiswintha Liutperga Ranegonda Ratperga Matasuntha Gaila Wisigard Amalaberga Gauda
+		}
+		dynasty_names = {
+			"Gaudingi" "Wanaking" "Akrosingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
+			"Hildeprandi" "Amalungi" "Liutingi" "Rothariani" "Gislingi" "Agilolfi" "Theudingi" "Walasci"
+			"Ermengi" "Aldolini" "Radingi" "Marcieri"
+		}
+	}
+
+}
+
+elven = {
+	graphical_culture = westerngfx
+
+	nellen = {
+		primary = G01
+		male_names = {
+			Aodhan Bran Cathal Ciaran Diarmaid Eochaid Fiachra Fionn Lorcan Niall Oisin Ronan Ruadhan Senan
+			Tadhg Cormac Conaire Dallan Eoghan Faolan Lugaid Brecan Colm Donnan Ultan Fergal Cianan Torcan
+			Nellan Aonghus
+		}
+		female_names = {
+			Aoibheann Brigid Caoimhe Deirdre Eithne Fionnuala Grainne Niamh Orlaith Roisin Sadhbh Saoirse
+			Siobhan Una Etain Muirne Clodagh Blathnaid Dearbhail Fand Aine Ide
+		}
+		dynasty_names = {
+			"Ui Nellain" "Mac Cairn" "Ui Dallain" "Ui Senain" "Clann Fiachra" "Ui Lorcain" "Mac Ronain"
+			"Ui Faolain" "Clann Aodha" "Ui Eithne" "Ui Ultain" "Clann Cormaic" "Ui Brecain" "Mac Torcain"
+			"Ui Colmain" "Clann Nell"
+		}
+	}
+
+	anm_sidhean = {
+		male_names = {
+			Aodhan Bran Cathal Ciaran Diarmaid Eochaid Fiachra Fionn Lorcan Niall Oisin Ronan Ruadhan Senan
+			Tadhg Cormac Conaire Dallan Eoghan Faolan Lugaid Brecan Colm Donnan Ultan Fergal Cianan Torcan
+			Nellan Aonghus
+		}
+		female_names = {
+			Aoibheann Brigid Caoimhe Deirdre Eithne Fionnuala Grainne Niamh Orlaith Roisin Sadhbh Saoirse
+			Siobhan Una Etain Muirne Clodagh Blathnaid Dearbhail Fand Aine Ide
+		}
+		dynasty_names = {
+			"Ui Nellain" "Mac Cairn" "Ui Dallain" "Ui Senain" "Clann Fiachra" "Ui Lorcain" "Mac Ronain"
+			"Ui Faolain" "Clann Aodha" "Ui Eithne" "Ui Ultain" "Clann Cormaic" "Ui Brecain" "Mac Torcain"
+			"Ui Colmain" "Clann Nell"
+		}
+	}
+
+}

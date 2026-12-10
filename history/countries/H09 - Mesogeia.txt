@@ -1,0 +1,19 @@
+government = republic
+add_government_reform = oligarchy_reform
+government_rank = 1
+primary_culture = anm_pharian
+religion = solarian
+technology_group = eastern
+capital = 292
+elector = yes
+
+1438.7.6 = {
+	monarch = {
+		name = "Meges"
+		dynasty = "Mesogeites"
+		birth_date = 1406.4.16
+		adm = 1
+		dip = 1
+		mil = 4
+	}
+}

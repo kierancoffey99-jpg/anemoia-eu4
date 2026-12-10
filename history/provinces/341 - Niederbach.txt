@@ -1,0 +1,17 @@
+# Niederbach
+owner = A01
+controller = A01
+add_core = A01
+culture = anm_lower_asterian
+religion = vorfahrin
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 3
+trade_goods = glass
+fort_15th = yes
+capital = "Niederbach"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_nadrovian
+religion = waltenbaum
+technology_group = western
+capital = 310
+
+1443.5.14 = {
+	monarch = {
+		name = "Auktume"
+		dynasty = "von Ragnitten"
+		birth_date = 1421.1.27
+		adm = 2
+		dip = 3
+		mil = 4
+	}
+}

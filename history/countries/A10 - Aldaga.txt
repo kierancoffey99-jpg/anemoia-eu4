@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = anm_ostrogaud
+religion = lunarium
+technology_group = western
+capital = 311
+
+1442.5.8 = {
+	monarch = {
+		name = "Liutprand"
+		dynasty = "von Aldaga"
+		birth_date = 1425.8.20
+		adm = 4
+		dip = 1
+		mil = 2
+	}
+}

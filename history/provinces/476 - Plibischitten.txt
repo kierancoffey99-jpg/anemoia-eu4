@@ -1,0 +1,16 @@
+# Plibischitten
+owner = B10
+controller = B10
+add_core = B10
+culture = anm_sambian
+religion = waltenbaum
+hre = no
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = salt
+capital = "Plibischitten"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

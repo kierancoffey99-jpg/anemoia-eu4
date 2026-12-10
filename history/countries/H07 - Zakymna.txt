@@ -1,0 +1,18 @@
+government = republic
+add_government_reform = merchants_reform
+government_rank = 1
+primary_culture = anm_pharian
+religion = solarian
+technology_group = eastern
+capital = 49
+
+1429.10.7 = {
+	monarch = {
+		name = "Antenor"
+		dynasty = "Lampros"
+		birth_date = 1399.3.25
+		adm = 2
+		dip = 4
+		mil = 2
+	}
+}

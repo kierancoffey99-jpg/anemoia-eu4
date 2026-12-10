@@ -1,0 +1,16 @@
+# Dorion
+owner = H03
+controller = H03
+add_core = H03
+culture = anm_kyrenthian
+religion = solarian
+hre = yes
+base_tax = 4
+base_production = 3
+base_manpower = 3
+trade_goods = wool
+capital = "Dorion"
+is_city = yes
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group

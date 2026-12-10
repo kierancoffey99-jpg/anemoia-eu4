@@ -1,0 +1,39 @@
+width = 5632
+height = 2048
+
+max_provinces = 4942
+sea_starts = {
+	575 576 579 582 589 590 591 592 605 616 623 627 630 637 640 645 648 654
+}
+
+only_used_for_random = {
+}
+
+lakes = {
+	566 567 568 569 570 571 572 573 574 577 578 580 581 583 584 585 586 587 588 593 594 595 596 597 598 599 600 601 602 603 604 606 607 608 609 610 611 612 613 614 615 617 618 619 620 621 622 624 625 626 628 629 631 632 633 634 635 636 638 639 641 642 643 644 646 647 649 650 651 652 653 655 656 657 658 659 660 661 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 684 685 686 687 688 689 690 691 692 693 694 695 696 697 698 699 700 701 702 703 704 705 706 707 708 709 710 711 712 713 714 715 716 717 718 719 720 721 722
+}
+
+force_coastal = {
+}
+
+definitions = "definition.csv"
+provinces = "provinces.bmp"
+positions = "positions.txt"
+terrain = "terrain.bmp"
+rivers = "rivers.bmp"
+terrain_definition = "terrain.txt"
+heightmap = "heightmap.bmp"
+tree_definition = "trees.bmp"
+continent = "continent.txt"
+adjacencies = "adjacencies.csv"
+climate = "climate.txt"
+region = "region.txt"
+superregion = "superregion.txt"
+area = "area.txt"
+provincegroup = "provincegroup.txt"
+ambient_object = "ambient_object.txt"
+seasons = "seasons.txt"
+trade_winds = "trade_winds.txt"
+
+# Define which indices in trees.bmp palette which should count as trees for automatic terrain assignment
+tree = { 3 4 7 10 }
