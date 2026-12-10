@@ -1,0 +1,111 @@
+# The Pharian Succession (Anemoia), after Anbennar's Castanorian and Sugambrian succession wars.
+# When the emperor in Pharia is weak (no heir, a weak heir, a regency, low legitimacy), the other heirs of the
+# old empire, Kyrenthos and Asterreich, press their claims to Pharia and the imperial crown.
+# The crisis ends when a claimant holds Pharia at peace, when the emperor holds out for ten years with a secure
+# line, or after twenty years in any case. See events/anm_pharian_succession_events.txt.
+
+anm_pharian_succession = {
+	potential = {
+		is_emperor = yes
+		owns = 482
+		government = monarchy
+		OR = {
+			has_global_flag = anm_pharian_succession_active
+			NOT = { has_global_flag = anm_pharian_succession_last }
+			had_global_flag = { flag = anm_pharian_succession_last days = 18250 }
+		}
+	}
+
+	can_start = {
+		has_any_disaster = no
+		NOT = { has_global_flag = anm_pharian_succession_active }
+		OR = {
+			has_heir = no
+			NOT = { heir_claim = 50 }
+			has_regency = yes
+			NOT = { legitimacy = 50 }
+		}
+	}
+
+	can_stop = {
+		OR = {
+			has_any_disaster = yes
+			AND = {
+				has_heir = yes
+				heir_claim = 80
+				legitimacy = 80
+				has_regency = no
+			}
+		}
+	}
+
+	progress = {
+		modifier = {
+			factor = 1
+			has_heir = no
+		}
+		modifier = {
+			factor = 0.5
+			has_heir = yes
+			NOT = { heir_claim = 50 }
+		}
+		modifier = {
+			factor = 0.5
+			has_regency = yes
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { legitimacy = 50 }
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { stability = 1 }
+		}
+		modifier = {
+			factor = 0.25
+			H02 = {
+				exists = yes
+				is_subject = no
+			}
+		}
+		modifier = {
+			factor = 0.25
+			A01 = {
+				exists = yes
+				is_subject = no
+			}
+		}
+		modifier = {
+			factor = -1
+			legitimacy = 90
+			stability = 2
+		}
+	}
+
+	can_end = {
+		custom_trigger_tooltip = {
+			tooltip = anm_pharian_succession_end_tt
+			NOT = { has_global_flag = anm_pharian_succession_active }
+		}
+	}
+
+	modifier = {
+		global_unrest = 2
+		stability_cost_modifier = 0.25
+		legitimacy = -1
+		diplomatic_reputation = -1
+	}
+
+	on_start = anm_succession.1
+	on_end = anm_succession.9
+
+	on_monthly = {
+		events = {
+		}
+		random_events = {
+			1000 = 0
+			20 = anm_succession.10
+			20 = anm_succession.11
+		}
+	}
+}

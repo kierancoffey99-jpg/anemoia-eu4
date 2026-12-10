@@ -46,6 +46,9 @@ country_event = {
 	trigger = {
 		tag = H01
 		has_country_flag = anm_pharia_setup_done
+		owns = 482
+		NOT = { has_global_flag = anm_pharian_succession_active } # the Pharian Succession decides the crown
+		NOT = { has_global_flag = anm_pharian_crown_passed } # a claimant has won the crown
 		is_emperor = no
 		is_subject = no
 		government = monarchy

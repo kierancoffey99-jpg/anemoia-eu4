@@ -1,0 +1,32 @@
+# The Pharian Succession (Anemoia)
+anm_pharian_claimant = {
+	land_morale = 0.05
+	prestige = 1
+}
+
+anm_restorer_of_pharia = {
+	prestige = 2
+	legitimacy = 1
+	diplomatic_reputation = 1
+	global_unrest = -1
+}
+
+anm_succession_secured = {
+	legitimacy = 1
+	prestige = 1
+	global_unrest = -1
+}
+
+anm_claim_withered = {
+	prestige = -1
+}
+
+anm_pharian_factions = {
+	global_unrest = 2
+	global_tax_modifier = -0.1
+}
+
+anm_pharian_loyalists = {
+	global_manpower_modifier = 0.1
+	land_morale = 0.05
+}

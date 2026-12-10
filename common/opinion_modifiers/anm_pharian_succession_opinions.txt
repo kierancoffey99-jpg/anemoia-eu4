@@ -1,0 +1,5 @@
+# The Pharian Succession (Anemoia)
+anm_wavering_elector = {
+	opinion = -30
+	yearly_decay = 3
+}
