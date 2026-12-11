@@ -43,8 +43,8 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
 - 2026-12-10: remove-vanilla merged into main (fast-forward); the folder is on main. The game launches with it.
 - 2026-12-10: four Anbennar-style mechanics built, one branch each off main (small commits), plus
   `anm-four-mechanics`, which merges all four for a single in-game test. Not merged into main until Coffy tests.
-  - `anm-sun-moon`: Sun and Moon parties. Solarian states start in the Sun party (Hetaireia leads), Lunarium states
-    in the Moon party (Pyraheim leads); Asterreich chooses. Feud casus belli between the parties, omens (eclipse, red
+  - `anm-sun-moon`: Sun and Moon parties. Solarian states start in the Sun party (Hetarchy leads), Lunarium states
+    in the Moon party (Rovental leads); Asterreich chooses. Feud casus belli between the parties, omens (eclipse, red
     moon) at most once a decade, join/leave/council decisions. Ends when one party holds the other's banner city
     (Pharia 482 / Osaris 508) at peace, or in 1544 ("The Long Twilight").
   - `anm-elven-rulers`: elven rulers (Nellen, Sidhean) get the immortal personality for a span of 150-300 years,
@@ -52,7 +52,7 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
     "Seek an Elven Consort"); heirs are born blessed (stat bonus, longer life) or mad (the heir can be hidden away).
     Konrad of Asterreich starts with a Nellen consort and a blessed heir. Unverified in game: that
     immortal_personality really stops natural death, and the define_consort `name` parameter.
-  - `anm-pharian-succession`: disaster for the emperor in Pharia when the line is weak; Kyrenthos and Asterreich may
+  - `anm-pharian-succession`: disaster for the emperor in Pharia when the line is weak; Akritia and Asterreich may
     press claims (casus belli on Pharia). Ends when a claimant holds Pharia at peace (it may take the crown, moving
     its capital if outside the empire), the emperor holds out ten years, or after twenty. anm_pharia.2 (the crown
     safety net) now waits for it.

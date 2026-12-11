@@ -13,7 +13,7 @@ benchmark for structure and mechanics. Read `docs/PROJECT_NOTES.md` (or the proj
 - GitHub: kierancoffey99-jpg/anemoia-eu4 (private). Claude can't push from the PC; Coffy runs `git push`.
 
 ## Conventions
-- Tags: one letter + two digits (A01 Asterreich, G01 Nellindor, I01 Tyeentia, H01 Hetaireia, N03 Eystrafjell,
+- Tags: one letter + two digits (A01 Asterreich, G01 Nellindor, I01 Tyentia, H01 Hetarchy of Pharia, N03 Azervaten,
   S08 Karakent; formables S12 Turan, N05 Nordveldi). Never reuse a vanilla tag.
 - Every new key, modifier, event namespace and file name uses the `anm_` prefix (exception: culture `nellen`).
 - Overriding a vanilla file = same file name in the same folder. Neutralise vanilla tags/areas/provinces
