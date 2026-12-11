@@ -39,11 +39,11 @@ monarch_names = {
 }
 
 leader_names = {
-	"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides" "Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
+	"Pharides" "Akritides" "Lisareides" "Periyides" "Vounides" "Mesorides" "Glaukides" "Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
 }
 
 ship_names = {
-	"Kyrenthos" "Iolia" "Hyrike"
+	"Akritia" "Iolia" "Hyrike"
 }
 
 army_names = {

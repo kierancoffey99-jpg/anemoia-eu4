@@ -1,4 +1,4 @@
-# Lykaia
+# Vounia
 owner = H06
 controller = H06
 add_core = H06
@@ -10,7 +10,7 @@ base_production = 3
 base_manpower = 4
 trade_goods = wine
 fort_15th = yes
-capital = "Lykaia"
+capital = "Vounia"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

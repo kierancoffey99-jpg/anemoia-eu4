@@ -48,7 +48,7 @@ events.
 3. **Monuments (S–M).** The vanilla monuments were just emptied, so the slot is free. Anbennar:
    `great_projects/anb_monuments_*.txt` (one file per region). Anemoia: 6–10 to start, e.g. Pharia's harbour, the
    Asterian imperial seat, a Waltenbaum sacred grove, a steppe kurgan, an elven grove in Nellindor, and the Jinn Wall
-   (anm_jinn.10 already makes a wall modifier in Tyeentia; it could be a monument instead).
+   (anm_jinn.10 already makes a wall modifier in Tyentia; it could be a monument instead).
 4. **Regional mercenary companies (S).** Anbennar: `mercenary_companies/0_anb_*.txt`. Vanilla companies are now all
    local. Add Anemoia companies with `home_province` on Anemoia provinces: Pharian marines, Norse huscarls, steppe riders,
    elven rangers.
@@ -56,7 +56,7 @@ events.
    cultures). A province's name changes with the owner's culture. Anemoia renamed 358 provinces per zone; a Pharian
    conqueror could rename Asterian towns, and back.
 6. **Government reforms and names (M).** Anbennar adds its own reforms into the vanilla files
-   (`government_reforms/00-06`) and replaces `government_names`. Anemoia: a Hetaireia "plutocratic merchant
+   (`government_reforms/00-06`) and replaces `government_names`. Anemoia: a Hetarchy "plutocratic merchant
    monarchy" reform with its own perks, a Pharian imperial reform, a khaganate reform for Burahan/Karakent, and Norse
    jarldom titles in `government_names`.
 7. **Custom rebels and disasters (M).** Anbennar replaces `rebel_types` and `disasters` wholesale. Anemoia: rebels per
@@ -67,8 +67,8 @@ events.
    `golden_bulls/anb_golden_bulls.txt`). These are cheap flavour: e.g. a "Ward the Deeps" edict for provinces beside
    the Monster Deeps lakes, and a Solarian holy order.
 9. **New diplomatic actions (M).** Anbennar: `new_diplomatic_actions/` (38 files: tributaries, spheres of influence,
-   promotions). Anemoia: a Hetaireia "trade charter" for Pharian city-states, an Asterian "summons of the marches"
-   for Akrosmark's march subjects.
+   promotions). Anemoia: a Hetarchy "trade charter" for Pharian city-states, an Asterian "summons of the marches"
+   for Ovrassa's march subjects.
 
 ## 3. Faith mechanics (Anemoia already has five faiths)
 
@@ -95,12 +95,12 @@ Only worth it if they fit Anemoia's world. They are listed by how well they seem
    younger age, and give elven countries `heir_chance` and legitimacy modifiers.
 2. **New estates (M each).** Anbennar adds 27, e.g. `estates/97_mages.txt` (trigger, loyalty/influence modifiers,
    privileges in `estate_privileges/estate_*_privileges.txt`, agendas, an estate disaster). The pattern is the vanilla
-   estate pattern, so it is safe to copy. Anemoia ideas: a Hetaireia merchant-guild estate (the plutocrats), elven
+   estate pattern, so it is safe to copy. Anemoia ideas: a Hetarchy merchant-guild estate (the plutocrats), elven
    Elders for Nellindor, Jinn-binders for Cthonic countries, and a jarls' Thing for the Norse.
 3. **Government mechanics (power bars) (S–M each).** Anbennar: `government_mechanics/anb_*.txt` (27 own). The smallest,
    `anb_adventurer_unity.txt` (~60 lines), is a single power bar from 0 to 100 that gives tax, manpower recovery and
    cheaper land maintenance, plus one interaction that buys unity with military power. It is a clean template.
-   Anemoia: imperial authority for the Hetaireia's Pharian crown, a Saga/glory bar for the Norse, a Jinn-dread bar
+   Anemoia: imperial authority for the Hetarchy's Pharian crown, a Saga/glory bar for the Norse, a Jinn-dread bar
    for steppe countries.
 4. **Race and tolerance (L).** Anbennar: `scripted_triggers/anb_scripted_triggers_racial.txt` (346 KB),
    `scripted_effects/anb_scripted_effects_for_racial_tolerances.txt`, `Tolerance*.txt` events and per-race units. This is
@@ -124,4 +124,4 @@ Only worth it if they fit Anemoia's world. They are listed by how well they seem
 3. One faith mechanic per faith (table in section 3).
 4. Main-character mission trees and reforms, one character at a time (Asterreich first, since it is the bookmark
    lead).
-5. Niche systems that fit the world: long-lived elves, a Hetaireia estate, one power bar.
+5. Niche systems that fit the world: long-lived elves, a Hetarchy estate, one power bar.

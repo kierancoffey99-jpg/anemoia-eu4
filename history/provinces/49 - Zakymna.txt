@@ -1,4 +1,4 @@
-# Zakymna
+# Kalagia
 owner = H07
 controller = H07
 add_core = H07
@@ -11,7 +11,7 @@ base_production = 8
 base_manpower = 4
 trade_goods = wool
 fort_15th = yes
-capital = "Zakymna"
+capital = "Kalagia"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

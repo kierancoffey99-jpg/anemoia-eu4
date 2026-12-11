@@ -13,7 +13,7 @@ anm_celestial = {
 	defender_of_faith = yes
 	can_form_personal_unions = yes
 
-	# Solarian: Tyeentia and the Pharian coast. Mechanic: holy sites and blessings (as Coptic).
+	# Solarian: Tyentia and the Pharian coast. Mechanic: holy sites and blessings (as Coptic).
 	solarian = {
 		color = { 236 178 28 }
 		icon = 18
@@ -31,7 +31,7 @@ anm_celestial = {
 
 		heretic = { ANM_ECLIPSERS ANM_DAWN_KEEPERS ANM_NOONTIDE }
 
-		# Tyeento, Kyrenthos, Pharia, Tyopolis, Mesogeia
+		# Tyento, Akritia, Pharia, Halimonte, Belrance
 		holy_sites = { 157 93 482 13 292 }
 
 		blessings = {
@@ -43,7 +43,7 @@ anm_celestial = {
 		}
 	}
 
-	# Lunarium: Pyraheim, Akrosmark, Asterwald and Sudermark. Mechanic: karma (the waxing and waning moon).
+	# Lunarium: Rovental, Ovrassa, Maioria and Menenheim. Mechanic: karma (the waxing and waning moon).
 	lunarium = {
 		color = { 168 158 228 }
 		icon = 5

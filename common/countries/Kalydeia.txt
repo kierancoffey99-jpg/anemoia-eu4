@@ -39,11 +39,11 @@ monarch_names = {
 }
 
 leader_names = {
-	"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides" "Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
+	"Pharides" "Akritides" "Lisareides" "Periyides" "Vounides" "Mesorides" "Glaukides" "Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
 }
 
 ship_names = {
-	"Malara" "Lindken" "Myrsike" "Kalydeia" "Naxara" "Thronousa" "Orchousa" "Naxontos" "Kytheia" "Tirenai"
+	"Malara" "Lindken" "Myrsike" "Anatolion" "Naxara" "Thronousa" "Orchousa" "Naxontos" "Kytheia" "Tirenai"
 }
 
 army_names = {

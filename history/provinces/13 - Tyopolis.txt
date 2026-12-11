@@ -1,4 +1,4 @@
-# Tyopolis
+# Halimonte
 owner = I03
 controller = I03
 add_core = I03
@@ -10,7 +10,7 @@ base_production = 3
 base_manpower = 5
 trade_goods = wool
 fort_15th = yes
-capital = "Tyopolis"
+capital = "Halimonte"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

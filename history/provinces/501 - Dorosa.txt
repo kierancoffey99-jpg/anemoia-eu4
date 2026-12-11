@@ -1,4 +1,4 @@
-# Dorosa
+# Riasolia
 owner = I04
 controller = I04
 add_core = I04
@@ -10,7 +10,7 @@ base_production = 3
 base_manpower = 2
 trade_goods = livestock
 fort_15th = yes
-capital = "Dorosa"
+capital = "Riasolia"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

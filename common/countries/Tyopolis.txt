@@ -39,11 +39,11 @@ monarch_names = {
 }
 
 leader_names = {
-	"de Tyeento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Aeminez" "Tyrossez" "de Palara" "de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez"
+	"de Tyento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Escatez" "Tyrossez" "de Palara" "de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez"
 }
 
 ship_names = {
-	"Tyopolis" "Alonosa" "Lyrona" "Alento" "Velissa" "Wargenischken" "Dorosa" "Calenza"
+	"Halimonte" "Alonosa" "Lyrona" "Alento" "Velissa" "Wargenischken" "Riasolia" "Calenza"
 }
 
 army_names = {

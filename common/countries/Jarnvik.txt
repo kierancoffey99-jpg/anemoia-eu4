@@ -43,7 +43,7 @@ leader_names = {
 }
 
 ship_names = {
-	"Jarnvik" "Sigrsund" "Svalstad" "Grimvik" "Brolund" "Tharestad" "Eyness" "Kjelheim" "Eyavold" "Brostad"
+	"Kaltmeden" "Sigrsund" "Svalstad" "Grimvik" "Brolund" "Tharestad" "Eyness" "Kjelheim" "Eyavold" "Brostad"
 }
 
 army_names = {

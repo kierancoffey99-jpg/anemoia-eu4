@@ -548,7 +548,7 @@ new_world_i = {
 
 
 	historical_start_date = 1500.1.1
-	historical_start_province = 157 # Tyeentia's capital (vanilla: Sevilla)
+	historical_start_province = 157 # Tyentia's capital (vanilla: Sevilla)
 
 	history = {
 		OR = {
@@ -2003,7 +2003,7 @@ enlightenment = {
 	trade_company_efficiency = 1.5
 
 	historical_start_date = 1700.1.1
-	historical_start_province = 157 # Tyeentia's capital (vanilla: London)
+	historical_start_province = 157 # Tyentia's capital (vanilla: London)
 
 	history = {
 		OR = {

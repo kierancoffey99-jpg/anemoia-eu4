@@ -1,4 +1,4 @@
-# Kalydeia
+# Anatolion
 owner = H08
 controller = H08
 add_core = H08
@@ -11,7 +11,7 @@ base_production = 8
 base_manpower = 3
 trade_goods = dyes
 fort_15th = yes
-capital = "Kalydeia"
+capital = "Anatolion"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

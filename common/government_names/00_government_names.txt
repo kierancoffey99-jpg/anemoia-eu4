@@ -3,6 +3,56 @@
 
 #Heir and consort titles are generally kept simple for clarity unless there is something special in particular that can be used.
 
+# Anemoia: the Hetarchy of Pharia (H01) is ruled by the Hetarch. Must stay first in this file.
+anm_hetarchy_of_pharia = {
+	rank = {
+		1 = anm_hetarchy
+		2 = anm_hetarchy
+		3 = anm_hetarchy
+	}
+
+	ruler_male = {
+		1 = anm_hetarch
+		2 = anm_hetarch
+		3 = anm_hetarch
+	}
+
+	ruler_female = {
+		1 = anm_hetarchissa
+		2 = anm_hetarchissa
+		3 = anm_hetarchissa
+	}
+
+	consort_male = {
+		1 = anm_hetarch_consort
+		2 = anm_hetarch_consort
+		3 = anm_hetarch_consort
+	}
+
+	consort_female = {
+		1 = anm_hetarchissa
+		2 = anm_hetarchissa
+		3 = anm_hetarchissa
+	}
+
+	heir_male = {
+		1 = HEIR
+		2 = HEIR
+		3 = HEIR
+	}
+
+	heir_female = {
+		1 = HEIR_fem
+		2 = HEIR_fem
+		3 = HEIR_fem
+	}
+
+	trigger = {
+		tag = H01
+		government = monarchy
+	}
+}
+
 czech_localisation = {
 	rank = {
 		1 = KNIZECTVI

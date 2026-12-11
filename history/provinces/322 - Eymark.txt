@@ -1,4 +1,4 @@
-# Eymark
+# Apenwalde
 owner = N08
 controller = N08
 add_claim = N03
@@ -11,7 +11,7 @@ base_production = 3
 base_manpower = 3
 trade_goods = iron
 fort_15th = yes
-capital = "Eymark"
+capital = "Apenwalde"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

@@ -1,4 +1,4 @@
-# Kjelrvik
+# Audvik
 owner = N10
 controller = N10
 add_claim = N03
@@ -11,7 +11,7 @@ base_production = 5
 base_manpower = 4
 trade_goods = iron
 fort_15th = yes
-capital = "Kjelrvik"
+capital = "Audvik"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

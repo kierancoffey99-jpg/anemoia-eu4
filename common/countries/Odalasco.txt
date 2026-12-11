@@ -39,7 +39,7 @@ monarch_names = {
 }
 
 leader_names = {
-	"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath" "Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg" "Pyrhausen"
+	"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath" "Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg" "Pyrhausen"
 }
 
 ship_names = {

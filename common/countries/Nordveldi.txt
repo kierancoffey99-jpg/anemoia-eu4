@@ -43,7 +43,7 @@ leader_names = {
 }
 
 ship_names = {
-	"Halheim" "Torby" "Eystrafjell" "Askheim" "Svalosund" "Grimdal" "Torberg" "Svalfjord" "Kjelmark" "Nerheim" "Kjelofjord" "Svalrstad"
+	"Halheim" "Torby" "Azervaten" "Askheim" "Svalosund" "Grimdal" "Torberg" "Svalfjord" "Kjelmark" "Nerheim" "Kjelofjord" "Svalrstad"
 }
 
 army_names = {

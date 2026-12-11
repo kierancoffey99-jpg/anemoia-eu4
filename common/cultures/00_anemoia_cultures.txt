@@ -69,7 +69,7 @@ anm_northern = {
 			Milda Ganda Jaunuta Gerduta Austa Barta Laima Rasa
 		}
 		dynasty_names = {
-			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen"
+			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindau"
 			"von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken"
 			"von Dirschkaim" "von Upalten" "von Garbenau" "von Kaimenhof" "von Sudenwald" "von Ostrau"
 			"von Brusenstein" "Diwaning"
@@ -88,7 +88,7 @@ anm_northern = {
 			Milda Ganda Jaunuta Gerduta Austa Barta Laima Rasa
 		}
 		dynasty_names = {
-			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen"
+			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindau"
 			"von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken"
 			"von Dirschkaim" "von Upalten" "von Garbenau" "von Kaimenhof" "von Sudenwald" "von Ostrau"
 			"von Brusenstein" "Diwaning"
@@ -107,7 +107,7 @@ anm_northern = {
 			Milda Ganda Jaunuta Gerduta Austa Barta Laima Rasa
 		}
 		dynasty_names = {
-			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen"
+			"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindau"
 			"von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken"
 			"von Dirschkaim" "von Upalten" "von Garbenau" "von Kaimenhof" "von Sudenwald" "von Ostrau"
 			"von Brusenstein" "Diwaning"
@@ -127,10 +127,10 @@ anm_littoral = {
 		}
 		female_names = {
 			Urraca Sancha Elvira Leonor Teresa Mencia Aldonza Beatriz Ines Juana Berenguela Mafalda
-			Constanza Aemilia Lyria Flavia Tyeenta Calina Osiana Sareia
+			Constanza Aemilia Lyria Flavia Tyenta Calina Osiana Sareia
 		}
 		dynasty_names = {
-			"de Tyeento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Aeminez" "Tyrossez" "de Palara"
+			"de Tyento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Escatez" "Tyrossez" "de Palara"
 			"de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez" "de Flanaris" "Lyrarez"
 			"de Cirina" "Aemissez" "de Belrance" "Osinez"
 		}
@@ -144,10 +144,10 @@ anm_littoral = {
 		}
 		female_names = {
 			Urraca Sancha Elvira Leonor Teresa Mencia Aldonza Beatriz Ines Juana Berenguela Mafalda
-			Constanza Aemilia Lyria Flavia Tyeenta Calina Osiana Sareia
+			Constanza Aemilia Lyria Flavia Tyenta Calina Osiana Sareia
 		}
 		dynasty_names = {
-			"de Tyeento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Aeminez" "Tyrossez" "de Palara"
+			"de Tyento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Escatez" "Tyrossez" "de Palara"
 			"de Zanano" "Flaonez" "de Caramont" "Terarez" "de Cirano" "Saropolez" "de Flanaris" "Lyrarez"
 			"de Cirina" "Aemissez" "de Belrance" "Osinez"
 		}
@@ -165,7 +165,7 @@ anm_littoral = {
 			Leukothea Megara Merope Nausikaa Phaidra Polykaste Theano Xanthippe Wanassa
 		}
 		dynasty_names = {
-			"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides"
+			"Pharides" "Akritides" "Lisareides" "Periyides" "Vounides" "Mesorides" "Glaukides"
 			"Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
 			"Akrites" "Lampros" "Chrysanthos" "Kalothetos" "Wanaktides" "Osarides"
 		}
@@ -183,7 +183,7 @@ anm_littoral = {
 			Leukothea Megara Merope Nausikaa Phaidra Polykaste Theano Xanthippe Wanassa
 		}
 		dynasty_names = {
-			"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides"
+			"Pharides" "Akritides" "Lisareides" "Periyides" "Vounides" "Mesorides" "Glaukides"
 			"Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
 			"Akrites" "Lampros" "Chrysanthos" "Kalothetos" "Wanaktides" "Osarides"
 		}
@@ -201,7 +201,7 @@ anm_littoral = {
 			Leukothea Megara Merope Nausikaa Phaidra Polykaste Theano Xanthippe Wanassa
 		}
 		dynasty_names = {
-			"Pharides" "Kyrenthides" "Myrsinthides" "Halassides" "Lykaides" "Pheraides" "Glaukides"
+			"Pharides" "Akritides" "Lisareides" "Periyides" "Vounides" "Mesorides" "Glaukides"
 			"Temenides" "Pelopides" "Thalassides" "Leukonides" "Aristides" "Damokleides" "Nestorides"
 			"Akrites" "Lampros" "Chrysanthos" "Kalothetos" "Wanaktides" "Osarides"
 		}
@@ -285,9 +285,9 @@ high_man = {
 			Luitgard Richenza Theodora Walburga
 		}
 		dynasty_names = {
-			"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath"
+			"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath"
 			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
-			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Pyrhausen" "Ovrassberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
 			"Hagenau" "Ehrenfels"
 		}
 	}
@@ -306,9 +306,9 @@ high_man = {
 			Luitgard Richenza Theodora Walburga
 		}
 		dynasty_names = {
-			"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath"
+			"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath"
 			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
-			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Pyrhausen" "Ovrassberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
 			"Hagenau" "Ehrenfels"
 		}
 	}
@@ -326,9 +326,9 @@ high_man = {
 			Luitgard Richenza Theodora Walburga
 		}
 		dynasty_names = {
-			"von Hohenstern" "von Brandt" "von Hohenfels" "von Lindenhain" "Sternberg" "Falkenrath"
+			"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath"
 			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
-			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Pyrhausen" "Ovrassberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
 			"Hagenau" "Ehrenfels"
 		}
 	}
@@ -345,7 +345,7 @@ high_man = {
 			Ermengarda Goiswintha Liutperga Ranegonda Ratperga Matasuntha Gaila Wisigard Amalaberga Gauda
 		}
 		dynasty_names = {
-			"Gaudingi" "Wanaking" "Akrosingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
+			"Gaudingi" "Wanaking" "Ovrassingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
 			"Hildeprandi" "Amalungi" "Liutingi" "Rothariani" "Gislingi" "Agilolfi" "Theudingi" "Walasci"
 			"Ermengi" "Aldolini" "Radingi" "Marcieri"
 		}
@@ -363,7 +363,7 @@ high_man = {
 			Ermengarda Goiswintha Liutperga Ranegonda Ratperga Matasuntha Gaila Wisigard Amalaberga Gauda
 		}
 		dynasty_names = {
-			"Gaudingi" "Wanaking" "Akrosingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
+			"Gaudingi" "Wanaking" "Ovrassingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
 			"Hildeprandi" "Amalungi" "Liutingi" "Rothariani" "Gislingi" "Agilolfi" "Theudingi" "Walasci"
 			"Ermengi" "Aldolini" "Radingi" "Marcieri"
 		}

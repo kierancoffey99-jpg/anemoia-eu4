@@ -101,7 +101,7 @@ royal_marriage = {
 	end_date = 1821.1.1
 }
 
-# v0.27: Dorosa, Mesogeia and the marches of Akrosmark
+# v0.27: Riasolia, Kampeia and the marches of Ovrassa
 
 vassal = {
 	first = I01
@@ -164,7 +164,7 @@ dependency = {
 	end_date = 1821.1.1
 }
 
-# v0.29: Pyraheim and Karakent
+# v0.29: Rovental and Karakent
 alliance = {
 	first = A02
 	second = S08
