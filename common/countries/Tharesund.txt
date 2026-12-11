@@ -43,7 +43,7 @@ leader_names = {
 }
 
 ship_names = {
-	"Tharesund" "Svaldal" "Asknvold"
+	"Radautin" "Svaldal" "Asknvold"
 }
 
 army_names = {

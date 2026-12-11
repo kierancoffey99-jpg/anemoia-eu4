@@ -39,11 +39,11 @@ monarch_names = {
 }
 
 leader_names = {
-	"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindauen" "von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken" "von Dirschkaim" "von Upalten"
+	"von Kaltenau" "von Rauschenburg" "von Pillkau" "von Wehlenburg" "von Ragnitten" "von Lindau" "von Tilsenau" "von Sambenhof" "von Gumbrecht" "Skomandin" "Herkusing" "von Laukischken" "von Dirschkaim" "von Upalten"
 }
 
 ship_names = {
-	"Vinby" "Ponartberg" "Sigrfjord" "Askstad"
+	"Vinby" "Garinberg" "Sigrfjord" "Askstad"
 }
 
 army_names = {

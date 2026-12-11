@@ -43,14 +43,14 @@ as it was made, so older notes can be out of date (for example v0.25-v0.26 remov
 - v0.28 (1 Nov 2026): reconquest claims from the author's circles. Asterreich holds cores (so the Reconquest casus belli)
   on all of Rovental, Ovrassa, Maioria and the five marches (60 provinces; it already had Menenheim). The
   Hetarchy holds cores on 51 provinces of the old Pharian shore it doesn't own: Kampeia (5), Kalagia (5),
-  Anatolion (10), Periya (3), Lisareia (2), Mesoria (1), Akritia's capital, Tyentia's eastern coast with Tyeento
+  Anatolion (10), Periya (3), Lisareia (2), Mesoria (1), Akritia's capital, Tyentia's eastern coast with Tyento
   (6), the Lindau and Tilsenau coast (17) and Samblken (1).
 - v0.27 (1 Nov 2026), from the author's circles on an in-game screenshot:
   - Forts: 112 `fort_15th` forts. Every country's capital has one (59), the Turyar and Baldag land bridge has two, and
     51 sit on borders, preferring mountains, hills and passes beside wastelands, about one per six provinces, spaced
     so a realm's forts are not neighbours.
-  - Tyentia has three vassals: Escatia (I02), Halimonte (I03, now the green circle: Tyopolis, Calenza, Alento and
-    Aloona from Escatia) and Riasolia (I04, Halimonte's old northern lands: 182 194 285 313 501, capital Dorosa).
+  - Tyentia has three vassals: Escatia (I02), Halimonte (I03, now the green circle: Halimonte, Calenza, Alento and
+    Aloona from Escatia) and Riasolia (I04, Halimonte's old northern lands: 182 194 285 313 501, capital Riasolia).
   - Kampeia (H09), a Pharian oligarchic republic, is a neutral buffer between Tyentia and the Hetarchy: 9 provinces
     taken from Tyentia, capital Belrance (the trade-node seat). Both Tyentia and the Hetarchy guarantee it.
   - The north-west is 14 states instead of 7: Kirsngarben (B08), Plibischken (B09) and Skalwitten (B10) split from
@@ -119,7 +119,7 @@ as it was made, so older notes can be out of date (for example v0.25-v0.26 remov
 - `common/cultures/00_anemoia_cultures.txt` – five culture groups and 21 regional cultures; each language zone is split
   into two or three cultures that share their family's names:
   - Northmen: Jarnish, Hrimic, Svalish (Norse, zone 1); Sambian, Nadrovian, Skalvian (Brusian, East Prussian, zone 2)
-  - Littoral: Tyeentine, Aeminan (Iberian Latin, zone 3); Pharian, Kyrenthian, Osarian (Greek, zone 4)
+  - Littoral: Tyentine, Aeminan (Iberian Latin, zone 3); Pharian, Kyrenthian, Osarian (Greek, zone 4)
   - Steppe: Burahani, Sulnabadi, Ushgari (Turkic-Persian, zone 5)
   - High Men: Wisigaud, Ostrogaud (Gothic-Lombard, zone 6); Upper Asterian, Lower Asterian, Ostmarker (High German, zone 7)
   - Elven: Nellen, Sidhean (Gaelic, zone 8)

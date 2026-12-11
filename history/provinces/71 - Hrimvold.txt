@@ -1,4 +1,4 @@
-# Hrimvold
+# Rimvold
 owner = N01
 controller = N01
 add_claim = N03
@@ -11,7 +11,7 @@ base_production = 5
 base_manpower = 4
 trade_goods = fur
 fort_15th = yes
-capital = "Hrimvold"
+capital = "Rimvold"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

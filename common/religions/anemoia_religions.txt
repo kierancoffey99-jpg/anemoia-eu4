@@ -31,7 +31,7 @@ anm_celestial = {
 
 		heretic = { ANM_ECLIPSERS ANM_DAWN_KEEPERS ANM_NOONTIDE }
 
-		# Tyeento, Kyrenthos, Pharia, Tyopolis, Belrance
+		# Tyento, Akritia, Pharia, Halimonte, Belrance
 		holy_sites = { 157 93 482 13 292 }
 
 		blessings = {

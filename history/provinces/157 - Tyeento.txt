@@ -1,4 +1,4 @@
-# Tyeento
+# Tyento
 owner = I01
 controller = I01
 add_core = I01
@@ -11,7 +11,7 @@ base_production = 13
 base_manpower = 5
 trade_goods = wine
 fort_15th = yes
-capital = "Tyeento"
+capital = "Tyento"
 is_city = yes
 center_of_trade = 1
 discovered_by = western

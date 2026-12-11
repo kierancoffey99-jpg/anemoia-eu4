@@ -1,4 +1,4 @@
-# Tharesund
+# Radautin
 owner = N12
 controller = N12
 add_claim = N03
@@ -11,7 +11,7 @@ base_production = 6
 base_manpower = 4
 trade_goods = livestock
 fort_15th = yes
-capital = "Tharesund"
+capital = "Radautin"
 is_city = yes
 discovered_by = western
 discovered_by = eastern

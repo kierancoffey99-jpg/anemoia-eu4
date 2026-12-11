@@ -43,7 +43,7 @@ leader_names = {
 }
 
 ship_names = {
-	"Skorholm" "Hrimvold" "Svalby" "Toroness" "Kjelstad" "Halgard" "Skorrmark" "Askvik" "Hrimovik" "Askvold" "Ravgard"
+	"Skorholm" "Rimvold" "Svalby" "Toroness" "Kjelstad" "Halgard" "Skorrmark" "Askvik" "Hrimovik" "Askvold" "Ravgard"
 }
 
 army_names = {

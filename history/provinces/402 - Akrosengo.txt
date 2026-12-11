@@ -1,4 +1,4 @@
-# Akrosengo
+# Ovrassengo
 owner = A03
 controller = A03
 add_core = A03
@@ -10,7 +10,7 @@ base_production = 10
 base_manpower = 5
 trade_goods = wine
 fort_15th = yes
-capital = "Akrosengo"
+capital = "Ovrassengo"
 is_city = yes
 center_of_trade = 2
 discovered_by = western

@@ -1,4 +1,4 @@
-# Myrsinthos
+# Lisareia
 owner = H05
 controller = H05
 add_core = H05
@@ -11,7 +11,7 @@ base_production = 8
 base_manpower = 4
 trade_goods = wine
 fort_15th = yes
-capital = "Myrsinthos"
+capital = "Lisareia"
 is_city = yes
 discovered_by = western
 discovered_by = eastern
