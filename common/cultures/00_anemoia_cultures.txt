@@ -127,7 +127,7 @@ anm_littoral = {
 		}
 		female_names = {
 			Urraca Sancha Elvira Leonor Teresa Mencia Aldonza Beatriz Ines Juana Berenguela Mafalda
-			Constanza Aemilia Lyria Flavia Tyeenta Calina Osiana Sareia
+			Constanza Aemilia Lyria Flavia Tyenta Calina Osiana Sareia
 		}
 		dynasty_names = {
 			"de Tyento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Escatez" "Tyrossez" "de Palara"
@@ -144,7 +144,7 @@ anm_littoral = {
 		}
 		female_names = {
 			Urraca Sancha Elvira Leonor Teresa Mencia Aldonza Beatriz Ines Juana Berenguela Mafalda
-			Constanza Aemilia Lyria Flavia Tyeenta Calina Osiana Sareia
+			Constanza Aemilia Lyria Flavia Tyenta Calina Osiana Sareia
 		}
 		dynasty_names = {
 			"de Tyento" "de Osia" "de Sareia" "de Lyrium" "de Calina" "Escatez" "Tyrossez" "de Palara"
@@ -287,7 +287,7 @@ high_man = {
 		dynasty_names = {
 			"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath"
 			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
-			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Pyrhausen" "Ovrassberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
 			"Hagenau" "Ehrenfels"
 		}
 	}
@@ -308,7 +308,7 @@ high_man = {
 		dynasty_names = {
 			"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath"
 			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
-			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Pyrhausen" "Ovrassberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
 			"Hagenau" "Ehrenfels"
 		}
 	}
@@ -328,7 +328,7 @@ high_man = {
 		dynasty_names = {
 			"von Hohenstern" "von Rovental" "von Obrasax" "von Mitmaior" "Sternberg" "Falkenrath"
 			"Rabenfels" "Eisenwald" "Greifenmark" "Drachenstein" "Wolkenburg" "Silberhorn" "Rotenberg"
-			"Pyrhausen" "Akrosberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
+			"Pyrhausen" "Ovrassberg" "von Asterburg" "Weissenthal" "Kaltenbach" "Morgenrot" "Steinach"
 			"Hagenau" "Ehrenfels"
 		}
 	}
@@ -345,7 +345,7 @@ high_man = {
 			Ermengarda Goiswintha Liutperga Ranegonda Ratperga Matasuntha Gaila Wisigard Amalaberga Gauda
 		}
 		dynasty_names = {
-			"Gaudingi" "Wanaking" "Akrosingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
+			"Gaudingi" "Wanaking" "Ovrassingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
 			"Hildeprandi" "Amalungi" "Liutingi" "Rothariani" "Gislingi" "Agilolfi" "Theudingi" "Walasci"
 			"Ermengi" "Aldolini" "Radingi" "Marcieri"
 		}
@@ -363,7 +363,7 @@ high_man = {
 			Ermengarda Goiswintha Liutperga Ranegonda Ratperga Matasuntha Gaila Wisigard Amalaberga Gauda
 		}
 		dynasty_names = {
-			"Gaudingi" "Wanaking" "Akrosingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
+			"Gaudingi" "Wanaking" "Ovrassingi" "Pyrhaldi" "Velonardi" "Nernissingi" "Osarini" "Ostrogaud"
 			"Hildeprandi" "Amalungi" "Liutingi" "Rothariani" "Gislingi" "Agilolfi" "Theudingi" "Walasci"
 			"Ermengi" "Aldolini" "Radingi" "Marcieri"
 		}
