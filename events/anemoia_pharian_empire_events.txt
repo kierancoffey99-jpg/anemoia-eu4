@@ -1,5 +1,5 @@
 # The Pharian Empire (the game's HRE), v0.37.
-# Hetaireia of Pharia is emperor at the start and is meant to stay emperor.
+# Hetarchy of Pharia is emperor at the start and is meant to stay emperor.
 namespace = anm_pharia
 
 # Start: Solarian becomes the empire's official religion; loyalty of the Solarian princes and the electors
@@ -37,7 +37,7 @@ country_event = {
 	}
 }
 
-# Safety net: if Hetaireia ever loses the crown while it can still hold it, the crown returns to Pharia
+# Safety net: if Hetarchy ever loses the crown while it can still hold it, the crown returns to Pharia
 country_event = {
 	id = anm_pharia.2
 	title = anm_pharia.2.t

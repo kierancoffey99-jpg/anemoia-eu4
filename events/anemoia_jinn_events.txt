@@ -124,7 +124,7 @@ country_event = {
 	}
 }
 
-# The Jinn Wall: Tyeentia's fortress on the western land bridge (set up at the start)
+# The Jinn Wall: Tyentia's fortress on the western land bridge (set up at the start)
 country_event = {
 	id = anm_jinn.10
 	title = anm_jinn.10.t

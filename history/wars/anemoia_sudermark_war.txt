@@ -1,4 +1,4 @@
-name = "Sudermark War of Independence"
+name = "Menenheim War of Independence"
 war_goal = {
 	type = anm_reconquest_of_the_march
 	casus_belli = anm_cb_reconquest_of_the_march

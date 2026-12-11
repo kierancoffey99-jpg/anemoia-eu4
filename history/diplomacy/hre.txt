@@ -1,2 +1,2 @@
-# The Pharian Empire (the game's HRE), restored in v0.37. Hetaireia of Pharia is emperor.
+# The Pharian Empire (the game's HRE), restored in v0.37. Hetarchy of Pharia is emperor.
 1443.10.9 = { emperor = H01 }
