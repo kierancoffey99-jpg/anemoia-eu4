@@ -1,6 +1,6 @@
 # The Sun and Moon parties (Anemoia), after Anbennar's Lilac Wars.
-# Every Solarian state starts in the Sun party (led by the Hetaireia of Pharia), every Lunarium state in the
-# Moon party (led by Pyraheim, head of the league that broke from Asterreich). Members of the two parties hold a
+# Every Solarian state starts in the Sun party (led by the Hetarchy of Pharia), every Lunarium state in the
+# Moon party (led by Rovental, head of the league that broke from Asterreich). Members of the two parties hold a
 # casus belli on each other. The age of the parties ends when one party takes the other's banner city
 # (Pharia for the Sun, Osaris for the Moon), or in 1544 in a long twilight.
 namespace = anm_sunmoon

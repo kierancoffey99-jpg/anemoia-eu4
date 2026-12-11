@@ -1,6 +1,6 @@
 # The Pharian Succession (Anemoia), after Anbennar's Castanorian and Sugambrian succession wars.
 # When the emperor in Pharia is weak (no heir, a weak heir, a regency, low legitimacy), the other heirs of the
-# old empire, Kyrenthos and Asterreich, press their claims to Pharia and the imperial crown.
+# old empire, Akritia and Asterreich, press their claims to Pharia and the imperial crown.
 # The crisis ends when a claimant holds Pharia at peace, when the emperor holds out for ten years with a secure
 # line, or after twenty years in any case. See events/anm_pharian_succession_events.txt.
 
