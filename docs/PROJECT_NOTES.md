@@ -70,3 +70,6 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   Ragnitten B05, Kirsngarben B08, Skalwitten B10, Samblwalde B13 and Wehlischken N06 are now Solarian; 11 of their
   provinces (capitals 97, 220, 563, 310 plus western 163, 400, 522, 554, 138, 88, 376) converted, the rest stay
   Waltenbaum, thinning eastward (B13 and N06 keep all-Waltenbaum lands). Pending Coffy's in-game test.
+- 2026-12-13: Same branch, PR #2: new religion Jinn (`anm_jinn`, Desert Spirits group, icon 14 borrowed) for Karakent S08
+  and its 5 provinces; Rise of a Dark Jinn and anm_jinn events now check religion_group = anm_underworld. Lunarium
+  bleeds into Asterreich: 22 A01 provinces on the west coast, the west island and the south border (Coffy's map).
