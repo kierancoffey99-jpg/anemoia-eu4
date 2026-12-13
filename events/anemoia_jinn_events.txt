@@ -23,7 +23,7 @@ country_event = {
 		add_manpower = 5
 		every_neighbor_country = {
 			limit = {
-				NOT = { religion = cthonic }
+				NOT = { religion_group = anm_underworld }
 			}
 			reverse_add_casus_belli = {
 				target = ROOT
@@ -33,7 +33,7 @@ country_event = {
 		}
 		every_country = {
 			limit = {
-				NOT = { religion = cthonic }
+				NOT = { religion_group = anm_underworld }
 				NOT = { religion = waltenbaum }
 				num_of_cities = 1
 			}

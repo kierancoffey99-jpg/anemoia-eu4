@@ -6,7 +6,8 @@
 #   anm_celestial  - Solarian (sun) and Lunarium (moon): two halves of one old sky-faith, heretics to each other
 #   anm_old_ways   - Waltenbaum (world tree): the old faith of the north, inspired by Old Prussian and Norse religion
 #   anm_forebear   - Vorfahrin: Asterreich's blood-faith of the Forebear, a faith of its own (author, 28 Nov)
-#   anm_underworld - Cthonic: the faith of the steppe and desert, worship of the desert jinn
+#   anm_underworld - Cthonic: the faith of the steppe and desert, worship of the desert jinn;
+#                    Jinn (anm_jinn): Karakent's war cult that serves the jinn
 #                    (see common/disasters/anemoia_dark_jinn.txt for the Rise of a Dark Jinn)
 
 anm_celestial = {
@@ -213,6 +214,26 @@ anm_underworld = {
 		heretic = { ANM_LAMP_BINDERS ANM_SMOKELESS ANM_SKY_TOUCHED }
 
 		can_have_secondary_religion = yes
+	}
+
+	# Jinn: Karakent's faith. Where the Cthonic peoples bargain with the jinn, the Jinn faith serves them: a war cult
+	# that feeds its masters with conquest. Military bonuses, fast expansion, and no mercy for outsiders.
+	anm_jinn = {
+		color = { 70 20 60 }
+		icon = 14
+		country = {
+			land_morale = 0.1
+			army_tradition = 0.5
+			core_creation = -0.15
+			loot_amount = 0.5
+			tolerance_heathen = -2
+			diplomatic_reputation = -1
+		}
+		province = {
+			local_missionary_strength = 0.02
+		}
+
+		heretic = { ANM_FIRE_EATERS ANM_CHAIN_BREAKERS ANM_ASH_WALKERS }
 	}
 
 	harmonized_modifier = harmonized_anm_underworld
