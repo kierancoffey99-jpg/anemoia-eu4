@@ -73,3 +73,5 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
 - 2026-12-13: Same branch, PR #2: new religion Jinn (`anm_jinn`, Desert Spirits group, icon 14 borrowed) for Karakent S08
   and its 5 provinces; Rise of a Dark Jinn and anm_jinn events now check religion_group = anm_underworld. Lunarium
   bleeds into Asterreich: 22 A01 provinces on the west coast, the west island and the south border (Coffy's map).
+- 2026-12-13: Faith display names changed (localisation only, script keys unchanged): Solarian -> Solian, Lunarium -> Lunian,
+  Waltenbaum -> Velteran, Vorfahrin -> Uhrsang. Use the old keys (solarian, lunarium, waltenbaum, vorfahrin) in script.

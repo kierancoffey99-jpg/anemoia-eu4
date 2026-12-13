@@ -9,10 +9,11 @@ as it was made, so older notes can be out of date (for example v0.25-v0.26 remov
 - Countries: 59 at the 11 November 1444 start, plus two formables (Turan S12, Nordveldi N05). Tags are a letter plus
   two digits.
 - Religions (v0.34-v0.36): Anemoia's own five faiths in `common/religions/anemoia_religions.txt`:
-  - Solarian and Lunarium (Celestial group): Tyentia and the Pharian coast; Rovental, Ovrassa, Maioria, Menenheim
-  - Waltenbaum (Old Ways): the north, with six personal deities (`common/personal_deities/`)
-  - Vorfahrin (Forebear): Asterreich and Nellindor, with five patriarch rites
+  - Solian (`solarian`) and Lunian (`lunarium`) (Celestial group): Tyentia and the Pharian coast; Rovental, Ovrassa, Maioria, Menenheim
+  - Velteran (`waltenbaum`, Old Ways): the north, with six personal deities (`common/personal_deities/`)
+  - Uhrsang (`vorfahrin`, Forebear): Asterreich and Nellindor, with five patriarch rites
   - Cthonic (Desert Spirits): the steppe and desert, with the Rise of a Dark Jinn disaster (`common/disasters/`)
+  - Jinn (`anm_jinn`, Desert Spirits): Karakent's war cult
   The base game's religions are still loaded underneath, so base-game scripts that name them don't break.
 - The Pharian Empire (v0.37): the game's HRE, renamed. The Hetarchy of Pharia (H01) is emperor, Solarian is the
   locked imperial religion, and a safety event returns the crown to Pharia if it is lost
