@@ -66,3 +66,7 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   die of old age (immortal_personality works) and Konrad's consort is named Eithne (define_consort `name` works).
   The four branches are ready to merge into main when Coffy says so. Lessons from this work are in
   `docs/REBUILD_PLAYBOOK.md`; the checkers used are in `tools/checks/`.
+- 2026-12-13: Branch `claude/project-thread-yar9w3`: northern Solarian frontier. Rulers of Rauschenland B01, Wehlenburg B04,
+  Ragnitten B05, Kirsngarben B08, Skalwitten B10, Samblwalde B13 and Wehlischken N06 are now Solarian; 11 of their
+  provinces (capitals 97, 220, 563, 310 plus western 163, 400, 522, 554, 138, 88, 376) converted, the rest stay
+  Waltenbaum, thinning eastward (B13 and N06 keep all-Waltenbaum lands). Pending Coffy's in-game test.
