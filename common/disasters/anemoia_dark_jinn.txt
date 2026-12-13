@@ -5,7 +5,7 @@
 
 anm_dark_jinn_rising = {
 	potential = {
-		religion = cthonic
+		religion_group = anm_underworld
 		is_subject = no
 		num_of_cities = 5
 		OR = {
@@ -27,7 +27,7 @@ anm_dark_jinn_rising = {
 	can_stop = {
 		OR = {
 			has_any_disaster = yes
-			NOT = { religion = cthonic }
+			NOT = { religion_group = anm_underworld }
 		}
 	}
 
@@ -63,7 +63,7 @@ anm_dark_jinn_rising = {
 	# The jinn departs after 20 years.
 	can_end = {
 		OR = {
-			NOT = { religion = cthonic }
+			NOT = { religion_group = anm_underworld }
 			had_country_flag = { flag = anm_jinn_host days = 7300 }
 		}
 	}
