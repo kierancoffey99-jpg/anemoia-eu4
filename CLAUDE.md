@@ -3,6 +3,7 @@
 Anemoia is Coffy's EU4 total conversion (EU4 1.37.5). Anbennar (github.com/JayBean/Anbennar-PublicFork) is the
 benchmark for structure and mechanics. Read `docs/PROJECT_NOTES.md` (or the project's
 `/mnt/project-files/anemoia/PROJECT_NOTES.md`) before starting any task, and add a dated line to it when you finish.
+Before writing script, read `docs/EU4_CHEATSHEET.md` (syntax, start-up rules, tag ranges, traps).
 
 ## Where things live
 - PC: `C:\Users\kiera\Documents\Paradox Interactive\Europa Universalis IV\mod\anemoia_eu4` (this repo).
@@ -18,7 +19,9 @@ benchmark for structure and mechanics. Read `docs/PROJECT_NOTES.md` (or the proj
 - Every new key, modifier, event namespace and file name uses the `anm_` prefix (exception: culture `nellen`).
 - Overriding a vanilla file = same file name in the same folder. Neutralise vanilla tags/areas/provinces
   (`always = no` in triggers, removed in effects), as `tools/devanilla/` does.
-- Start-up setup goes in `common/on_actions/00_on_actions.txt` `on_startup`, with fire_only_once events.
+- Start-up setup goes in `common/on_actions/00_on_actions.txt` `on_startup`, as `is_triggered_only` events.
+  `fire_only_once` is global (once in the world): use it only for world setup or one named tag; guard per-country
+  setup with a country flag instead.
 - Claims and requirements by area/region scopes, not long province lists.
 - Every script key needs English localisation in `localisation/` (UTF-8 with BOM, `l_english:`).
 - One feature per branch, small commits, branch off main. Merge only after Coffy's in-game test.

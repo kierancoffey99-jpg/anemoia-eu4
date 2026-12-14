@@ -75,3 +75,4 @@ Launch with only Anemoia enabled, start as Asterreich (A01), run 10 years at spe
   bleeds into Asterreich: 22 A01 provinces on the west coast, the west island and the south border (Coffy's map).
 - 2026-12-13: Faith display names changed (localisation only, script keys unchanged): Solarian -> Solian, Lunarium -> Lunian,
   Waltenbaum -> Velteran, Vorfahrin -> Uhrsang. Use the old keys (solarian, lunarium, waltenbaum, vorfahrin) in script.
+- 2026-12-14: Studied the starter toolkit, the TC modding guide and the 14 Dec audit; practised one of each template (M01 Ostwacht, scratch only, patch in project files anemoia/practice/). Lessons in `docs/EU4_CHEATSHEET.md`. Open risk: tags S01-S09 sit in the engine's spectator range (Anbennar starts at S11). The toolkit comment that fire_only_once is per country is wrong: it is global.
