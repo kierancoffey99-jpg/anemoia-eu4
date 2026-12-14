@@ -34,8 +34,8 @@ Read it with `REBUILD_PLAYBOOK.md`. Where this sheet and the toolkit comments di
 ## Tags
 - Letter + two digits, never a vanilla tag. The engine creates its own tags with these letters: C (colonial),
   K (client), E (estate), F00-F19 (federation), T (trade city), D (custom nation), O (observer), S00-S09 (spectator).
-- **Open risk:** Anemoia uses S01-S09 for real steppe countries (Karakent is S08), inside the spectator range.
-  Anbennar starts its S tags at S11. Not seen to break anything in single player yet; don't add new tags below S10.
+- The steppe tags were S01-S09 until 14 Dec 2026 and are now S13-S21 (Karakent S08 -> S20), to leave the spectator
+  range free, as Anbennar does. Saves from before that rename won't match.
 - New country = 6 pieces: `common/country_tags` line, `common/countries/<Name>.txt`, `history/countries/TAG - Name.txt`
   (file name starts with the tag), at least one province with `owner` AND `controller`, `gfx/flags/TAG.tga`
   (128x128 32-bit), loc `TAG` and `TAG_ADJ`.

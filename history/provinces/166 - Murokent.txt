@@ -1,9 +1,9 @@
 # Murokent
 owner = S11
 controller = S11
-add_claim = S08
+add_claim = S20
 add_core = S11
-add_core = S08
+add_core = S20
 culture = anm_sulnabadi
 religion = cthonic
 hre = no

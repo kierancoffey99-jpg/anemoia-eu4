@@ -3,7 +3,7 @@ country_decisions = {
 	anm_form_turan = {
 		major = yes
 		potential = {
-			tag = S08
+			tag = S20
 			NOT = { exists = S12 }
 		}
 		allow = {

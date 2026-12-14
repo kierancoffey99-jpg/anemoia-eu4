@@ -1,9 +1,9 @@
 # Kestepe
-owner = S05
-controller = S05
-add_claim = S08
-add_core = S05
-add_core = S08
+owner = S17
+controller = S17
+add_claim = S20
+add_core = S17
+add_core = S20
 culture = anm_burahani
 religion = cthonic
 hre = no

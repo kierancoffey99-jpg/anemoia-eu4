@@ -1,7 +1,7 @@
 # Sulnabad
-owner = S08
-controller = S08
-add_core = S08
+owner = S20
+controller = S20
+add_core = S20
 culture = anm_sulnabadi
 religion = anm_jinn
 hre = no

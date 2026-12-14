@@ -1,8 +1,8 @@
 # Ordgul
-owner = S09
-controller = S09
-add_claim = S08
-add_core = S09
+owner = S21
+controller = S21
+add_claim = S20
+add_core = S21
 culture = anm_ushgari
 religion = cthonic
 hre = no

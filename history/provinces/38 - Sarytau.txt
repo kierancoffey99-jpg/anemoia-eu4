@@ -1,9 +1,9 @@
 # Sarytau
-owner = S02
-controller = S02
-add_claim = S08
-add_core = S02
-add_core = S08
+owner = S14
+controller = S14
+add_claim = S20
+add_core = S14
+add_core = S20
 culture = anm_burahani
 religion = cthonic
 hre = no

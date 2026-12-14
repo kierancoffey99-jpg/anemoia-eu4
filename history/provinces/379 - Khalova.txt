@@ -1,7 +1,7 @@
 # Khalova
 owner = S11
 controller = S11
-add_claim = S08
+add_claim = S20
 add_core = S11
 culture = anm_sulnabadi
 religion = cthonic

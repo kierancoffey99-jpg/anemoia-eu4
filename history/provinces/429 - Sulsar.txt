@@ -1,9 +1,9 @@
 # Sulsar
-owner = S04
-controller = S04
-add_claim = S08
-add_core = S04
-add_core = S08
+owner = S16
+controller = S16
+add_claim = S20
+add_core = S16
+add_core = S20
 culture = anm_burahani
 religion = cthonic
 hre = no

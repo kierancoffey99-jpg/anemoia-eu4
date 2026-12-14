@@ -1,8 +1,8 @@
 # Shargul
-owner = S03
-controller = S03
-add_claim = S08
-add_core = S03
+owner = S15
+controller = S15
+add_claim = S20
+add_core = S15
 culture = anm_burahani
 religion = cthonic
 hre = no
