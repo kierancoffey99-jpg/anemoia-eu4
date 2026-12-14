@@ -1,9 +1,9 @@
 # Burabad
-owner = S07
-controller = S07
-add_claim = S08
-add_core = S07
-add_core = S08
+owner = S19
+controller = S19
+add_claim = S20
+add_core = S19
+add_core = S20
 culture = anm_sulnabadi
 religion = cthonic
 hre = no

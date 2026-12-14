@@ -15,7 +15,7 @@ Before writing script, read `docs/EU4_CHEATSHEET.md` (syntax, start-up rules, ta
 
 ## Conventions
 - Tags: one letter + two digits (A01 Asterreich, G01 Nellindor, I01 Tyentia, H01 Hetarchy of Pharia, N03 Azervaten,
-  S08 Karakent; formables S12 Turan, N05 Nordveldi). Never reuse a vanilla tag.
+  S20 Karakent; formables S12 Turan, N05 Nordveldi). Never reuse a vanilla tag, and avoid the engine's letters (C, D, E, K, O, T, F00-F19, S00-S09).
 - Every new key, modifier, event namespace and file name uses the `anm_` prefix (exception: culture `nellen`).
 - Overriding a vanilla file = same file name in the same folder. Neutralise vanilla tags/areas/provinces
   (`always = no` in triggers, removed in effects), as `tools/devanilla/` does.

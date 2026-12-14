@@ -189,7 +189,7 @@ anm_karakent_ideas = {
 		land_morale = 0.1
 	}
 	trigger = {
-		OR = { tag = S08 tag = S12 }
+		OR = { tag = S20 tag = S12 }
 	}
 	free = yes
 	anm_khans_of_the_coast = {

@@ -1,9 +1,9 @@
 # Karkul
 owner = S10
 controller = S10
-add_claim = S08
+add_claim = S20
 add_core = S10
-add_core = S08
+add_core = S20
 culture = anm_ushgari
 religion = cthonic
 hre = no

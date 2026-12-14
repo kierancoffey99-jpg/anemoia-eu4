@@ -9,7 +9,7 @@ G01 = { always = yes }	# Nellindor
 A03 = { always = yes }	# Ovrassa
 
 S12 = { always = yes }	# Turan
-S08 = { NOT = { exists = S12 } }	# Karakent, until it forms Turan
+S20 = { NOT = { exists = S12 } }	# Karakent, until it forms Turan
 
 N05 = { always = yes }	# Nordveldi
 N03 = { NOT = { exists = N05 } }	# Azervaten, until it forms Nordveldi

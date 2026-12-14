@@ -23,24 +23,24 @@ vassal = {
 
 dependency = {
 	subject_type = "tributary_state"
-	first = S01
-	second = S02
+	first = S13
+	second = S14
 	start_date = 1429.5.2
 	end_date = 1821.1.1
 }
 
 dependency = {
 	subject_type = "tributary_state"
-	first = S01
-	second = S04
+	first = S13
+	second = S16
 	start_date = 1433.8.19
 	end_date = 1821.1.1
 }
 
 dependency = {
 	subject_type = "tributary_state"
-	first = S01
-	second = S05
+	first = S13
+	second = S17
 	start_date = 1436.3.7
 	end_date = 1821.1.1
 }
@@ -167,7 +167,7 @@ dependency = {
 # v0.29: Rovental and Karakent
 alliance = {
 	first = A02
-	second = S08
+	second = S20
 	start_date = 1443.9.1
 	end_date = 1821.1.1
 }

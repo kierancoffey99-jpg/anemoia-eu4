@@ -128,13 +128,13 @@ as it was made, so older notes can be out of date (for example v0.25-v0.26 remov
   all 527 settled provinces (the 38 wastelands stay empty); centre-of-trade levels for the 19 node seats; discovered by
   the western, eastern and nomad tech groups everywhere. 358 provinces were renamed in their zone's style.
 - 46 countries at 11 November 1444, plus two formable nations (`common/country_tags/`, `common/countries/`, `history/countries/`, `gfx/flags/`):
-  - tags are a letter plus two digits (A01, H01, S01...), a pattern the base game never uses, so nothing can clash
+  - tags are a letter plus two digits (A01, H01, S13...), a pattern the base game never uses, so nothing can clash
     with its own ~970 tags. The v0.18 tags moved: ASR->A01, PYR->A02, AKR->A03, AWD->A04, NLN->G01
   - the Asterian realm: Asterreich (A01, empire) with Nellindor in personal union; Rovental, Ovrassa and Maioria
     are independent since v0.24
   - the Hetarchy of Pharia (H01), the Greek merchant republic, holding Pharia and three trading posts on the eastern
     north shore; Akritia (H02), rump of the old Pharian kings, and four Greek city-states
-  - Tyentia (I01), the Iberian kingdom; four Norse and seven Brusian states in the north; the Burahan Khaganate (S01)
+  - Tyentia (I01), the Iberian kingdom; four Norse and seven Brusian states in the north; the Burahan Khaganate (S13)
     and ten khanates, emirates and city-states on the steppe, three of them its tributaries
   - Pharia carries claims from Akritia and Asterreich: the three heirs of the old empire
   - colours by bloc: crimson-to-violet Asterian realm, green elves, gold Tyentia, ivory Hetarchy with Aegean-blue

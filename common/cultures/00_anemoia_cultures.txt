@@ -213,7 +213,7 @@ anm_steppe = {
 	graphical_culture = muslimgfx
 
 	anm_burahani = {
-		primary = S01
+		primary = S13
 		male_names = {
 			Arslan Bahadur Buga Chagan Dawlat Ilyas Isfandiyar Jalal Khalil Kutlug Mahmud Mansur Nasir Oghul
 			Qilich Rustam Sanjar Shadi Tughril Ulugh Yusuf Zahir Altun Aybek Berdibek Dawud Farrukh Ghiyas
@@ -231,7 +231,7 @@ anm_steppe = {
 	}
 
 	anm_sulnabadi = {
-		primary = S07
+		primary = S19
 		male_names = {
 			Arslan Bahadur Buga Chagan Dawlat Ilyas Isfandiyar Jalal Khalil Kutlug Mahmud Mansur Nasir Oghul
 			Qilich Rustam Sanjar Shadi Tughril Ulugh Yusuf Zahir Altun Aybek Berdibek Dawud Farrukh Ghiyas
@@ -249,7 +249,7 @@ anm_steppe = {
 	}
 
 	anm_ushgari = {
-		primary = S06
+		primary = S18
 		male_names = {
 			Arslan Bahadur Buga Chagan Dawlat Ilyas Isfandiyar Jalal Khalil Kutlug Mahmud Mansur Nasir Oghul
 			Qilich Rustam Sanjar Shadi Tughril Ulugh Yusuf Zahir Altun Aybek Berdibek Dawud Farrukh Ghiyas
