@@ -319,7 +319,8 @@ country_event = {
 	}
 }
 
-# Safety net: nobody is left on either side (all annexed or gone), so the crisis ends
+# Safety net: nobody presses a claim (all declined, were annexed or are gone), so the crisis ends.
+# The emperor may still hold the defender flag: with no claimant there is nobody to defend against.
 country_event = {
 	id = anm_succession.13
 	title = anm_succession.12.t
@@ -328,16 +329,9 @@ country_event = {
 
 	trigger = {
 		has_global_flag = anm_pharian_succession_active
-		had_global_flag = { flag = anm_pharian_succession_active days = 30 }
+		had_global_flag = { flag = anm_pharian_succession_active days = 60 }
 		is_emperor = yes
-		NOT = {
-			any_country = {
-				OR = {
-					has_country_flag = anm_pharian_crown_defender
-					has_country_flag = anm_pharian_claimant
-				}
-			}
-		}
+		NOT = { any_country = { has_country_flag = anm_pharian_claimant } }
 	}
 
 	mean_time_to_happen = { months = 1 }
