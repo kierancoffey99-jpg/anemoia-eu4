@@ -36,6 +36,11 @@ country_event = {
 				NOT = { religion_group = anm_underworld }
 				NOT = { religion = waltenbaum }
 				num_of_cities = 1
+				# the news reaches the south only: the jinn's neighbours and their neighbours
+				OR = {
+					is_neighbor_of = ROOT
+					any_neighbor_country = { is_neighbor_of = ROOT }
+				}
 			}
 			country_event = { id = anm_jinn.2 }
 		}
