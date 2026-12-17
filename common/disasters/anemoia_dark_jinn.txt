@@ -5,13 +5,16 @@
 
 anm_dark_jinn_rising = {
 	potential = {
-		religion_group = anm_underworld
-		is_subject = no
-		num_of_cities = 5
 		OR = {
+			# The host keeps the disaster until can_end, even if it shrinks or becomes a subject meanwhile
 			has_country_flag = anm_jinn_host
 			AND = {
-				NOT = { has_global_flag = anm_dark_jinn_abroad }
+				religion_group = anm_underworld
+				is_subject = no
+				num_of_cities = 5
+				# Only one dark jinn at a time. Checked on the living host, not a global flag,
+				# so an annexed host can't block the disaster for the rest of the game.
+				NOT = { any_country = { has_country_flag = anm_jinn_host } }
 				OR = {
 					NOT = { has_global_flag = anm_jinn_last_ended }
 					had_global_flag = { flag = anm_jinn_last_ended days = 9125 }
