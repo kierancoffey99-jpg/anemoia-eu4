@@ -44,6 +44,7 @@ anm_forebear_new_heir_effect = {
 	if = {
 		limit = {
 			has_heir = yes
+			is_lesser_in_union = no	# a personal-union junior shares the senior's heir; only the senior rolls for it
 			religion = vorfahrin
 			government = monarchy
 			OR = {
@@ -56,6 +57,7 @@ anm_forebear_new_heir_effect = {
 	else_if = {
 		limit = {
 			has_heir = yes
+			is_lesser_in_union = no	# a personal-union junior shares the senior's heir; only the senior rolls for it
 			anm_is_pure_line_realm = yes
 		}
 		country_event = { id = anm_line.3 }
