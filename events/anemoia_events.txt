@@ -9,7 +9,7 @@ country_event = {
 	trigger = {
 		tag = S20
 	}
-	mean_time_to_happen = { days = 1 }
+	is_triggered_only = yes # fired by on_startup
 	option = {
 		name = anemoia.1.a
 		add_country_modifier = { name = anm_rise_of_karakent duration = 7300 }
@@ -28,7 +28,7 @@ country_event = {
 	trigger = {
 		tag = N03
 	}
-	mean_time_to_happen = { days = 1 }
+	is_triggered_only = yes # fired by on_startup
 	option = {
 		name = anemoia.2.a
 		add_country_modifier = { name = anm_rise_of_eystrafjell duration = 7300 }
@@ -47,7 +47,7 @@ country_event = {
 		tag = I01
 		exists = H01
 	}
-	mean_time_to_happen = { days = 1 }
+	is_triggered_only = yes # fired by on_startup
 	option = {
 		name = anemoia.3.a
 		add_historical_rival = H01
@@ -87,7 +87,7 @@ country_event = {
 	trigger = {
 		tag = A01
 	}
-	mean_time_to_happen = { days = 1 }
+	is_triggered_only = yes # fired by on_startup
 	option = {
 		name = anemoia.5.a
 		add_truce_with = A02
@@ -108,7 +108,7 @@ country_event = {
 	trigger = {
 		tag = A05
 	}
-	mean_time_to_happen = { days = 1 }
+	is_triggered_only = yes # fired by on_startup
 	option = {
 		name = anemoia.6.a
 		add_country_modifier = { name = anm_the_march_rises duration = 3650 }
